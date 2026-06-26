@@ -1,0 +1,4 @@
+[launch] Using browser: /snap/bin/chromium
+[launch] Starting Chromium on :9222 (DISPLAY=:0) …
+[launch] ERROR: Chromium (PID 3407351) exited before opening port 9222 — check its output above
+

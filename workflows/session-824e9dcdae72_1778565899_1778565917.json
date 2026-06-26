@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "workflow_id": "wf_20260512_112931_fc06",
+  "source_session_id": "824e9dcdae72",
+  "created_at": "2026-05-12T11:34:48+05:30",
+  "name": "session-824e9dcdae72_1778565899",
+  "start_url": "about:blank",
+  "parameters": {},
+  "steps": [
+    {
+      "step_id": 1,
+      "action": {
+        "type": "accept_declaration_modal",
+        "checkbox_labels": [],
+        "next_button_name": "Next",
+        "modal_selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "modal_text": "Next"
+      },
+      "validation": {
+        "type": "modalGone",
+        "selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "text": "Next",
+        "timeout_ms": 5000
+      },
+      "description": "Accept declaration modal",
+      "source": {
+        "actor": "compiled",
+        "event_ids": [
+          12094,
+          12096
+        ]
+      },
+      "metadata": {
+        "url_before": "about:blank"
+      },
+      "goal": "Accept declaration modal"
+    },
+    {
+      "step_id": 2,
+      "action": {
+        "type": "accept_declaration_modal",
+        "checkbox_labels": [
+          "Confirmation of reading carefully instructions and having completed application"
+        ],
+        "next_button_name": "Next",
+        "modal_selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "modal_text": "Confirmation of reading carefully instructions and having completed application Next"
+      },
+      "validation": {
+        "type": "modalGone",
+        "selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "text": "Confirmation of reading carefully instructions and having completed application Next",
+        "timeout_ms": 5000
+      },
+      "description": "Accept declaration modal",
+      "source": {
+        "actor": "compiled",
+        "event_ids": [
+          12098,
+          12100,
+          12102,
+          12104,
+          12108
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "screencast_after_id": 1655
+      },
+      "goal": "Accept declaration modal"
+    },
+    {
+      "step_id": 3,
+      "action": {
+        "type": "click",
+        "selector": "role=button:name=1 Fill out the Application form",
+        "button": "left",
+        "element_name": "1 Fill out the Application form",
+        "element_text": "",
+        "selector_source": "role-name",
+        "semantic_selectors": [
+          "role=button:name=1 Fill out the Application form"
+        ],
+        "role": "button",
+        "role_name": "1 Fill out the Application form",
+        "nearby_label_text": "1 Fill out the Application form"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "role=button:name=1 Fill out the Application form",
+        "timeout_ms": 5000
+      },
+      "description": "Click 1 Fill out the Application form",
+      "goal": "Click 1 Fill out the Application form",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          12112
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=button:name=1 Fill out the Application form",
+        "selector_source": "role-name",
+        "semantic_selectors": [
+          "role=button:name=1 Fill out the Application form"
+        ],
+        "role": "button",
+        "role_name": "1 Fill out the Application form",
+        "nearby_label_text": "1 Fill out the Application form",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 1655,
+        "screencast_after_id": 1663
+      }
+    },
+    {
+      "step_id": 4,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnHo\"]",
+        "text": "Sharma",
+        "element_name": "Surname\u00a0(Last name)",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))",
+          "input[id=\"basic_ttcnHo\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname\u00a0(Last name)",
+        "nearby_label_text": "Surname\u00a0(Last name)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnHo\"]",
+        "text": "Sharma",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Surname\u00a0(Last name)",
+      "goal": "Fill Surname (Last name)",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          12128
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnHo\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname\u00a0(Last name)",
+        "nearby_label_text": "Surname\u00a0(Last name)",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1663,
+        "screencast_after_id": 1664
+      }
+    },
+    {
+      "step_id": 5,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnDemVaTen\"]",
+        "text": "Anirudh Kumar",
+        "element_name": "Middle and given name\u00a0(First name) *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Middle and given name (First name) *\"))",
+          "input[id=\"basic_ttcnDemVaTen\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Middle and given name (First name) *\"))"
+        ],
+        "id": "basic_ttcnDemVaTen",
+        "role_name": "Middle and given name\u00a0(First name) *",
+        "nearby_label_text": "Middle and given name\u00a0(First name) *"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnDemVaTen\"]",
+        "text": "Anirudh Kumar",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Middle and given name\u00a0(First name) *",
+      "goal": "Fill Middle and given name (First name) *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          12130
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Middle and given name (First name) *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnDemVaTen\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Middle and given name (First name) *\"))"
+        ],
+        "id": "basic_ttcnDemVaTen",
+        "role_name": "Middle and given name\u00a0(First name) *",
+        "nearby_label_text": "Middle and given name\u00a0(First name) *",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1664,
+        "screencast_after_id": 1665
+      }
+    },
+    {
+      "step_id": 6,
+      "action": {
+        "type": "click",
+        "selector": "input[id=\"basic_ttcnNgayThangNamSinhStr\"]",
+        "button": "left",
+        "element_name": "01/07/2000",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"01/07/2000\"))",
+          "input[id=\"basic_ttcnNgayThangNamSinhStr\"]"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"01/07/2000\"))"
+        ],
+        "id": "basic_ttcnNgayThangNamSinhStr",
+        "role_name": "01/07/2000",
+        "nearby_label_text": "01/07/2000"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "input[id=\"basic_ttcnNgayThangNamSinhStr\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Open date picker for 01/07/2000",
+      "goal": "Open date picker for 01/07/2000",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          12132
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"01/07/2000\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnNgayThangNamSinhStr\"]"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"01/07/2000\"))"
+        ],
+        "id": "basic_ttcnNgayThangNamSinhStr",
+        "role_name": "01/07/2000",
+        "nearby_label_text": "01/07/2000",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1665,
+        "screencast_after_id": 1666
+      }
+    },
+    {
+      "step_id": 7,
+      "action": {
+        "type": "fill",
+        "selector": "input[id=\"basic_ttcnNgayThangNamSinhStr\"]",
+        "text": "14/03/1993",
+        "selector_source": "evaluate_extract"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[id=\"basic_ttcnNgayThangNamSinhStr\"]",
+        "text": "14/03/1993",
+        "timeout_ms": 5000
+      },
+      "description": "Fill input[id=\"basic_ttcnNgayThangNamSinhStr\"] from evaluate",
+      "goal": "Fill input[id=\"basic_ttcnNgayThangNamSinhStr\"] from evaluate",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          12134
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector_source": "missing",
+        "href": "",
+        "tag": "",
+        "screencast_before_id": 1666,
+        "screencast_after_id": 1667
+      }
+    },
+    {
+      "step_id": 8,
+      "action": {
+        "type": "click",
+        "selector": "#basic_ttcnGioiTinh",
+        "button": "left",
+        "element_name": "Sex",
+        "element_text": "",
+        "selector_source": "id",
+        "fallback_selectors": [
+          "input[type=\"search\"]:near(:text(\"Sex\"))",
+          "role=combobox:name=Sex",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "role": "combobox",
+        "role_name": "Sex"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "#basic_ttcnGioiTinh",
+        "timeout_ms": 5000
+      },
+      "description": "Click Sex",
+      "goal": "Click Sex",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          12136
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "#basic_ttcnGioiTinh",
+        "selector_source": "id",
+        "fallback_selectors": [
+          "input[type=\"search\"]:near(:text(\"Sex\"))",
+          "role=combobox:name=Sex",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "role": "combobox",
+        "role_name": "Sex",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 1667,
+        "screencast_after_id": 1668
+      }
+    },
+    {
+      "step_id": 9,
+      "action": {
+        "type": "click",
+        "selector": "form:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3)",
+        "button": "left",
+        "element_name": "Surname (Last name) Middle and given name (First name) Date of birth * Full Only year is known Sex M Male Nationality India Identity Card Email Agree to create ",
+        "element_text": "",
+        "selector_source": "css-path",
+        "role_name": "Surname (Last name) Middle and given name (First name) Date of birth * Full Only year is known Sex M Male Nationality India Identity Card Email Agree to create "
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "form:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3)",
+        "timeout_ms": 5000
+      },
+      "description": "Click Surname (Last name) Middle and given name (First name) Date of birth * Full Only year is known Sex M Male Nationality India Identity Card Email Agree to create ",
+      "goal": "Click Surname (Last name) Middle and given name (First name) Date of birth * Full Only year is known Sex M Male Nationality India Identity Card Email Agree to create",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          12138
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "form:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3)",
+        "selector_source": "css-path",
+        "role_name": "Surname (Last name) Middle and given name (First name) Date of birth * Full Only year is known Sex M Male Nationality India Identity Card Email Agree to create ",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 1668
+      }
+    }
+  ],
+  "metadata": {
+    "generation_warnings": [
+      {
+        "event_id": 12102,
+        "reason": "browser-use click selector missing (kept as opaque for modal detection)"
+      },
+      {
+        "event_id": 12110,
+        "reason": "browser-use action replace_file not implemented"
+      },
+      {
+        "event_id": 12114,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 12116,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 12118,
+        "reason": "browser-use upload selector missing"
+      },
+      {
+        "event_id": 12120,
+        "reason": "filtered failed browser-use diagnostic action"
+      },
+      {
+        "event_id": 12122,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 12124,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 12126,
+        "reason": "browser-use upload selector missing"
+      },
+      {
+        "event_id": 12128,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 12130,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 12132,
+        "reason": "converted date-like input recording into date-picker opener click"
+      },
+      {
+        "event_id": 12096,
+        "reason": "compiled modal declaration actions into accept_declaration_modal"
+      },
+      {
+        "event_id": 12108,
+        "reason": "compiled modal declaration actions into accept_declaration_modal"
+      },
+      {
+        "event_id": null,
+        "reason": "replaced internal browser start URL with first recorded page URL"
+      }
+    ]
+  }
+}

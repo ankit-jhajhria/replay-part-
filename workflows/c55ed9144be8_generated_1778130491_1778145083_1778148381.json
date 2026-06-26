@@ -1,0 +1,1932 @@
+{
+  "schema_version": 1,
+  "workflow_id": "c55ed9144be8_generated_1778130491",
+  "source_session_id": "c55ed9144be8",
+  "created_at": "2026-05-07T10:38:11+05:30",
+  "name": "c55ed9144be8_generated_1778130491_1778145083",
+  "start_url": "https://evisa.gov.vn/e-visa/foreigners",
+  "parameters": {},
+  "steps": [
+    {
+      "step_id": 1,
+      "action": {
+        "type": "accept_declaration_modal",
+        "checkbox_labels": [],
+        "next_button_name": "Next",
+        "modal_selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "modal_text": "Next"
+      },
+      "validation": {
+        "type": "modalGone",
+        "selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "text": "Next",
+        "timeout_ms": 5000
+      },
+      "description": "Accept declaration modal",
+      "source": {
+        "actor": "compiled",
+        "event_ids": [
+          4104,
+          4105,
+          4106,
+          4107,
+          4108,
+          4109
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_after_id": 202
+      }
+    },
+    {
+      "step_id": 2,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[1]/div[2]/div/div[1]/div/div[1]/div/div[3]/button",
+        "button": "left",
+        "element_name": "Apply now",
+        "element_text": "",
+        "selector_source": "xpath",
+        "role_name": "Apply now",
+        "nearby_label_text": "Apply now",
+        "xpath": "html/body/div[1]/div[2]/div/div[1]/div/div[1]/div/div[3]/button"
+      },
+      "validation": {
+        "type": "urlMatches",
+        "pattern": "https://evisa\\.gov\\.vn/e\\-visa/foreigners.*"
+      },
+      "description": "Click Apply now",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4110
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "selector": "xpath=html/body/div[1]/div[2]/div/div[1]/div/div[1]/div/div[3]/button",
+        "selector_source": "xpath",
+        "role_name": "Apply now",
+        "nearby_label_text": "Apply now",
+        "xpath": "html/body/div[1]/div[2]/div/div[1]/div/div[1]/div/div[3]/button",
+        "href": "",
+        "tag": "button",
+        "url_after": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 202,
+        "screencast_after_id": 205
+      }
+    },
+    {
+      "step_id": 3,
+      "action": {
+        "type": "click",
+        "selector": "role=button:name=1 Fill out the Application form",
+        "button": "left",
+        "element_name": "1 Fill out the Application form",
+        "element_text": "",
+        "selector_source": "role-name",
+        "fallback_selectors": [
+          "xpath=html/body/div[1]/div[2]/div[2]/div/div[1]/div"
+        ],
+        "semantic_selectors": [
+          "role=button:name=1 Fill out the Application form"
+        ],
+        "role": "button",
+        "role_name": "1 Fill out the Application form",
+        "nearby_label_text": "1 Fill out the Application form",
+        "xpath": "html/body/div[1]/div[2]/div[2]/div/div[1]/div"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "role=button:name=1 Fill out the Application form",
+        "timeout_ms": 5000
+      },
+      "description": "Click 1 Fill out the Application form",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4113
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=button:name=1 Fill out the Application form",
+        "selector_source": "role-name",
+        "fallback_selectors": [
+          "xpath=html/body/div[1]/div[2]/div[2]/div/div[1]/div"
+        ],
+        "semantic_selectors": [
+          "role=button:name=1 Fill out the Application form"
+        ],
+        "role": "button",
+        "role_name": "1 Fill out the Application form",
+        "nearby_label_text": "1 Fill out the Application form",
+        "xpath": "html/body/div[1]/div[2]/div[2]/div/div[1]/div",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 205,
+        "screencast_after_id": 221
+      }
+    },
+    {
+      "step_id": 4,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4129
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 221,
+        "screencast_after_id": 225
+      }
+    },
+    {
+      "step_id": 5,
+      "action": {
+        "type": "upload_file",
+        "path": "/home/user/autowser_2/uploads/photo.png",
+        "element_name": "Upload Icon",
+        "element_text": "",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div/img",
+        "file_selector": "input[type=\"file\"]",
+        "selector_source": "xpath",
+        "role_name": "Upload Icon",
+        "nearby_label_text": "Upload Icon",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div/img",
+        "upload_context": {
+          "nearby_label_text": "Upload Icon",
+          "role_name": "Upload Icon",
+          "element_name": "Upload Icon",
+          "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div/img",
+          "filename": "photo.png",
+          "file_stem": "photo",
+          "document_hint": "photo"
+        }
+      },
+      "validation": {
+        "type": "fileSelected",
+        "selector": "input[type=\"file\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Upload photo.png",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4133
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div/img",
+        "selector_source": "xpath",
+        "role_name": "Upload Icon",
+        "nearby_label_text": "Upload Icon",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/div/div/label/div[2]/div/img",
+        "href": "",
+        "tag": "img",
+        "screencast_before_id": 225,
+        "screencast_after_id": 226
+      }
+    },
+    {
+      "step_id": 6,
+      "action": {
+        "type": "upload_file",
+        "path": "/home/user/autowser_2/uploads/passport.jpg",
+        "element_name": "",
+        "element_text": "",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[2]/div/div[2]/div/div/div/div[1]/div",
+        "file_selector": "input[type=\"file\"]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[2]/div/div[2]/div/div/div/div[1]/div",
+        "upload_context": {
+          "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[2]/div/div[2]/div/div/div/div[1]/div",
+          "filename": "passport.jpg",
+          "file_stem": "passport",
+          "document_hint": "passport"
+        }
+      },
+      "validation": {
+        "type": "fileSelected",
+        "selector": "input[type=\"file\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Upload passport.jpg",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4134
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[2]/div/div[2]/div/div/div/div[1]/div",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/div/div[2]/div[2]/div/div[2]/div/div/div/div[1]/div",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 226,
+        "screencast_after_id": 227
+      }
+    },
+    {
+      "step_id": 7,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnHo\"]",
+        "text": "Sharma",
+        "element_name": "Surname\u00a0(Last name)",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))",
+          "input[id=\"basic_ttcnHo\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[2]/div[1]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname\u00a0(Last name)",
+        "nearby_label_text": "Surname\u00a0(Last name)",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[2]/div[1]/div/div[2]/div/div/input"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnHo\"]",
+        "text": "Sharma",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Surname\u00a0(Last name)",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4135
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnHo\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[2]/div[1]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname\u00a0(Last name)",
+        "nearby_label_text": "Surname\u00a0(Last name)",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[2]/div[1]/div/div[2]/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 227,
+        "screencast_after_id": 228
+      }
+    },
+    {
+      "step_id": 8,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnDemVaTen\"]",
+        "text": "Anirudh Kumar",
+        "element_name": "Middle and given name\u00a0(First name) *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Middle and given name (First name) *\"))",
+          "input[id=\"basic_ttcnDemVaTen\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[2]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Middle and given name (First name) *\"))"
+        ],
+        "id": "basic_ttcnDemVaTen",
+        "role_name": "Middle and given name\u00a0(First name) *",
+        "nearby_label_text": "Middle and given name\u00a0(First name) *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[2]/div/div[2]/div/div/input"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnDemVaTen\"]",
+        "text": "Anirudh Kumar",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Middle and given name\u00a0(First name) *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4136
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Middle and given name (First name) *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnDemVaTen\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[2]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Middle and given name (First name) *\"))"
+        ],
+        "id": "basic_ttcnDemVaTen",
+        "role_name": "Middle and given name\u00a0(First name) *",
+        "nearby_label_text": "Middle and given name\u00a0(First name) *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[2]/div/div[2]/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 228,
+        "screencast_after_id": 229
+      }
+    },
+    {
+      "step_id": 9,
+      "action": {
+        "type": "click",
+        "selector": "input[id=\"basic_ttcnNgayThangNamSinhStr\"]",
+        "button": "left",
+        "element_name": "01/07/2000",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"01/07/2000\"))",
+          "input[id=\"basic_ttcnNgayThangNamSinhStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[3]/div[2]/div/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"01/07/2000\"))"
+        ],
+        "id": "basic_ttcnNgayThangNamSinhStr",
+        "role_name": "01/07/2000",
+        "nearby_label_text": "01/07/2000",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[3]/div[2]/div/div/div/div/div/input"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "input[id=\"basic_ttcnNgayThangNamSinhStr\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Open date picker for 01/07/2000",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4137
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"01/07/2000\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnNgayThangNamSinhStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[3]/div[2]/div/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"01/07/2000\"))"
+        ],
+        "id": "basic_ttcnNgayThangNamSinhStr",
+        "role_name": "01/07/2000",
+        "nearby_label_text": "01/07/2000",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[3]/div[2]/div/div/div/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 229,
+        "screencast_after_id": 230
+      }
+    },
+    {
+      "step_id": 10,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[8]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[1]/div",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[8]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[1]/div"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "xpath=html/body/div[8]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[1]/div",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[8]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[1]/div",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4138
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[8]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[1]/div",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[8]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[1]/div",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 230,
+        "screencast_after_id": 231
+      }
+    },
+    {
+      "step_id": 11,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnCccd\"]",
+        "text": "XXXXXXX",
+        "element_name": "Identity Card",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Identity Card\"))",
+          "input[id=\"basic_ttcnCccd\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[6]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Identity Card\"))"
+        ],
+        "id": "basic_ttcnCccd",
+        "role_name": "Identity Card",
+        "nearby_label_text": "Identity Card",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[6]/div/div[2]/div/div/input"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnCccd\"]",
+        "text": "XXXXXXX",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Identity Card",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4139
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Identity Card\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnCccd\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[6]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Identity Card\"))"
+        ],
+        "id": "basic_ttcnCccd",
+        "role_name": "Identity Card",
+        "nearby_label_text": "Identity Card",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[6]/div/div[2]/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 231,
+        "screencast_after_id": 232
+      }
+    },
+    {
+      "step_id": 12,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnEmail\"]",
+        "text": "anirudh.sharma93@gmail.com",
+        "element_name": "Email *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Email *\"))",
+          "input[id=\"basic_ttcnEmail\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[7]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Email *\"))"
+        ],
+        "id": "basic_ttcnEmail",
+        "role_name": "Email *",
+        "nearby_label_text": "Email *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[7]/div/div[2]/div/div/input"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnEmail\"]",
+        "text": "anirudh.sharma93@gmail.com",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Email *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4140
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Email *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnEmail\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[7]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Email *\"))"
+        ],
+        "id": "basic_ttcnEmail",
+        "role_name": "Email *",
+        "nearby_label_text": "Email *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[7]/div/div[2]/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 232,
+        "screencast_after_id": 233
+      }
+    },
+    {
+      "step_id": 13,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnConfirmEmail\"]",
+        "text": "anirudh.sharma93@gmail.com",
+        "element_name": "Re-enter Email *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Re-enter Email *\"))",
+          "input[id=\"basic_ttcnConfirmEmail\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[11]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Re-enter Email *\"))"
+        ],
+        "id": "basic_ttcnConfirmEmail",
+        "role_name": "Re-enter Email *",
+        "nearby_label_text": "Re-enter Email *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[11]/div/div[2]/div/div/input"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnConfirmEmail\"]",
+        "text": "anirudh.sharma93@gmail.com",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Re-enter Email *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4141
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Re-enter Email *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnConfirmEmail\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[11]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Re-enter Email *\"))"
+        ],
+        "id": "basic_ttcnConfirmEmail",
+        "role_name": "Re-enter Email *",
+        "nearby_label_text": "Re-enter Email *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[11]/div/div[2]/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 233,
+        "screencast_after_id": 234
+      }
+    },
+    {
+      "step_id": 14,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnTonGiao\"]",
+        "text": "Hindu",
+        "element_name": "Religion *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Religion *\"))",
+          "input[id=\"basic_ttcnTonGiao\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[9]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Religion *\"))"
+        ],
+        "id": "basic_ttcnTonGiao",
+        "role_name": "Religion *",
+        "nearby_label_text": "Religion *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[9]/div/div[2]/div/div/input"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnTonGiao\"]",
+        "text": "Hindu",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Religion *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4142
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Religion *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnTonGiao\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[9]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Religion *\"))"
+        ],
+        "id": "basic_ttcnTonGiao",
+        "role_name": "Religion *",
+        "nearby_label_text": "Religion *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[9]/div/div[2]/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 234,
+        "screencast_after_id": 235
+      }
+    },
+    {
+      "step_id": 15,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnNoiSinh\"]",
+        "text": "Kolkata, West Bengal, India",
+        "element_name": "Place of birth *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Place of birth *\"))",
+          "input[id=\"basic_ttcnNoiSinh\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[10]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Place of birth *\"))"
+        ],
+        "id": "basic_ttcnNoiSinh",
+        "role_name": "Place of birth *",
+        "nearby_label_text": "Place of birth *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[10]/div/div[2]/div/div/input"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnNoiSinh\"]",
+        "text": "Kolkata, West Bengal, India",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Place of birth *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4143
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Place of birth *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnNoiSinh\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[10]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Place of birth *\"))"
+        ],
+        "id": "basic_ttcnNoiSinh",
+        "role_name": "Place of birth *",
+        "nearby_label_text": "Place of birth *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[3]/div[10]/div/div[2]/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 235,
+        "screencast_after_id": 236
+      }
+    },
+    {
+      "step_id": 16,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[4]/div/div[2]/div/label[1]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[4]/div/div[2]/div/label[1]"
+      },
+      "validation": {
+        "type": "checked",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[4]/div/div[2]/div/label[1]",
+        "label_text": "",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[4]/div/div[2]/div/label[1]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4144
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[4]/div/div[2]/div/label[1]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[4]/div/div[2]/div/label[1]",
+        "href": "",
+        "tag": "label",
+        "screencast_before_id": 236,
+        "screencast_after_id": 237
+      }
+    },
+    {
+      "step_id": 17,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[5]/div/div[2]/div/label[1]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[5]/div/div[2]/div/label[1]"
+      },
+      "validation": {
+        "type": "checked",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[5]/div/div[2]/div/label[1]",
+        "label_text": "",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[5]/div/div[2]/div/label[1]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4145
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[5]/div/div[2]/div/label[1]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[5]/div/div[2]/div/label[1]",
+        "href": "",
+        "tag": "label",
+        "screencast_before_id": 237,
+        "screencast_after_id": 238
+      }
+    },
+    {
+      "step_id": 18,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[6]/div/div[2]/div/label[1]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[6]/div/div[2]/div/label[1]"
+      },
+      "validation": {
+        "type": "checked",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[6]/div/div[2]/div/label[1]",
+        "label_text": "",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[6]/div/div[2]/div/label[1]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4146
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[6]/div/div[2]/div/label[1]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[3]/div/div[6]/div/div[2]/div/label[1]",
+        "href": "",
+        "tag": "label",
+        "screencast_before_id": 238,
+        "screencast_after_id": 239
+      }
+    },
+    {
+      "step_id": 19,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[2]/div/div/div/div/div/label[1]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[2]/div/div/div/div/div/label[1]"
+      },
+      "validation": {
+        "type": "checked",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[2]/div/div/div/div/div/label[1]",
+        "label_text": "",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[2]/div/div/div/div/div/label[1]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4147
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[2]/div/div/div/div/div/label[1]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[2]/div/div/div/div/div/label[1]",
+        "href": "",
+        "tag": "label",
+        "screencast_before_id": 239,
+        "screencast_after_id": 240
+      }
+    },
+    {
+      "step_id": 20,
+      "action": {
+        "type": "click",
+        "selector": "input[id=\"basic_nddnTtdtTuNgayStr\"]",
+        "button": "left",
+        "element_name": "Grant e-Visa valid from *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Grant e-Visa valid from *\"))",
+          "input[id=\"basic_nddnTtdtTuNgayStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[3]/div/div[2]/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Grant e-Visa valid from *\"))"
+        ],
+        "id": "basic_nddnTtdtTuNgayStr",
+        "role_name": "Grant e-Visa valid from *",
+        "nearby_label_text": "Grant e-Visa valid from *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[3]/div/div[2]/div/div/div/div/input"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "input[id=\"basic_nddnTtdtTuNgayStr\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Open date picker for Grant e-Visa valid from *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4148
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Grant e-Visa valid from *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_nddnTtdtTuNgayStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[3]/div/div[2]/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Grant e-Visa valid from *\"))"
+        ],
+        "id": "basic_nddnTtdtTuNgayStr",
+        "role_name": "Grant e-Visa valid from *",
+        "nearby_label_text": "Grant e-Visa valid from *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[3]/div/div[2]/div/div/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 240,
+        "screencast_after_id": 241
+      }
+    },
+    {
+      "step_id": 21,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[9]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[7]/div",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[9]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[7]/div"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "xpath=html/body/div[9]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[7]/div",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[9]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[7]/div",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4149
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[9]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[7]/div",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[9]/div/div/div/div/div[1]/div[2]/table/tbody/tr[3]/td[7]/div",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 241,
+        "screencast_after_id": 242
+      }
+    },
+    {
+      "step_id": 22,
+      "action": {
+        "type": "click",
+        "selector": "input[id=\"basic_nddnTtdtDenNgayStr\"]",
+        "button": "left",
+        "element_name": "To *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"To *\"))",
+          "input[id=\"basic_nddnTtdtDenNgayStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[4]/div/div[2]/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"To *\"))"
+        ],
+        "id": "basic_nddnTtdtDenNgayStr",
+        "role_name": "To *",
+        "nearby_label_text": "To *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[4]/div/div[2]/div/div/div/div/input"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "input[id=\"basic_nddnTtdtDenNgayStr\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Open date picker for To *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4150
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"To *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_nddnTtdtDenNgayStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[4]/div/div[2]/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"To *\"))"
+        ],
+        "id": "basic_nddnTtdtDenNgayStr",
+        "role_name": "To *",
+        "nearby_label_text": "To *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[4]/div[2]/div/div[4]/div/div[2]/div/div/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 242,
+        "screencast_after_id": 243
+      }
+    },
+    {
+      "step_id": 23,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[10]/div/div/div/div/div[1]/div[2]/table/tbody/tr[1]/td[7]/div",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[10]/div/div/div/div/div[1]/div[2]/table/tbody/tr[1]/td[7]/div"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "xpath=html/body/div[10]/div/div/div/div/div[1]/div[2]/table/tbody/tr[1]/td[7]/div",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[10]/div/div/div/div/div[1]/div[2]/table/tbody/tr[1]/td[7]/div",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4151
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[10]/div/div/div/div/div[1]/div[2]/table/tbody/tr[1]/td[7]/div",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[10]/div/div/div/div/div[1]/div[2]/table/tbody/tr[1]/td[7]/div",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 243,
+        "screencast_after_id": 244
+      }
+    },
+    {
+      "step_id": 24,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_hcSo\"]",
+        "text": "N3847291",
+        "element_name": "Passport *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Passport *\"))",
+          "input[id=\"basic_hcSo\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Passport *\"))"
+        ],
+        "id": "basic_hcSo",
+        "role_name": "Passport *",
+        "nearby_label_text": "Passport *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/input"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_hcSo\"]",
+        "text": "N3847291",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Passport *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4152
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Passport *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_hcSo\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Passport *\"))"
+        ],
+        "id": "basic_hcSo",
+        "role_name": "Passport *",
+        "nearby_label_text": "Passport *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[1]/div/div[2]/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 244,
+        "screencast_after_id": 245
+      }
+    },
+    {
+      "step_id": 25,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_hcNoiCap\"]",
+        "text": "Passport Seva Kendra, Kolkata",
+        "element_name": "Issuing Authority/Place of issue",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Issuing Authority/Place of issue\"))",
+          "input[id=\"basic_hcNoiCap\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[2]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Issuing Authority/Place of issue\"))"
+        ],
+        "id": "basic_hcNoiCap",
+        "role_name": "Issuing Authority/Place of issue",
+        "nearby_label_text": "Issuing Authority/Place of issue",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[2]/div/div[2]/div/div/input"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_hcNoiCap\"]",
+        "text": "Passport Seva Kendra, Kolkata",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Issuing Authority/Place of issue",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4153
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Issuing Authority/Place of issue\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_hcNoiCap\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[2]/div/div[2]/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Issuing Authority/Place of issue\"))"
+        ],
+        "id": "basic_hcNoiCap",
+        "role_name": "Issuing Authority/Place of issue",
+        "nearby_label_text": "Issuing Authority/Place of issue",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[2]/div/div[2]/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 245,
+        "screencast_after_id": 246
+      }
+    },
+    {
+      "step_id": 26,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[3]/div/div[2]/div/div/div/div",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[3]/div/div[2]/div/div/div/div"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[3]/div/div[2]/div/div/div/div",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[3]/div/div[2]/div/div/div/div",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4154
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[3]/div/div[2]/div/div/div/div",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[3]/div/div[2]/div/div/div/div",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 246,
+        "screencast_after_id": 247
+      }
+    },
+    {
+      "step_id": 27,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[11]/div/div/div/div[2]/div[1]/div/div/div[1]",
+        "button": "left",
+        "element_name": "Ordinary passport",
+        "element_text": "",
+        "selector_source": "xpath",
+        "role_name": "Ordinary passport",
+        "nearby_label_text": "Ordinary passport",
+        "xpath": "html/body/div[11]/div/div/div/div[2]/div[1]/div/div/div[1]"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "xpath=html/body/div[11]/div/div/div/div[2]/div[1]/div/div/div[1]",
+        "timeout_ms": 5000
+      },
+      "description": "Click Ordinary passport",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4155
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[11]/div/div/div/div[2]/div[1]/div/div/div[1]",
+        "selector_source": "xpath",
+        "role_name": "Ordinary passport",
+        "nearby_label_text": "Ordinary passport",
+        "xpath": "html/body/div[11]/div/div/div/div[2]/div[1]/div/div/div[1]",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 247,
+        "screencast_after_id": 248
+      }
+    },
+    {
+      "step_id": 28,
+      "action": {
+        "type": "click",
+        "selector": "input[id=\"basic_hcNgayCapStr\"]",
+        "button": "left",
+        "element_name": "Date of issue *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Date of issue *\"))",
+          "input[id=\"basic_hcNgayCapStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[4]/div/div[2]/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Date of issue *\"))"
+        ],
+        "id": "basic_hcNgayCapStr",
+        "role_name": "Date of issue *",
+        "nearby_label_text": "Date of issue *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[4]/div/div[2]/div/div/div/div/input"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "input[id=\"basic_hcNgayCapStr\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Open date picker for Date of issue *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4156
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Date of issue *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_hcNgayCapStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[4]/div/div[2]/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Date of issue *\"))"
+        ],
+        "id": "basic_hcNgayCapStr",
+        "role_name": "Date of issue *",
+        "nearby_label_text": "Date of issue *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[4]/div/div[2]/div/div/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 248,
+        "screencast_after_id": 249
+      }
+    },
+    {
+      "step_id": 29,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[6]/div",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[6]/div"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[6]/div",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[6]/div",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4157
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[6]/div",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[6]/div",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 249,
+        "screencast_after_id": 250
+      }
+    },
+    {
+      "step_id": 30,
+      "action": {
+        "type": "click",
+        "selector": "input[id=\"basic_hcGiaTriDenStr\"]",
+        "button": "left",
+        "element_name": "Expiry date *",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Expiry date *\"))",
+          "input[id=\"basic_hcGiaTriDenStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[5]/div/div[2]/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Expiry date *\"))"
+        ],
+        "id": "basic_hcGiaTriDenStr",
+        "role_name": "Expiry date *",
+        "nearby_label_text": "Expiry date *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[5]/div/div[2]/div/div/div/div/input"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "input[id=\"basic_hcGiaTriDenStr\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Open date picker for Expiry date *",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4158
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Expiry date *\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_hcGiaTriDenStr\"]",
+          "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[5]/div/div[2]/div/div/div/div/input"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Expiry date *\"))"
+        ],
+        "id": "basic_hcGiaTriDenStr",
+        "role_name": "Expiry date *",
+        "nearby_label_text": "Expiry date *",
+        "xpath": "html/body/div[1]/div[2]/div[3]/div/div/div/form/div[5]/div[2]/div/div[2]/div[5]/div/div[2]/div/div/div/div/input",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 250,
+        "screencast_after_id": 251
+      }
+    },
+    {
+      "step_id": 31,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[13]/div/div/div/div/div[1]/div[1]/button[2]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[13]/div/div/div/div/div[1]/div[1]/button[2]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[13]/div/div/div/div/div[1]/div[1]/button[2]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[13]/div/div/div/div/div[1]/div[1]/button[2]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4159
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[13]/div/div/div/div/div[1]/div[1]/button[2]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[13]/div/div/div/div/div[1]/div[1]/button[2]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 251,
+        "screencast_after_id": 252
+      }
+    },
+    {
+      "step_id": 32,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4160
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 252,
+        "screencast_after_id": 253
+      }
+    },
+    {
+      "step_id": 33,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4161
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 253,
+        "screencast_after_id": 254
+      }
+    },
+    {
+      "step_id": 34,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4162
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 254,
+        "screencast_after_id": 255
+      }
+    },
+    {
+      "step_id": 35,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4163
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[1]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 255,
+        "screencast_after_id": 256
+      }
+    },
+    {
+      "step_id": 36,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4164
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 256,
+        "screencast_after_id": 257
+      }
+    },
+    {
+      "step_id": 37,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4165
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 257,
+        "screencast_after_id": 258
+      }
+    },
+    {
+      "step_id": 38,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4166
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 258,
+        "screencast_after_id": 259
+      }
+    },
+    {
+      "step_id": 39,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4167
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 259,
+        "screencast_after_id": 260
+      }
+    },
+    {
+      "step_id": 40,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4168
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 260,
+        "screencast_after_id": 261
+      }
+    },
+    {
+      "step_id": 41,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "timeout_ms": 5000
+      },
+      "description": "Click xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4169
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "selector_source": "xpath",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[1]/button[3]",
+        "href": "",
+        "tag": "button",
+        "screencast_before_id": 261,
+        "screencast_after_id": 262
+      }
+    },
+    {
+      "step_id": 42,
+      "action": {
+        "type": "click",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[4]",
+        "button": "left",
+        "element_name": "7",
+        "element_text": "",
+        "selector_source": "xpath",
+        "role_name": "7",
+        "nearby_label_text": "7",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[4]"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[4]",
+        "timeout_ms": 5000
+      },
+      "description": "Click 7",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4170
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "xpath=html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[4]",
+        "selector_source": "xpath",
+        "role_name": "7",
+        "nearby_label_text": "7",
+        "xpath": "html/body/div[12]/div/div/div/div/div[1]/div[2]/table/tbody/tr[2]/td[4]",
+        "href": "",
+        "tag": "td",
+        "screencast_before_id": 262,
+        "screencast_after_id": 263
+      }
+    },
+    {
+      "step_id": 43,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 700
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 700",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          4171
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector_source": "missing",
+        "href": "",
+        "tag": "",
+        "screencast_before_id": 263
+      }
+    }
+  ],
+  "metadata": {
+    "generation_warnings": [
+      {
+        "event_id": 4125,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 4126,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 4127,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 4128,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 4131,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 4132,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 4133,
+        "reason": "upload selector augmented with recorded slot context"
+      },
+      {
+        "event_id": 4134,
+        "reason": "upload selector augmented with recorded slot context"
+      },
+      {
+        "event_id": 4135,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 4136,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 4137,
+        "reason": "converted date-like input recording into date-picker opener click"
+      },
+      {
+        "event_id": 4139,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 4140,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 4141,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 4142,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 4143,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 4148,
+        "reason": "converted date-like input recording into date-picker opener click"
+      },
+      {
+        "event_id": 4150,
+        "reason": "converted date-like input recording into date-picker opener click"
+      },
+      {
+        "event_id": 4152,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 4153,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 4156,
+        "reason": "converted date-like input recording into date-picker opener click"
+      },
+      {
+        "event_id": 4158,
+        "reason": "converted date-like input recording into date-picker opener click"
+      },
+      {
+        "event_id": 4109,
+        "reason": "compiled modal declaration actions into accept_declaration_modal"
+      },
+      {
+        "event_id": 4123,
+        "reason": "compiled modal declaration actions into accept_declaration_modal"
+      },
+      {
+        "event_id": 4115,
+        "reason": "removed no-op navigation during workflow generation"
+      },
+      {
+        "event_id": 4124,
+        "reason": "removed duplicated origin re-entry flow captured after target page was already reached"
+      },
+      {
+        "event_id": null,
+        "reason": "replaced internal browser start URL with first recorded page URL"
+      }
+    ]
+  }
+}

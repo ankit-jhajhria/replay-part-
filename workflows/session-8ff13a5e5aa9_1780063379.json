@@ -1,0 +1,5325 @@
+{
+  "schema_version": 1,
+  "workflow_id": "wf_20260529_191154_62c0",
+  "source_session_id": "8ff13a5e5aa9",
+  "created_at": "2026-05-29T19:32:58+05:30",
+  "name": "session-8ff13a5e5aa9",
+  "start_url": "https://evisa.gov.vn/e-visa/foreigners",
+  "parameters": {},
+  "steps": [
+    {
+      "step_id": 1,
+      "action": {
+        "type": "navigate",
+        "url": "https://evisa.gov.vn/e-visa/foreigners",
+        "cdp_method": "Page.navigate",
+        "cdp_params": {
+          "url": "https://evisa.gov.vn/e-visa/foreigners",
+          "transitionType": "address_bar"
+        }
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "body",
+        "timeout_ms": 5000
+      },
+      "description": "Navigate to https://evisa.gov.vn/e-visa/foreigners",
+      "goal": "Navigate to https://evisa.gov.vn/e-visa/foreigners",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54130
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24062,
+        "screencast_after_id": 24066
+      }
+    },
+    {
+      "step_id": 2,
+      "action": {
+        "type": "click",
+        "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3) > label > span:nth-of-type(2) > div > p > span",
+        "button": "left",
+        "element_name": "Confirm compliance with Vietnamese laws upon entry",
+        "element_text": "Confirm compliance with Vietnamese laws upon entry",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 810.0703125,
+            "y": 735.5,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 810.0703125,
+            "y": 735.5,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3) > label > span:nth-of-type(2) > div > p > span",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Confirm compliance with Vietnamese laws upon entry",
+        "visible_text": "Confirm compliance with Vietnamese laws upon entry",
+        "nearby_label_text": "Confirm compliance with Vietnamese laws upon entry",
+        "css_path": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3) > label > span:nth-of-type(2) > div > p > span",
+        "x": 810.0703125,
+        "y": 735.5,
+        "ancestor_roles": [
+          {
+            "role": "label",
+            "name": "Confirm compliance with Vietnamese laws upon entry"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Confirm compliance with Vietnamese laws upon entry"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3) > label > span:nth-of-type(2) > div > p > span",
+        "timeout_ms": 5000
+      },
+      "description": "Click Confirm compliance with Vietnamese laws upon entry",
+      "goal": "Click Confirm compliance with Vietnamese laws upon entry",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54141
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3) > label > span:nth-of-type(2) > div > p > span",
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3) > label > span:nth-of-type(2) > div > p > span",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Confirm compliance with Vietnamese laws upon entry",
+        "visible_text": "Confirm compliance with Vietnamese laws upon entry",
+        "nearby_label_text": "Confirm compliance with Vietnamese laws upon entry",
+        "css_path": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3) > label > span:nth-of-type(2) > div > p > span",
+        "x": 810.0703125,
+        "y": 735.5,
+        "ancestor_roles": [
+          {
+            "role": "label",
+            "name": "Confirm compliance with Vietnamese laws upon entry"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Confirm compliance with Vietnamese laws upon entry",
+        "href": "",
+        "tag": "span",
+        "screencast_before_id": 24066,
+        "screencast_after_id": 24069
+      }
+    },
+    {
+      "step_id": 3,
+      "action": {
+        "type": "click",
+        "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4) > label > span:nth-of-type(2) > div > p > span",
+        "button": "left",
+        "element_name": "Confirmation of reading carefully instructions and having completed application",
+        "element_text": "Confirmation of reading carefully instructions and having completed application",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 917.921875,
+            "y": 779.5,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 917.921875,
+            "y": 779.5,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4) > label > span:nth-of-type(2) > div > p > span",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Confirmation of reading carefully instructions and having completed application",
+        "visible_text": "Confirmation of reading carefully instructions and having completed application",
+        "nearby_label_text": "Confirmation of reading carefully instructions and having completed application",
+        "css_path": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4) > label > span:nth-of-type(2) > div > p > span",
+        "x": 917.921875,
+        "y": 779.5,
+        "ancestor_roles": [
+          {
+            "role": "label",
+            "name": "Confirmation of reading carefully instructions and having co"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Confirmation of reading carefully instructions and having co"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4) > label > span:nth-of-type(2) > div > p > span",
+        "timeout_ms": 5000
+      },
+      "description": "Click Confirmation of reading carefully instructions and having completed application",
+      "goal": "Click Confirmation of reading carefully instructions and having completed application",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54145
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4) > label > span:nth-of-type(2) > div > p > span",
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4) > label > span:nth-of-type(2) > div > p > span",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Confirmation of reading carefully instructions and having completed application",
+        "visible_text": "Confirmation of reading carefully instructions and having completed application",
+        "nearby_label_text": "Confirmation of reading carefully instructions and having completed application",
+        "css_path": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4) > label > span:nth-of-type(2) > div > p > span",
+        "x": 917.921875,
+        "y": 779.5,
+        "ancestor_roles": [
+          {
+            "role": "label",
+            "name": "Confirmation of reading carefully instructions and having co"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Confirmation of reading carefully instructions and having co",
+        "href": "",
+        "tag": "span",
+        "screencast_before_id": 24069,
+        "screencast_after_id": 24072
+      }
+    },
+    {
+      "step_id": 4,
+      "action": {
+        "type": "click",
+        "selector": "role=button:name=Next",
+        "button": "left",
+        "element_name": "Next",
+        "element_text": "Next",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 1052.5,
+            "y": 869.0,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 1052.5,
+            "y": 869.0,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=button:name=Next",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "text=\"Next\"",
+            "source": "text",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "text=\"Next\"",
+          "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)"
+        ],
+        "semantic_selectors": [
+          "role=button:name=Next",
+          "text=\"Next\""
+        ],
+        "role": "button",
+        "role_name": "Next",
+        "visible_text": "Next",
+        "css_path": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)",
+        "x": 1052.5,
+        "y": 869.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=button;name=Next"
+      },
+      "validation": {
+        "type": "urlMatches",
+        "pattern": "https://evisa\\.gov\\.vn/e\\-visa/foreigners.*"
+      },
+      "description": "Click Next",
+      "goal": "Click Next",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54149
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "selector": "role=button:name=Next",
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=button:name=Next",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "text=\"Next\"",
+            "source": "text",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "text=\"Next\"",
+          "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)"
+        ],
+        "semantic_selectors": [
+          "role=button:name=Next",
+          "text=\"Next\""
+        ],
+        "role": "button",
+        "role_name": "Next",
+        "visible_text": "Next",
+        "css_path": "div:nth-of-type(6) > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)",
+        "x": 1052.5,
+        "y": 869.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=button;name=Next",
+        "href": "",
+        "tag": "button",
+        "url_after": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24072,
+        "screencast_after_id": 24078
+      }
+    },
+    {
+      "step_id": 5,
+      "action": {
+        "type": "upload_file",
+        "path": "/home/user/autowser/uploads/photo.png",
+        "file_selector": "input[type=\"file\"]#basic_anhMat",
+        "selector_source": "dom_set_input_files",
+        "cdp_method": "DOM.setFileInputFiles",
+        "cdp_params": {
+          "files": [
+            "/home/user/autowser/uploads/photo.png"
+          ],
+          "backendNodeId": 2834
+        }
+      },
+      "validation": {
+        "type": "fileSelected",
+        "selector": "input[type=\"file\"]#basic_anhMat",
+        "timeout_ms": 5000
+      },
+      "description": "Upload photo.png",
+      "goal": "Upload photo.png",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54161
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "input_type": "file",
+        "screencast_before_id": 24078,
+        "screencast_after_id": 24080
+      }
+    },
+    {
+      "step_id": 6,
+      "action": {
+        "type": "upload_file",
+        "path": "/home/user/autowser/uploads/passport.jpg",
+        "file_selector": "input[type=\"file\"]#basic_anhHoChieu",
+        "selector_source": "dom_set_input_files",
+        "cdp_method": "DOM.setFileInputFiles",
+        "cdp_params": {
+          "files": [
+            "/home/user/autowser/uploads/passport.jpg"
+          ],
+          "backendNodeId": 2860
+        }
+      },
+      "validation": {
+        "type": "fileSelected",
+        "selector": "input[type=\"file\"]#basic_anhHoChieu",
+        "timeout_ms": 5000
+      },
+      "description": "Upload passport.jpg",
+      "goal": "Upload passport.jpg",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54164
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "input_type": "file",
+        "screencast_before_id": 24080,
+        "screencast_after_id": 24083
+      }
+    },
+    {
+      "step_id": 7,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcnHo",
+        "text": "Sharma",
+        "element_name": "Surname (Last name)",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Surname (Last name)\"))",
+          "#basic_ttcnHo",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname (Last name)",
+        "nearby_label_text": "Surname (Last name)",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcnHo",
+        "text": "Sharma",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Surname (Last name)",
+      "goal": "Fill Surname (Last name)",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54168,
+          54169
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Surname (Last name)\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcnHo",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname (Last name)",
+        "nearby_label_text": "Surname (Last name)",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter surname",
+        "input_required": false,
+        "input_maxlength": "50",
+        "input_options": [],
+        "screencast_before_id": 24083,
+        "screencast_after_id": 24086
+      }
+    },
+    {
+      "step_id": 8,
+      "action": {
+        "type": "click",
+        "selector": "role=textbox:name=Surname (Last name)",
+        "button": "left",
+        "element_name": "Surname (Last name)",
+        "element_text": "",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 386.0,
+            "y": 598.0,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 386.0,
+            "y": 598.0,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=textbox:name=Surname (Last name)",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_ttcnHo",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "[placeholder=\"Enter surname\"]",
+            "source": "attr",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_ttcnHo",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_ttcnHo",
+          "[placeholder=\"Enter surname\"]"
+        ],
+        "semantic_selectors": [
+          "role=textbox:name=Surname (Last name)"
+        ],
+        "id": "basic_ttcnHo",
+        "role": "textbox",
+        "role_name": "Surname (Last name)",
+        "nearby_label_text": "Surname (Last name)",
+        "css_path": "#basic_ttcnHo",
+        "x": 386.0,
+        "y": 598.0,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=textbox;name=Surname (Last name)"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "role=textbox:name=Surname (Last name)",
+        "timeout_ms": 5000
+      },
+      "description": "Click Surname (Last name)",
+      "goal": "Click Surname (Last name)",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54172
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=textbox:name=Surname (Last name)",
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=textbox:name=Surname (Last name)",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_ttcnHo",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "[placeholder=\"Enter surname\"]",
+            "source": "attr",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_ttcnHo",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_ttcnHo",
+          "[placeholder=\"Enter surname\"]"
+        ],
+        "semantic_selectors": [
+          "role=textbox:name=Surname (Last name)"
+        ],
+        "id": "basic_ttcnHo",
+        "role": "textbox",
+        "role_name": "Surname (Last name)",
+        "nearby_label_text": "Surname (Last name)",
+        "css_path": "#basic_ttcnHo",
+        "x": 386.0,
+        "y": 598.0,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=textbox;name=Surname (Last name)",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 24086,
+        "screencast_after_id": 24091
+      }
+    },
+    {
+      "step_id": 9,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcnHo",
+        "text": "Sharma",
+        "element_name": "Surname (Last name)",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Surname (Last name)\"))",
+          "#basic_ttcnHo",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname (Last name)",
+        "nearby_label_text": "Surname (Last name)",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcnHo",
+        "text": "Sharma",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Surname (Last name)",
+      "goal": "Fill Surname (Last name)",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54180,
+          54181
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Surname (Last name)\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcnHo",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname (Last name)",
+        "nearby_label_text": "Surname (Last name)",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter surname",
+        "input_required": false,
+        "input_maxlength": "50",
+        "input_options": [],
+        "screencast_before_id": 24091,
+        "screencast_after_id": 24094
+      }
+    },
+    {
+      "step_id": 10,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcnDemVaTen",
+        "text": "Anirudh Kumar",
+        "element_name": "Middle and given name (First name)",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Middle and given name (First name)\"))",
+          "#basic_ttcnDemVaTen",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Middle and given name (First name)\"))"
+        ],
+        "id": "basic_ttcnDemVaTen",
+        "role_name": "Middle and given name (First name)",
+        "nearby_label_text": "Middle and given name (First name)",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcnDemVaTen",
+        "text": "Anirudh Kumar",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Middle and given name (First name)",
+      "goal": "Fill Middle and given name (First name)",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54184,
+          54185
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Middle and given name (First name)\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcnDemVaTen",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Middle and given name (First name)\"))"
+        ],
+        "id": "basic_ttcnDemVaTen",
+        "role_name": "Middle and given name (First name)",
+        "nearby_label_text": "Middle and given name (First name)",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter middle and given name",
+        "input_required": true,
+        "input_maxlength": "50",
+        "input_options": [],
+        "screencast_before_id": 24094,
+        "screencast_after_id": 24097
+      }
+    },
+    {
+      "step_id": 11,
+      "action": {
+        "type": "click",
+        "selector": "role=textbox:name=DD/MM/YYYY",
+        "button": "left",
+        "element_name": "DD/MM/YYYY",
+        "element_text": "",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 1139.0,
+            "y": 598.0,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 1139.0,
+            "y": 598.0,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=textbox:name=DD/MM/YYYY",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_ttcnNgayThangNamSinhStr",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "[placeholder=\"DD/MM/YYYY\"]",
+            "source": "attr",
+            "semantic": false,
+            "count": 6,
+            "unique": false
+          },
+          {
+            "selector": "[title=\"01/07/2000\"]",
+            "source": "attr",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_ttcnNgayThangNamSinhStr",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_ttcnNgayThangNamSinhStr",
+          "[placeholder=\"DD/MM/YYYY\"]",
+          "[title=\"01/07/2000\"]"
+        ],
+        "semantic_selectors": [
+          "role=textbox:name=DD/MM/YYYY"
+        ],
+        "id": "basic_ttcnNgayThangNamSinhStr",
+        "role": "textbox",
+        "role_name": "DD/MM/YYYY",
+        "css_path": "#basic_ttcnNgayThangNamSinhStr",
+        "x": 1139.0,
+        "y": 598.0,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=textbox;name=DD/MM/YYYY"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "role=textbox:name=DD/MM/YYYY",
+        "timeout_ms": 5000
+      },
+      "description": "Click DD/MM/YYYY",
+      "goal": "Click DD/MM/YYYY",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54188
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=textbox:name=DD/MM/YYYY",
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=textbox:name=DD/MM/YYYY",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_ttcnNgayThangNamSinhStr",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "[placeholder=\"DD/MM/YYYY\"]",
+            "source": "attr",
+            "semantic": false,
+            "count": 6,
+            "unique": false
+          },
+          {
+            "selector": "[title=\"01/07/2000\"]",
+            "source": "attr",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_ttcnNgayThangNamSinhStr",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_ttcnNgayThangNamSinhStr",
+          "[placeholder=\"DD/MM/YYYY\"]",
+          "[title=\"01/07/2000\"]"
+        ],
+        "semantic_selectors": [
+          "role=textbox:name=DD/MM/YYYY"
+        ],
+        "id": "basic_ttcnNgayThangNamSinhStr",
+        "role": "textbox",
+        "role_name": "DD/MM/YYYY",
+        "css_path": "#basic_ttcnNgayThangNamSinhStr",
+        "x": 1139.0,
+        "y": 598.0,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=textbox;name=DD/MM/YYYY",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 24097,
+        "screencast_after_id": 24099
+      }
+    },
+    {
+      "step_id": 12,
+      "action": {
+        "type": "press",
+        "key": "Escape",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Escape",
+          "code": "Escape",
+          "windowsVirtualKeyCode": 27
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Escape",
+      "goal": "Press Escape",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54191
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24099,
+        "screencast_after_id": 24104
+      }
+    },
+    {
+      "step_id": 13,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcnNgayThangNamSinhStr",
+        "text": "14/03/1993",
+        "element_name": "14/03/1993",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "field",
+        "fallback_selectors": [
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "id": "basic_ttcnNgayThangNamSinhStr",
+        "role_name": "14/03/1993",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcnNgayThangNamSinhStr",
+        "text": "14/03/1993",
+        "timeout_ms": 5000
+      },
+      "description": "Fill 14/03/1993",
+      "goal": "Fill 14/03/1993",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54199,
+          54200
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "#basic_ttcnNgayThangNamSinhStr",
+        "selector_source": "field",
+        "fallback_selectors": [
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "id": "basic_ttcnNgayThangNamSinhStr",
+        "role_name": "14/03/1993",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "DD/MM/YYYY",
+        "input_required": false,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24104,
+        "screencast_after_id": 24107
+      }
+    },
+    {
+      "step_id": 14,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcnCccd",
+        "text": "XXXXXXX",
+        "element_name": "Identity Card",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Identity Card\"))",
+          "#basic_ttcnCccd",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Identity Card\"))"
+        ],
+        "id": "basic_ttcnCccd",
+        "role_name": "Identity Card",
+        "nearby_label_text": "Identity Card",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcnCccd",
+        "text": "XXXXXXX",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Identity Card",
+      "goal": "Fill Identity Card",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54203,
+          54204
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Identity Card\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcnCccd",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Identity Card\"))"
+        ],
+        "id": "basic_ttcnCccd",
+        "role_name": "Identity Card",
+        "nearby_label_text": "Identity Card",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "ID Card",
+        "input_required": false,
+        "input_maxlength": "20",
+        "input_options": [],
+        "screencast_before_id": 24107,
+        "screencast_after_id": 24110
+      }
+    },
+    {
+      "step_id": 15,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcnEmail",
+        "text": "anirudh.sharma93@gmail.com",
+        "element_name": "Email *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Email\"))",
+          "#basic_ttcnEmail",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Email\"))"
+        ],
+        "id": "basic_ttcnEmail",
+        "role_name": "Email",
+        "nearby_label_text": "Email",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcnEmail",
+        "text": "anirudh.sharma93@gmail.com",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Email",
+      "goal": "Fill Email",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54207,
+          54208
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Email\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcnEmail",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Email\"))"
+        ],
+        "id": "basic_ttcnEmail",
+        "role_name": "Email",
+        "nearby_label_text": "Email *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter email",
+        "input_required": true,
+        "input_maxlength": "100",
+        "input_options": [],
+        "screencast_before_id": 24110,
+        "screencast_after_id": 24113
+      }
+    },
+    {
+      "step_id": 16,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcnConfirmEmail",
+        "text": "anirudh.sharma93@gmail.com",
+        "element_name": "Re-enter Email *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Re-enter Email\"))",
+          "#basic_ttcnConfirmEmail",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Re-enter Email\"))"
+        ],
+        "id": "basic_ttcnConfirmEmail",
+        "role_name": "Re-enter Email",
+        "nearby_label_text": "Re-enter Email",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcnConfirmEmail",
+        "text": "anirudh.sharma93@gmail.com",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Re-enter Email",
+      "goal": "Fill Re-enter Email",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54211,
+          54212
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Re-enter Email\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcnConfirmEmail",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Re-enter Email\"))"
+        ],
+        "id": "basic_ttcnConfirmEmail",
+        "role_name": "Re-enter Email",
+        "nearby_label_text": "Re-enter Email *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Re-enter email",
+        "input_required": true,
+        "input_maxlength": "100",
+        "input_options": [],
+        "screencast_before_id": 24113,
+        "screencast_after_id": 24116
+      }
+    },
+    {
+      "step_id": 17,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcnTonGiao",
+        "text": "Hindu",
+        "element_name": "Religion *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Religion\"))",
+          "#basic_ttcnTonGiao",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Religion\"))"
+        ],
+        "id": "basic_ttcnTonGiao",
+        "role_name": "Religion",
+        "nearby_label_text": "Religion",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcnTonGiao",
+        "text": "Hindu",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Religion",
+      "goal": "Fill Religion",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54215,
+          54216
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Religion\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcnTonGiao",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Religion\"))"
+        ],
+        "id": "basic_ttcnTonGiao",
+        "role_name": "Religion",
+        "nearby_label_text": "Religion *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter religion",
+        "input_required": true,
+        "input_maxlength": "50",
+        "input_options": [],
+        "screencast_before_id": 24116,
+        "screencast_after_id": 24119
+      }
+    },
+    {
+      "step_id": 18,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcnNoiSinh",
+        "text": "Kolkata, West Bengal, India",
+        "element_name": "Place of birth *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Place of birth\"))",
+          "#basic_ttcnNoiSinh",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Place of birth\"))"
+        ],
+        "id": "basic_ttcnNoiSinh",
+        "role_name": "Place of birth",
+        "nearby_label_text": "Place of birth",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcnNoiSinh",
+        "text": "Kolkata, West Bengal, India",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Place of birth",
+      "goal": "Fill Place of birth",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54219,
+          54220
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Place of birth\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcnNoiSinh",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Place of birth\"))"
+        ],
+        "id": "basic_ttcnNoiSinh",
+        "role_name": "Place of birth",
+        "nearby_label_text": "Place of birth *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter place of birth",
+        "input_required": true,
+        "input_maxlength": "255",
+        "input_options": [],
+        "screencast_before_id": 24119,
+        "screencast_after_id": 24122
+      }
+    },
+    {
+      "step_id": 19,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_nddnTtdtTuNgayStr",
+        "text": "20/06/2026",
+        "element_name": "Grant e-Visa valid from *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Grant e-Visa valid from\"))",
+          "#basic_nddnTtdtTuNgayStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Grant e-Visa valid from\"))"
+        ],
+        "id": "basic_nddnTtdtTuNgayStr",
+        "role_name": "Grant e-Visa valid from",
+        "nearby_label_text": "Grant e-Visa valid from",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_nddnTtdtTuNgayStr",
+        "text": "20/06/2026",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Grant e-Visa valid from",
+      "goal": "Fill Grant e-Visa valid from",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54223,
+          54224
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Grant e-Visa valid from\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_nddnTtdtTuNgayStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Grant e-Visa valid from\"))"
+        ],
+        "id": "basic_nddnTtdtTuNgayStr",
+        "role_name": "Grant e-Visa valid from",
+        "nearby_label_text": "Grant e-Visa valid from *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "DD/MM/YYYY",
+        "input_required": true,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24122,
+        "screencast_after_id": 24124
+      }
+    },
+    {
+      "step_id": 20,
+      "action": {
+        "type": "press",
+        "key": "Escape",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Escape",
+          "code": "Escape",
+          "windowsVirtualKeyCode": 27
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Escape",
+      "goal": "Press Escape",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54226
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24124,
+        "screencast_after_id": 24129
+      }
+    },
+    {
+      "step_id": 21,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_nddnTtdtTuNgayStr",
+        "text": "20/06/2026",
+        "element_name": "Grant e-Visa valid from *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Grant e-Visa valid from\"))",
+          "#basic_nddnTtdtTuNgayStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Grant e-Visa valid from\"))"
+        ],
+        "id": "basic_nddnTtdtTuNgayStr",
+        "role_name": "Grant e-Visa valid from",
+        "nearby_label_text": "Grant e-Visa valid from",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_nddnTtdtTuNgayStr",
+        "text": "20/06/2026",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Grant e-Visa valid from",
+      "goal": "Fill Grant e-Visa valid from",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54234,
+          54235
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Grant e-Visa valid from\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_nddnTtdtTuNgayStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Grant e-Visa valid from\"))"
+        ],
+        "id": "basic_nddnTtdtTuNgayStr",
+        "role_name": "Grant e-Visa valid from",
+        "nearby_label_text": "Grant e-Visa valid from *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "DD/MM/YYYY",
+        "input_required": true,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24129,
+        "screencast_after_id": 24131
+      }
+    },
+    {
+      "step_id": 22,
+      "action": {
+        "type": "press",
+        "key": "Tab",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Tab",
+          "code": "Tab",
+          "windowsVirtualKeyCode": 9
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Tab",
+      "goal": "Press Tab",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54237
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24131,
+        "screencast_after_id": 24136
+      }
+    },
+    {
+      "step_id": 23,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_nddnTtdtDenNgayStr",
+        "text": "04/07/2026",
+        "element_name": "To *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"To\"))",
+          "#basic_nddnTtdtDenNgayStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"To\"))"
+        ],
+        "id": "basic_nddnTtdtDenNgayStr",
+        "role_name": "To",
+        "nearby_label_text": "To",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_nddnTtdtDenNgayStr",
+        "text": "04/07/2026",
+        "timeout_ms": 5000
+      },
+      "description": "Fill To",
+      "goal": "Fill To",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54245,
+          54246
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"To\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_nddnTtdtDenNgayStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"To\"))"
+        ],
+        "id": "basic_nddnTtdtDenNgayStr",
+        "role_name": "To",
+        "nearby_label_text": "To *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "DD/MM/YYYY",
+        "input_required": true,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24136,
+        "screencast_after_id": 24139
+      }
+    },
+    {
+      "step_id": 24,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_hcSo",
+        "text": "N3847291",
+        "element_name": "Passport *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Passport\"))",
+          "#basic_hcSo",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Passport\"))"
+        ],
+        "id": "basic_hcSo",
+        "role_name": "Passport",
+        "nearby_label_text": "Passport",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_hcSo",
+        "text": "N3847291",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Passport",
+      "goal": "Fill Passport",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54249,
+          54250
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Passport\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_hcSo",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Passport\"))"
+        ],
+        "id": "basic_hcSo",
+        "role_name": "Passport",
+        "nearby_label_text": "Passport *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter passport",
+        "input_required": true,
+        "input_maxlength": "20",
+        "input_options": [],
+        "screencast_before_id": 24139,
+        "screencast_after_id": 24142
+      }
+    },
+    {
+      "step_id": 25,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_hcNoiCap",
+        "text": "India",
+        "element_name": "Issuing Authority/Place of issue",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Issuing Authority/Place of issue\"))",
+          "#basic_hcNoiCap",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Issuing Authority/Place of issue\"))"
+        ],
+        "id": "basic_hcNoiCap",
+        "role_name": "Issuing Authority/Place of issue",
+        "nearby_label_text": "Issuing Authority/Place of issue",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_hcNoiCap",
+        "text": "India",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Issuing Authority/Place of issue",
+      "goal": "Fill Issuing Authority/Place of issue",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54253,
+          54254
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Issuing Authority/Place of issue\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_hcNoiCap",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Issuing Authority/Place of issue\"))"
+        ],
+        "id": "basic_hcNoiCap",
+        "role_name": "Issuing Authority/Place of issue",
+        "nearby_label_text": "Issuing Authority/Place of issue",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter Issuing Authority/Place of issue",
+        "input_required": false,
+        "input_maxlength": "100",
+        "input_options": [],
+        "screencast_before_id": 24142,
+        "screencast_after_id": 24144
+      }
+    },
+    {
+      "step_id": 26,
+      "action": {
+        "type": "press",
+        "key": "Tab",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Tab",
+          "code": "Tab",
+          "windowsVirtualKeyCode": 9
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Tab",
+      "goal": "Press Tab",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54256
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24144,
+        "screencast_after_id": 24146
+      }
+    },
+    {
+      "step_id": 27,
+      "action": {
+        "type": "press",
+        "key": "Enter",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Enter",
+          "code": "Enter",
+          "windowsVirtualKeyCode": 13
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Enter",
+      "goal": "Press Enter",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54259
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24146,
+        "screencast_after_id": 24147
+      }
+    },
+    {
+      "step_id": 28,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_hcLoai",
+        "text": "",
+        "element_name": "Type",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Type\"))",
+          "#basic_hcLoai",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Type\"))"
+        ],
+        "id": "basic_hcLoai",
+        "role": "combobox",
+        "role_name": "Type",
+        "nearby_label_text": "Type",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_hcLoai",
+        "text": "",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Type",
+      "goal": "Fill Type",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54260
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Type\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_hcLoai",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Type\"))"
+        ],
+        "id": "basic_hcLoai",
+        "role": "combobox",
+        "role_name": "Type",
+        "nearby_label_text": "Type",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "search",
+        "input_required": false,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24147,
+        "screencast_after_id": 24149
+      }
+    },
+    {
+      "step_id": 29,
+      "action": {
+        "type": "press",
+        "key": "Tab",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Tab",
+          "code": "Tab",
+          "windowsVirtualKeyCode": 9
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Tab",
+      "goal": "Press Tab",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54263
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24149,
+        "screencast_after_id": 24154
+      }
+    },
+    {
+      "step_id": 30,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_hcNgayCapStr",
+        "text": "08/11/2019",
+        "element_name": "Date of issue *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Date of issue\"))",
+          "#basic_hcNgayCapStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Date of issue\"))"
+        ],
+        "id": "basic_hcNgayCapStr",
+        "role_name": "Date of issue",
+        "nearby_label_text": "Date of issue",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_hcNgayCapStr",
+        "text": "08/11/2019",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Date of issue",
+      "goal": "Fill Date of issue",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54271,
+          54272
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Date of issue\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_hcNgayCapStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Date of issue\"))"
+        ],
+        "id": "basic_hcNgayCapStr",
+        "role_name": "Date of issue",
+        "nearby_label_text": "Date of issue *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "DD/MM/YYYY",
+        "input_required": true,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24154,
+        "screencast_after_id": 24156
+      }
+    },
+    {
+      "step_id": 31,
+      "action": {
+        "type": "press",
+        "key": "Tab",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Tab",
+          "code": "Tab",
+          "windowsVirtualKeyCode": 9
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Tab",
+      "goal": "Press Tab",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54274
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24156,
+        "screencast_after_id": 24161
+      }
+    },
+    {
+      "step_id": 32,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_hcGiaTriDenStr",
+        "text": "07/11/2029",
+        "element_name": "Expiry date *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Expiry date\"))",
+          "#basic_hcGiaTriDenStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Expiry date\"))"
+        ],
+        "id": "basic_hcGiaTriDenStr",
+        "role_name": "Expiry date",
+        "nearby_label_text": "Expiry date",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_hcGiaTriDenStr",
+        "text": "07/11/2029",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Expiry date",
+      "goal": "Fill Expiry date",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54282,
+          54283
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Expiry date\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_hcGiaTriDenStr",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Expiry date\"))"
+        ],
+        "id": "basic_hcGiaTriDenStr",
+        "role_name": "Expiry date",
+        "nearby_label_text": "Expiry date *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "DD/MM/YYYY",
+        "input_required": true,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24161,
+        "screencast_after_id": 24164
+      }
+    },
+    {
+      "step_id": 33,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttllDcThuongTru",
+        "text": "12B Ballygunge Place, Kolkata, West Bengal 700019",
+        "element_name": "Permanent residential address (declare in case the domestic contact address is different from the current residence) *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Permanent residential address (declare in case the domestic contact address is different from the current residence)\"))",
+          "#basic_ttllDcThuongTru",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Permanent residential address (declare in case the domestic contact address is different from the current residence)\"))"
+        ],
+        "id": "basic_ttllDcThuongTru",
+        "role_name": "Permanent residential address (declare in case the domestic contact address is different from the current residence)",
+        "nearby_label_text": "Permanent residential address (declare in case the domestic contact address is different from the current residence)",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttllDcThuongTru",
+        "text": "12B Ballygunge Place, Kolkata, West Bengal 700019",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Permanent residential address (declare in case the domestic contact address is different from the current residence)",
+      "goal": "Fill Permanent residential address (declare in case the domestic contact address is different from the current residence)",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54286,
+          54287
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Permanent residential address (declare in case the domestic contact address is different from the current residence)\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttllDcThuongTru",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Permanent residential address (declare in case the domestic contact address is different from the current residence)\"))"
+        ],
+        "id": "basic_ttllDcThuongTru",
+        "role_name": "Permanent residential address (declare in case the domestic contact address is different from the current residence)",
+        "nearby_label_text": "Permanent residential address (declare in case the domestic contact address is different from the current residence) *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter permanent residential address",
+        "input_required": true,
+        "input_maxlength": "255",
+        "input_options": [],
+        "screencast_before_id": 24164,
+        "screencast_after_id": 24167
+      }
+    },
+    {
+      "step_id": 34,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttllDcLienHe",
+        "text": "12B Ballygunge Place, Kolkata, West Bengal 700019",
+        "element_name": "Contact address *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Contact address\"))",
+          "#basic_ttllDcLienHe",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Contact address\"))"
+        ],
+        "id": "basic_ttllDcLienHe",
+        "role_name": "Contact address",
+        "nearby_label_text": "Contact address",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttllDcLienHe",
+        "text": "12B Ballygunge Place, Kolkata, West Bengal 700019",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Contact address",
+      "goal": "Fill Contact address",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54290,
+          54291
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Contact address\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttllDcLienHe",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Contact address\"))"
+        ],
+        "id": "basic_ttllDcLienHe",
+        "role_name": "Contact address",
+        "nearby_label_text": "Contact address *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter contact address",
+        "input_required": true,
+        "input_maxlength": "255",
+        "input_options": [],
+        "screencast_before_id": 24167,
+        "screencast_after_id": 24170
+      }
+    },
+    {
+      "step_id": 35,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttllSdt",
+        "text": "+919830XXXXXX",
+        "element_name": "Telephone number *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Telephone number\"))",
+          "#basic_ttllSdt",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Telephone number\"))"
+        ],
+        "id": "basic_ttllSdt",
+        "role_name": "Telephone number",
+        "nearby_label_text": "Telephone number",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttllSdt",
+        "text": "+919830XXXXXX",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Telephone number",
+      "goal": "Fill Telephone number",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54294,
+          54295
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Telephone number\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttllSdt",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Telephone number\"))"
+        ],
+        "id": "basic_ttllSdt",
+        "role_name": "Telephone number",
+        "nearby_label_text": "Telephone number *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter telephone number",
+        "input_required": true,
+        "input_maxlength": "50",
+        "input_options": [],
+        "screencast_before_id": 24170,
+        "screencast_after_id": 24173
+      }
+    },
+    {
+      "step_id": 36,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttllLlHoTen",
+        "text": "Meera Sharma",
+        "element_name": "Full name *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Full name\"))",
+          "#basic_ttllLlHoTen",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Full name\"))"
+        ],
+        "id": "basic_ttllLlHoTen",
+        "role_name": "Full name",
+        "nearby_label_text": "Full name",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttllLlHoTen",
+        "text": "Meera Sharma",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Full name",
+      "goal": "Fill Full name",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54298,
+          54299
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Full name\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttllLlHoTen",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Full name\"))"
+        ],
+        "id": "basic_ttllLlHoTen",
+        "role_name": "Full name",
+        "nearby_label_text": "Full name *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter name",
+        "input_required": true,
+        "input_maxlength": "100",
+        "input_options": [],
+        "screencast_before_id": 24173,
+        "screencast_after_id": 24175
+      }
+    },
+    {
+      "step_id": 37,
+      "action": {
+        "type": "press",
+        "key": "Tab",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Tab",
+          "code": "Tab",
+          "windowsVirtualKeyCode": 9
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Tab",
+      "goal": "Press Tab",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54301
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24175,
+        "screencast_after_id": 24180
+      }
+    },
+    {
+      "step_id": 38,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttllLlNoiOHienTai",
+        "text": "12B Ballygunge Place, Kolkata, West Bengal 700019",
+        "element_name": "Current residential address *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Current residential address\"))",
+          "#basic_ttllLlNoiOHienTai",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Current residential address\"))"
+        ],
+        "id": "basic_ttllLlNoiOHienTai",
+        "role_name": "Current residential address",
+        "nearby_label_text": "Current residential address",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttllLlNoiOHienTai",
+        "text": "12B Ballygunge Place, Kolkata, West Bengal 700019",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Current residential address",
+      "goal": "Fill Current residential address",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54309,
+          54310
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Current residential address\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttllLlNoiOHienTai",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Current residential address\"))"
+        ],
+        "id": "basic_ttllLlNoiOHienTai",
+        "role_name": "Current residential address",
+        "nearby_label_text": "Current residential address *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter current residential address",
+        "input_required": true,
+        "input_maxlength": "255",
+        "input_options": [],
+        "screencast_before_id": 24180,
+        "screencast_after_id": 24183
+      }
+    },
+    {
+      "step_id": 39,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttllLlSdt",
+        "text": "+919831XXXXXX",
+        "element_name": "Telephone number *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Telephone number\"))",
+          "#basic_ttllLlSdt",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Telephone number\"))"
+        ],
+        "id": "basic_ttllLlSdt",
+        "role_name": "Telephone number",
+        "nearby_label_text": "Telephone number",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttllLlSdt",
+        "text": "+919831XXXXXX",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Telephone number",
+      "goal": "Fill Telephone number",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54313,
+          54314
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Telephone number\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttllLlSdt",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Telephone number\"))"
+        ],
+        "id": "basic_ttllLlSdt",
+        "role_name": "Telephone number",
+        "nearby_label_text": "Telephone number *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter telephone number",
+        "input_required": true,
+        "input_maxlength": "50",
+        "input_options": [],
+        "screencast_before_id": 24183,
+        "screencast_after_id": 24186
+      }
+    },
+    {
+      "step_id": 40,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttllLlQuanHe",
+        "text": "Mother",
+        "element_name": "Relationship *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Relationship\"))",
+          "#basic_ttllLlQuanHe",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Relationship\"))"
+        ],
+        "id": "basic_ttllLlQuanHe",
+        "role_name": "Relationship",
+        "nearby_label_text": "Relationship",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttllLlQuanHe",
+        "text": "Mother",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Relationship",
+      "goal": "Fill Relationship",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54317,
+          54318
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Relationship\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttllLlQuanHe",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Relationship\"))"
+        ],
+        "id": "basic_ttllLlQuanHe",
+        "role_name": "Relationship",
+        "nearby_label_text": "Relationship *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter relationship",
+        "input_required": true,
+        "input_maxlength": "50",
+        "input_options": [],
+        "screencast_before_id": 24186,
+        "screencast_after_id": 24189
+      }
+    },
+    {
+      "step_id": 41,
+      "action": {
+        "type": "click",
+        "selector": "role=combobox:name=Occupation",
+        "button": "left",
+        "element_name": "Occupation",
+        "element_text": "",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 386.0,
+            "y": 768.0,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 386.0,
+            "y": 768.0,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=combobox:name=Occupation",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_nnNgheNghiep",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_nnNgheNghiep",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_nnNgheNghiep"
+        ],
+        "semantic_selectors": [
+          "role=combobox:name=Occupation"
+        ],
+        "id": "basic_nnNgheNghiep",
+        "role": "combobox",
+        "role_name": "Occupation",
+        "nearby_label_text": "Occupation",
+        "css_path": "#basic_nnNgheNghiep",
+        "x": 386.0,
+        "y": 768.0,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=combobox;name=Occupation"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "role=combobox:name=Occupation",
+        "timeout_ms": 5000
+      },
+      "description": "Click Occupation",
+      "goal": "Click Occupation",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54321
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=combobox:name=Occupation",
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=combobox:name=Occupation",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_nnNgheNghiep",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_nnNgheNghiep",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_nnNgheNghiep"
+        ],
+        "semantic_selectors": [
+          "role=combobox:name=Occupation"
+        ],
+        "id": "basic_nnNgheNghiep",
+        "role": "combobox",
+        "role_name": "Occupation",
+        "nearby_label_text": "Occupation",
+        "css_path": "#basic_nnNgheNghiep",
+        "x": 386.0,
+        "y": 768.0,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=combobox;name=Occupation",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 24189,
+        "screencast_after_id": 24192
+      }
+    },
+    {
+      "step_id": 42,
+      "action": {
+        "type": "click",
+        "selector": "div:nth-of-type(13) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "button": "left",
+        "element_name": "Employee",
+        "element_text": "Employee",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 385.5,
+            "y": 840.0,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 385.5,
+            "y": 840.0,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(13) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Employee",
+        "visible_text": "Employee",
+        "css_path": "div:nth-of-type(13) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "x": 385.5,
+        "y": 840.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Employee"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "div:nth-of-type(13) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "timeout_ms": 5000
+      },
+      "description": "Click Employee",
+      "goal": "Click Employee",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54325
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "div:nth-of-type(13) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(13) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Employee",
+        "visible_text": "Employee",
+        "css_path": "div:nth-of-type(13) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "x": 385.5,
+        "y": 840.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Employee",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 24192,
+        "screencast_after_id": 24197
+      }
+    },
+    {
+      "step_id": 43,
+      "action": {
+        "type": "antd_select",
+        "selector": "#basic_ttcdMucDich",
+        "value": "tou",
+        "text": "tou",
+        "label_text": "Purpose of entry",
+        "element_name": "Purpose of entry",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Purpose of entry\"))",
+          "#basic_ttcdMucDich",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Purpose of entry\"))"
+        ],
+        "id": "basic_ttcdMucDich",
+        "role": "combobox",
+        "role_name": "Purpose of entry",
+        "nearby_label_text": "Purpose of entry"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcdMucDich",
+        "text": "tou",
+        "normalization": "antd_select",
+        "timeout_ms": 5000
+      },
+      "description": "Select tou in Purpose of entry",
+      "goal": "Select tou in Purpose of entry",
+      "source": {
+        "actor": "recorder",
+        "event_ids": [
+          54329,
+          54332
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Purpose of entry\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcdMucDich",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Purpose of entry\"))"
+        ],
+        "id": "basic_ttcdMucDich",
+        "role": "combobox",
+        "role_name": "Purpose of entry",
+        "nearby_label_text": "Purpose of entry",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "search",
+        "input_required": false,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24197,
+        "antd_select_compacted": true,
+        "screencast_after_id": 24203
+      }
+    },
+    {
+      "step_id": 44,
+      "action": {
+        "type": "antd_select",
+        "selector": "#basic_ttcdDcTamTru",
+        "value": "152 Bui Vien Street, Pham Ngu Lao Ward",
+        "text": "152 Bui Vien Street, Pham Ngu Lao Ward",
+        "label_text": "Residential address in Viet Nam",
+        "element_name": "Residential address in Viet Nam *",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Residential address in Viet Nam\"))",
+          "#basic_ttcdDcTamTru",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Residential address in Viet Nam\"))"
+        ],
+        "id": "basic_ttcdDcTamTru",
+        "role": "combobox",
+        "role_name": "Residential address in Viet Nam",
+        "nearby_label_text": "Residential address in Viet Nam"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcdDcTamTru",
+        "text": "152 Bui Vien Street, Pham Ngu Lao Ward",
+        "normalization": "antd_select",
+        "timeout_ms": 5000
+      },
+      "description": "Select 152 Bui Vien Street, Pham Ngu Lao Ward in Residential address in Viet Nam",
+      "goal": "Select 152 Bui Vien Street, Pham Ngu Lao Ward in Residential address in Viet Nam",
+      "source": {
+        "actor": "recorder",
+        "event_ids": [
+          54340,
+          54341
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Residential address in Viet Nam\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcdDcTamTru",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Residential address in Viet Nam\"))"
+        ],
+        "id": "basic_ttcdDcTamTru",
+        "role": "combobox",
+        "role_name": "Residential address in Viet Nam",
+        "nearby_label_text": "Residential address in Viet Nam *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "search",
+        "input_required": true,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24203,
+        "antd_select_compacted": true,
+        "screencast_after_id": 24208
+      }
+    },
+    {
+      "step_id": 45,
+      "action": {
+        "type": "antd_select",
+        "selector": "#basic_ttcdTinhTp",
+        "value": "ho chi",
+        "text": "ho chi",
+        "label_text": "Province/city",
+        "element_name": "Province/city",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Province/city\"))",
+          "#basic_ttcdTinhTp",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Province/city\"))"
+        ],
+        "id": "basic_ttcdTinhTp",
+        "role": "combobox",
+        "role_name": "Province/city",
+        "nearby_label_text": "Province/city"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcdTinhTp",
+        "text": "ho chi",
+        "normalization": "antd_select",
+        "timeout_ms": 5000
+      },
+      "description": "Select ho chi in Province/city",
+      "goal": "Select ho chi in Province/city",
+      "source": {
+        "actor": "recorder",
+        "event_ids": [
+          54347
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Province/city\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcdTinhTp",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Province/city\"))"
+        ],
+        "id": "basic_ttcdTinhTp",
+        "role": "combobox",
+        "role_name": "Province/city",
+        "nearby_label_text": "Province/city",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "search",
+        "input_required": false,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24208,
+        "antd_select_compacted": true,
+        "screencast_after_id": 24216
+      }
+    },
+    {
+      "step_id": 46,
+      "action": {
+        "type": "antd_select",
+        "selector": "#basic_ttcdPhuongXa",
+        "value": "pha",
+        "text": "pha",
+        "label_text": "Ward / commune",
+        "element_name": "Ward / commune",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Ward / commune\"))",
+          "#basic_ttcdPhuongXa",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Ward / commune\"))"
+        ],
+        "id": "basic_ttcdPhuongXa",
+        "role": "combobox",
+        "role_name": "Ward / commune",
+        "nearby_label_text": "Ward / commune"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcdPhuongXa",
+        "text": "pha",
+        "normalization": "antd_select",
+        "timeout_ms": 5000
+      },
+      "description": "Select pha in Ward / commune",
+      "goal": "Select pha in Ward / commune",
+      "source": {
+        "actor": "recorder",
+        "event_ids": [
+          54358
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Ward / commune\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcdPhuongXa",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Ward / commune\"))"
+        ],
+        "id": "basic_ttcdPhuongXa",
+        "role": "combobox",
+        "role_name": "Ward / commune",
+        "nearby_label_text": "Ward / commune",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "search",
+        "input_required": false,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24216,
+        "antd_select_compacted": true,
+        "screencast_after_id": 24224
+      }
+    },
+    {
+      "step_id": 47,
+      "action": {
+        "type": "antd_select",
+        "selector": "#basic_ttcdNcCuaKhau",
+        "value": "tan s",
+        "text": "tan s",
+        "label_text": "Intended border gate of entry",
+        "element_name": "Intended border gate of entry",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Intended border gate of entry\"))",
+          "#basic_ttcdNcCuaKhau",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Intended border gate of entry\"))"
+        ],
+        "id": "basic_ttcdNcCuaKhau",
+        "role": "combobox",
+        "role_name": "Intended border gate of entry",
+        "nearby_label_text": "Intended border gate of entry"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcdNcCuaKhau",
+        "text": "tan s",
+        "normalization": "antd_select",
+        "timeout_ms": 5000
+      },
+      "description": "Select tan s in Intended border gate of entry",
+      "goal": "Select tan s in Intended border gate of entry",
+      "source": {
+        "actor": "recorder",
+        "event_ids": [
+          54369
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Intended border gate of entry\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcdNcCuaKhau",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Intended border gate of entry\"))"
+        ],
+        "id": "basic_ttcdNcCuaKhau",
+        "role": "combobox",
+        "role_name": "Intended border gate of entry",
+        "nearby_label_text": "Intended border gate of entry",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "search",
+        "input_required": false,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24224,
+        "antd_select_compacted": true,
+        "screencast_after_id": 24232
+      }
+    },
+    {
+      "step_id": 48,
+      "action": {
+        "type": "antd_select",
+        "selector": "#basic_ttcdXcCuaKhau",
+        "value": "tan s",
+        "text": "tan s",
+        "label_text": "Intended border gate of exit",
+        "element_name": "Intended border gate of exit",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Intended border gate of exit\"))",
+          "#basic_ttcdXcCuaKhau",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Intended border gate of exit\"))"
+        ],
+        "id": "basic_ttcdXcCuaKhau",
+        "role": "combobox",
+        "role_name": "Intended border gate of exit",
+        "nearby_label_text": "Intended border gate of exit"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcdXcCuaKhau",
+        "text": "tan s",
+        "normalization": "antd_select",
+        "timeout_ms": 5000
+      },
+      "description": "Select tan s in Intended border gate of exit",
+      "goal": "Select tan s in Intended border gate of exit",
+      "source": {
+        "actor": "recorder",
+        "event_ids": [
+          54380
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Intended border gate of exit\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcdXcCuaKhau",
+          "input[type=\"search\"]",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Intended border gate of exit\"))"
+        ],
+        "id": "basic_ttcdXcCuaKhau",
+        "role": "combobox",
+        "role_name": "Intended border gate of exit",
+        "nearby_label_text": "Intended border gate of exit",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "search",
+        "input_required": false,
+        "input_autocomplete": "off",
+        "input_options": [],
+        "screencast_before_id": 24232,
+        "antd_select_compacted": true,
+        "screencast_after_id": 24238
+      }
+    },
+    {
+      "step_id": 49,
+      "action": {
+        "type": "click",
+        "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(8) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(10) > div > div > div > div > label > span:nth-of-type(2)",
+        "button": "left",
+        "element_name": "Committed to declare temporary residence according to the provisions of Vietnameses laws",
+        "element_text": "Committed to declare temporary residence according to the provisions of Vietnameses laws",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 957.5,
+            "y": 684.0,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 957.5,
+            "y": 684.0,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(8) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(10) > div > div > div > div > label > span:nth-of-type(2)",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Committed to declare temporary residence according to the provisions of Vietnameses laws",
+        "visible_text": "Committed to declare temporary residence according to the provisions of Vietnameses laws",
+        "nearby_label_text": "Committed to declare temporary residence according to the provisions of Vietnameses laws",
+        "css_path": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(8) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(10) > div > div > div > div > label > span:nth-of-type(2)",
+        "x": 957.5,
+        "y": 684.0,
+        "ancestor_roles": [
+          {
+            "role": "label",
+            "name": "Committed to declare temporary residence according to the pr"
+          },
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Committed to declare temporary residence according to the pr"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(8) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(10) > div > div > div > div > label > span:nth-of-type(2)",
+        "timeout_ms": 5000
+      },
+      "description": "Click Committed to declare temporary residence according to the provisions of Vietnameses laws",
+      "goal": "Click Committed to declare temporary residence according to the provisions of Vietnameses laws",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54388
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(8) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(10) > div > div > div > div > label > span:nth-of-type(2)",
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(8) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(10) > div > div > div > div > label > span:nth-of-type(2)",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Committed to declare temporary residence according to the provisions of Vietnameses laws",
+        "visible_text": "Committed to declare temporary residence according to the provisions of Vietnameses laws",
+        "nearby_label_text": "Committed to declare temporary residence according to the provisions of Vietnameses laws",
+        "css_path": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(8) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(10) > div > div > div > div > label > span:nth-of-type(2)",
+        "x": 957.5,
+        "y": 684.0,
+        "ancestor_roles": [
+          {
+            "role": "label",
+            "name": "Committed to declare temporary residence according to the pr"
+          },
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Committed to declare temporary residence according to the pr",
+        "href": "",
+        "tag": "span",
+        "screencast_before_id": 24238,
+        "screencast_after_id": 24241
+      }
+    },
+    {
+      "step_id": 50,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_ttcdSoNgayTamTru",
+        "text": "15",
+        "element_name": "Intended length of stay in Viet Nam *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Intended length of stay in Viet Nam\"))",
+          "#basic_ttcdSoNgayTamTru",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Intended length of stay in Viet Nam\"))"
+        ],
+        "id": "basic_ttcdSoNgayTamTru",
+        "role_name": "Intended length of stay in Viet Nam",
+        "nearby_label_text": "Intended length of stay in Viet Nam",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_ttcdSoNgayTamTru",
+        "text": "15",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Intended length of stay in Viet Nam",
+      "goal": "Fill Intended length of stay in Viet Nam",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54392,
+          54393
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Intended length of stay in Viet Nam\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_ttcdSoNgayTamTru",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Intended length of stay in Viet Nam\"))"
+        ],
+        "id": "basic_ttcdSoNgayTamTru",
+        "role_name": "Intended length of stay in Viet Nam",
+        "nearby_label_text": "Intended length of stay in Viet Nam *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter number of days",
+        "input_required": true,
+        "input_maxlength": "20",
+        "input_options": [],
+        "screencast_before_id": 24241,
+        "screencast_after_id": 24244
+      }
+    },
+    {
+      "step_id": 51,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_kpbhDuTinh",
+        "text": "1200",
+        "element_name": "Intended expenses (in USD)",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Intended expenses (in USD)\"))",
+          "#basic_kpbhDuTinh",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Intended expenses (in USD)\"))"
+        ],
+        "id": "basic_kpbhDuTinh",
+        "role_name": "Intended expenses (in USD)",
+        "nearby_label_text": "Intended expenses (in USD)",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_kpbhDuTinh",
+        "text": "1200",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Intended expenses (in USD)",
+      "goal": "Fill Intended expenses (in USD)",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54396,
+          54397
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Intended expenses (in USD)\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_kpbhDuTinh",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Intended expenses (in USD)\"))"
+        ],
+        "id": "basic_kpbhDuTinh",
+        "role_name": "Intended expenses (in USD)",
+        "nearby_label_text": "Intended expenses (in USD)",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter intended expenses",
+        "input_required": false,
+        "input_maxlength": "20",
+        "input_options": [],
+        "screencast_before_id": 24244,
+        "screencast_after_id": 24247
+      }
+    },
+    {
+      "step_id": 52,
+      "action": {
+        "type": "click",
+        "selector": "role=combobox:name=Did you buy insurance?",
+        "button": "left",
+        "element_name": "Did you buy insurance?",
+        "element_text": "",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 767.0,
+            "y": 470.140625,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 767.0,
+            "y": 470.140625,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=combobox:name=Did you buy insurance?",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_kpbhMuaBaoHiem",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_kpbhMuaBaoHiem",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_kpbhMuaBaoHiem"
+        ],
+        "semantic_selectors": [
+          "role=combobox:name=Did you buy insurance?"
+        ],
+        "id": "basic_kpbhMuaBaoHiem",
+        "role": "combobox",
+        "role_name": "Did you buy insurance?",
+        "nearby_label_text": "Did you buy insurance?",
+        "css_path": "#basic_kpbhMuaBaoHiem",
+        "x": 767.0,
+        "y": 470.140625,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=combobox;name=Did you buy insurance?"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "role=combobox:name=Did you buy insurance?",
+        "timeout_ms": 5000
+      },
+      "description": "Click Did you buy insurance?",
+      "goal": "Click Did you buy insurance?",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54400
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=combobox:name=Did you buy insurance?",
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=combobox:name=Did you buy insurance?",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_kpbhMuaBaoHiem",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_kpbhMuaBaoHiem",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_kpbhMuaBaoHiem"
+        ],
+        "semantic_selectors": [
+          "role=combobox:name=Did you buy insurance?"
+        ],
+        "id": "basic_kpbhMuaBaoHiem",
+        "role": "combobox",
+        "role_name": "Did you buy insurance?",
+        "nearby_label_text": "Did you buy insurance?",
+        "css_path": "#basic_kpbhMuaBaoHiem",
+        "x": 767.0,
+        "y": 470.140625,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=combobox;name=Did you buy insurance?",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 24247,
+        "screencast_after_id": 24250
+      }
+    },
+    {
+      "step_id": 53,
+      "action": {
+        "type": "click",
+        "selector": "div:nth-of-type(19) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "button": "left",
+        "element_name": "Yes",
+        "element_text": "Yes",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 766.5,
+            "y": 510.0,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 766.5,
+            "y": 510.0,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(19) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Yes",
+        "visible_text": "Yes",
+        "css_path": "div:nth-of-type(19) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "x": 766.5,
+        "y": 510.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Yes"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "div:nth-of-type(19) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "timeout_ms": 5000
+      },
+      "description": "Click Yes",
+      "goal": "Click Yes",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54404
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "div:nth-of-type(19) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(19) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Yes",
+        "visible_text": "Yes",
+        "css_path": "div:nth-of-type(19) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "x": 766.5,
+        "y": 510.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Yes",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 24250,
+        "screencast_after_id": 24253
+      }
+    },
+    {
+      "step_id": 54,
+      "action": {
+        "type": "click",
+        "selector": "role=combobox:name=Who will cover the trip\u2019s expenses of the applicant",
+        "button": "left",
+        "element_name": "Who will cover the trip\u2019s expenses of the applicant",
+        "element_text": "",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 576.5,
+            "y": 556.140625,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 576.5,
+            "y": 556.140625,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=combobox:name=Who will cover the trip\u2019s expenses of the applicant",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_kpbhNguoiDamBao",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_kpbhNguoiDamBao",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_kpbhNguoiDamBao"
+        ],
+        "semantic_selectors": [
+          "role=combobox:name=Who will cover the trip\u2019s expenses of the applicant"
+        ],
+        "id": "basic_kpbhNguoiDamBao",
+        "role": "combobox",
+        "role_name": "Who will cover the trip\u2019s expenses of the applicant",
+        "nearby_label_text": "Who will cover the trip\u2019s expenses of the applicant",
+        "css_path": "#basic_kpbhNguoiDamBao",
+        "x": 576.5,
+        "y": 556.140625,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=combobox;name=Who will cover the trip\u2019s expenses of the applicant"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "role=combobox:name=Who will cover the trip\u2019s expenses of the applicant",
+        "timeout_ms": 5000
+      },
+      "description": "Click Who will cover the trip\u2019s expenses of the applicant",
+      "goal": "Click Who will cover the trip\u2019s expenses of the applicant",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54408
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=combobox:name=Who will cover the trip\u2019s expenses of the applicant",
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=combobox:name=Who will cover the trip\u2019s expenses of the applicant",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_kpbhNguoiDamBao",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_kpbhNguoiDamBao",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_kpbhNguoiDamBao"
+        ],
+        "semantic_selectors": [
+          "role=combobox:name=Who will cover the trip\u2019s expenses of the applicant"
+        ],
+        "id": "basic_kpbhNguoiDamBao",
+        "role": "combobox",
+        "role_name": "Who will cover the trip\u2019s expenses of the applicant",
+        "nearby_label_text": "Who will cover the trip\u2019s expenses of the applicant",
+        "css_path": "#basic_kpbhNguoiDamBao",
+        "x": 576.5,
+        "y": 556.140625,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=combobox;name=Who will cover the trip\u2019s expenses of the applicant",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 24253,
+        "screencast_after_id": 24256
+      }
+    },
+    {
+      "step_id": 55,
+      "action": {
+        "type": "click",
+        "selector": "div:nth-of-type(20) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "button": "left",
+        "element_name": "Personal",
+        "element_text": "Personal",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 576.0,
+            "y": 596.0,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 576.0,
+            "y": 596.0,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(20) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Personal",
+        "visible_text": "Personal",
+        "css_path": "div:nth-of-type(20) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "x": 576.0,
+        "y": 596.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Personal"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "div:nth-of-type(20) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "timeout_ms": 5000
+      },
+      "description": "Click Personal",
+      "goal": "Click Personal",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54412
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "div:nth-of-type(20) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(20) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Personal",
+        "visible_text": "Personal",
+        "css_path": "div:nth-of-type(20) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+        "x": 576.0,
+        "y": 596.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Personal",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 24256,
+        "screencast_after_id": 24259
+      }
+    },
+    {
+      "step_id": 56,
+      "action": {
+        "type": "click",
+        "selector": "role=combobox:name=Payment method",
+        "button": "left",
+        "element_name": "Payment method",
+        "element_text": "",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 1338.5,
+            "y": 556.140625,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 1338.5,
+            "y": 556.140625,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=combobox:name=Payment method",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_kpbhHinhThuc",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_kpbhHinhThuc",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_kpbhHinhThuc"
+        ],
+        "semantic_selectors": [
+          "role=combobox:name=Payment method"
+        ],
+        "id": "basic_kpbhHinhThuc",
+        "role": "combobox",
+        "role_name": "Payment method",
+        "nearby_label_text": "Payment method",
+        "css_path": "#basic_kpbhHinhThuc",
+        "x": 1338.5,
+        "y": 556.140625,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=combobox;name=Payment method"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "role=combobox:name=Payment method",
+        "timeout_ms": 5000
+      },
+      "description": "Click Payment method",
+      "goal": "Click Payment method",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54416
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=combobox:name=Payment method",
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=combobox:name=Payment method",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_kpbhHinhThuc",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_kpbhHinhThuc",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_kpbhHinhThuc"
+        ],
+        "semantic_selectors": [
+          "role=combobox:name=Payment method"
+        ],
+        "id": "basic_kpbhHinhThuc",
+        "role": "combobox",
+        "role_name": "Payment method",
+        "nearby_label_text": "Payment method",
+        "css_path": "#basic_kpbhHinhThuc",
+        "x": 1338.5,
+        "y": 556.140625,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=combobox;name=Payment method",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 24259,
+        "screencast_after_id": 24262
+      }
+    },
+    {
+      "step_id": 57,
+      "action": {
+        "type": "click",
+        "selector": "div:nth-of-type(21) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "button": "left",
+        "element_name": "Credit card",
+        "element_text": "Credit card",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 1338.0,
+            "y": 628.0,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 1338.0,
+            "y": 628.0,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(21) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Credit card",
+        "visible_text": "Credit card",
+        "css_path": "div:nth-of-type(21) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "x": 1338.0,
+        "y": 628.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Credit card"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "div:nth-of-type(21) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "timeout_ms": 5000
+      },
+      "description": "Click Credit card",
+      "goal": "Click Credit card",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54420
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "div:nth-of-type(21) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "div:nth-of-type(21) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "Credit card",
+        "visible_text": "Credit card",
+        "css_path": "div:nth-of-type(21) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+        "x": 1338.0,
+        "y": 628.0,
+        "ancestor_roles": [
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=Credit card",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 24262,
+        "screencast_after_id": 24265
+      }
+    },
+    {
+      "step_id": 58,
+      "action": {
+        "type": "click",
+        "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(11) > label > span:nth-of-type(2)",
+        "button": "left",
+        "element_name": "I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+        "element_text": "I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 957.5,
+            "y": 621.28125,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 957.5,
+            "y": 621.28125,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(11) > label > span:nth-of-type(2)",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+        "visible_text": "I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+        "nearby_label_text": "I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+        "css_path": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(11) > label > span:nth-of-type(2)",
+        "x": 957.5,
+        "y": 621.28125,
+        "ancestor_roles": [
+          {
+            "role": "label",
+            "name": "I hereby declare that the above statements are true, accurat"
+          },
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=I hereby declare that the above statements are true, accurat"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(11) > label > span:nth-of-type(2)",
+        "timeout_ms": 5000
+      },
+      "description": "Click I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+      "goal": "Click I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54424
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(11) > label > span:nth-of-type(2)",
+        "selector_source": "css-path",
+        "selector_audit": [
+          {
+            "selector": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(11) > label > span:nth-of-type(2)",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "role_name": "I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+        "visible_text": "I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+        "nearby_label_text": "I hereby declare that the above statements are true, accurate and I am fully responsible before the Vietnamese laws for the information provided to apply for an",
+        "css_path": "#app > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > form > div:nth-of-type(11) > label > span:nth-of-type(2)",
+        "x": 957.5,
+        "y": 621.28125,
+        "ancestor_roles": [
+          {
+            "role": "label",
+            "name": "I hereby declare that the above statements are true, accurat"
+          },
+          {
+            "role": "form",
+            "name": "FOREIGNER'S IMAGES Photo of the person requesting an electro"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "name=I hereby declare that the above statements are true, accurat",
+        "href": "",
+        "tag": "span",
+        "screencast_before_id": 24265,
+        "screencast_after_id": 24269
+      }
+    },
+    {
+      "step_id": 59,
+      "action": {
+        "type": "scrollIntoView",
+        "target_selector": "#basic_captcha",
+        "block": "center"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "#basic_captcha"
+      },
+      "description": "Scroll to #basic_captcha",
+      "goal": "Scroll 0, 941",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54431
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24269,
+        "screencast_after_id": 24271
+      }
+    },
+    {
+      "step_id": 60,
+      "action": {
+        "type": "scrollIntoView",
+        "target_selector": "#basic_captcha",
+        "block": "center"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "#basic_captcha"
+      },
+      "description": "Scroll to #basic_captcha",
+      "goal": "Scroll 0, 941",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54434
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24271,
+        "screencast_after_id": 24273
+      }
+    },
+    {
+      "step_id": 61,
+      "action": {
+        "type": "scrollIntoView",
+        "target_selector": "#basic_captcha",
+        "block": "center"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "#basic_captcha"
+      },
+      "description": "Scroll to #basic_captcha",
+      "goal": "Scroll 0, 941",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54437
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24273,
+        "screencast_after_id": 24276
+      }
+    },
+    {
+      "step_id": 62,
+      "action": {
+        "type": "fill",
+        "selector": "#basic_captcha",
+        "text": "129999",
+        "element_name": "Security code *",
+        "element_text": "",
+        "input_source": "cdp_keyboard",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input:near(:text(\"Security code\"))",
+          "#basic_captcha",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Security code\"))"
+        ],
+        "id": "basic_captcha",
+        "role_name": "Security code",
+        "nearby_label_text": "Security code",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "#basic_captcha",
+        "text": "129999",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Security code",
+      "goal": "Fill Security code",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54441,
+          54442
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input:near(:text(\"Security code\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "#basic_captcha",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "semantic_selectors": [
+          "input:near(:text(\"Security code\"))"
+        ],
+        "id": "basic_captcha",
+        "role_name": "Security code",
+        "nearby_label_text": "Security code *",
+        "css_path": "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+        "tag": "input",
+        "input_type": "text",
+        "input_placeholder": "Enter captcha",
+        "input_required": true,
+        "input_options": [],
+        "screencast_before_id": 24276,
+        "screencast_after_id": 24281
+      }
+    },
+    {
+      "step_id": 63,
+      "action": {
+        "type": "click",
+        "selector": "role=textbox:name=Security code",
+        "button": "left",
+        "element_name": "Security code",
+        "element_text": "",
+        "cdp_method": "Input.dispatchMouseEvent",
+        "cdp_params": {
+          "press": {
+            "type": "mousePressed",
+            "x": 327.5,
+            "y": 502.140625,
+            "button": "left",
+            "clickCount": 1
+          },
+          "release": {
+            "type": "mouseReleased",
+            "x": 327.5,
+            "y": 502.140625,
+            "button": "left",
+            "clickCount": 1
+          }
+        },
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=textbox:name=Security code",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_captcha",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "[placeholder=\"Enter captcha\"]",
+            "source": "attr",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_captcha",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_captcha",
+          "[placeholder=\"Enter captcha\"]"
+        ],
+        "semantic_selectors": [
+          "role=textbox:name=Security code"
+        ],
+        "id": "basic_captcha",
+        "role": "textbox",
+        "role_name": "Security code",
+        "nearby_label_text": "Security code",
+        "css_path": "#basic_captcha",
+        "x": 327.5,
+        "y": 502.140625,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "Security code Back Next"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=textbox;name=Security code"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "role=textbox:name=Security code",
+        "timeout_ms": 5000
+      },
+      "description": "Click Security code",
+      "goal": "Click Security code",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54449
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=textbox:name=Security code",
+        "selector_source": "role-name",
+        "selector_audit": [
+          {
+            "selector": "role=textbox:name=Security code",
+            "source": "role-name",
+            "semantic": true,
+            "count": null,
+            "unique": false
+          },
+          {
+            "selector": "#basic_captcha",
+            "source": "id",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "[placeholder=\"Enter captcha\"]",
+            "source": "attr",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          },
+          {
+            "selector": "#basic_captcha",
+            "source": "css-path",
+            "semantic": false,
+            "count": 1,
+            "unique": true
+          }
+        ],
+        "fallback_selectors": [
+          "#basic_captcha",
+          "[placeholder=\"Enter captcha\"]"
+        ],
+        "semantic_selectors": [
+          "role=textbox:name=Security code"
+        ],
+        "id": "basic_captcha",
+        "role": "textbox",
+        "role_name": "Security code",
+        "nearby_label_text": "Security code",
+        "css_path": "#basic_captcha",
+        "x": 327.5,
+        "y": 502.140625,
+        "ancestor_roles": [
+          {
+            "role": "form",
+            "name": "Security code Back Next"
+          },
+          {
+            "role": "body",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          },
+          {
+            "role": "html",
+            "name": "MINISTRY OF PUBLIC SECURITY IMMIGRATION DEPARTMENT E-VISA WE"
+          }
+        ],
+        "element_signature": "role=textbox;name=Security code",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 24281,
+        "screencast_after_id": 24283
+      }
+    },
+    {
+      "step_id": 64,
+      "action": {
+        "type": "press",
+        "key": "Tab",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Tab",
+          "code": "Tab",
+          "windowsVirtualKeyCode": 9
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Tab",
+      "goal": "Press Tab",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54452
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24283,
+        "screencast_after_id": 24285
+      }
+    },
+    {
+      "step_id": 65,
+      "action": {
+        "type": "press",
+        "key": "Tab",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Tab",
+          "code": "Tab",
+          "windowsVirtualKeyCode": 9
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Tab",
+      "goal": "Press Tab",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54455
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24285,
+        "screencast_after_id": 24287
+      }
+    },
+    {
+      "step_id": 66,
+      "action": {
+        "type": "press",
+        "key": "Enter",
+        "cdp_method": "Input.dispatchKeyEvent",
+        "cdp_params": {
+          "type": "keyDown",
+          "key": "Enter",
+          "code": "Enter",
+          "windowsVirtualKeyCode": 13
+        }
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Press Enter",
+      "goal": "Press Enter",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54458
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 24287,
+        "screencast_after_id": 24288
+      }
+    },
+    {
+      "step_id": 67,
+      "action": {
+        "type": "fill",
+        "selector": "role=textbox:name=Security code",
+        "text": "",
+        "element_name": "",
+        "element_text": "",
+        "input_source": "cdp_keyboard"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "role=textbox:name=Security code",
+        "text": "",
+        "timeout_ms": 5000
+      },
+      "description": "Fill role=textbox:name=Security code",
+      "goal": "Fill role=textbox:name=Security code",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          54459
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=textbox:name=Security code",
+        "tag": null,
+        "input_required": false,
+        "input_options": [],
+        "screencast_before_id": 24288
+      }
+    }
+  ],
+  "metadata": {
+    "generation_warnings": [
+      {
+        "event_id": 54127,
+        "reason": "filtered browser-internal navigate to 'about:blank': not load-bearing on replay"
+      },
+      {
+        "event_id": 54134,
+        "reason": "ignored browser-use semantic history; workflow generation is using recorded CDP commands"
+      },
+      {
+        "event_id": 54140,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54144,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54148,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54154,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54167,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54168,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54169,
+        "reason": "replaced fill text with browser-use semantic value (6 chars)"
+      },
+      {
+        "event_id": 54171,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54179,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54180,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54181,
+        "reason": "replaced fill text with browser-use semantic value (6 chars)"
+      },
+      {
+        "event_id": 54183,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54184,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54185,
+        "reason": "replaced fill text with browser-use semantic value (13 chars)"
+      },
+      {
+        "event_id": 54187,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54198,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54200,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54202,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54203,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54204,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54206,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54207,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54208,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54210,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54211,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54212,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54214,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54215,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54216,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54218,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54219,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54220,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54222,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54223,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54224,
+        "reason": "replaced fill text with browser-use semantic value (10 chars)"
+      },
+      {
+        "event_id": 54233,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54234,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54235,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54244,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54245,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54246,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54248,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54249,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54250,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54252,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54253,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54254,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54260,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54270,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54271,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54272,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54281,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54282,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54283,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54285,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54286,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54287,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54289,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54290,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54291,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54293,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54294,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54295,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54297,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54298,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54299,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54308,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54309,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54310,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54312,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54313,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54314,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54316,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54317,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54318,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54320,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54324,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54328,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54332,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54335,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54339,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54340,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54341,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54343,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54347,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54350,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54354,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54358,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54361,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54365,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54369,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54372,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54376,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54380,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54383,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54387,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54391,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54392,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54393,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54395,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54396,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54397,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54399,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54403,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54407,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54411,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54415,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54419,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54423,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54440,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54441,
+        "reason": "promoted generated field selector to stable id selector"
+      },
+      {
+        "event_id": 54442,
+        "reason": "semantic close confirmed fill text matches browser-use"
+      },
+      {
+        "event_id": 54448,
+        "reason": "cdp_scroll_into_view selector resolution failed; step skipped"
+      },
+      {
+        "event_id": 54332,
+        "reason": "compacted Ant Design select and skipped 1 transient dropdown step(s)",
+        "label": "Purpose of entry",
+        "value": "tou"
+      },
+      {
+        "event_id": 54341,
+        "reason": "compacted Ant Design select and skipped 1 transient dropdown step(s)",
+        "label": "Residential address in Viet Nam",
+        "value": "152 Bui Vien Street, Pham Ngu Lao Ward"
+      },
+      {
+        "event_id": 54347,
+        "reason": "compacted Ant Design select and skipped 2 transient dropdown step(s)",
+        "label": "Province/city",
+        "value": "ho chi"
+      },
+      {
+        "event_id": 54358,
+        "reason": "compacted Ant Design select and skipped 2 transient dropdown step(s)",
+        "label": "Ward / commune",
+        "value": "pha"
+      },
+      {
+        "event_id": 54369,
+        "reason": "compacted Ant Design select and skipped 2 transient dropdown step(s)",
+        "label": "Intended border gate of entry",
+        "value": "tan s"
+      },
+      {
+        "event_id": 54380,
+        "reason": "compacted Ant Design select and skipped 1 transient dropdown step(s)",
+        "label": "Intended border gate of exit",
+        "value": "tan s"
+      },
+      {
+        "event_id": null,
+        "reason": "compacted 6 Ant Design select fill(s) into deterministic select actions"
+      },
+      {
+        "event_id": 54431,
+        "reason": "converted scroll to scrollIntoView using next step selector"
+      },
+      {
+        "event_id": 54434,
+        "reason": "converted scroll to scrollIntoView using next step selector"
+      },
+      {
+        "event_id": 54437,
+        "reason": "converted scroll to scrollIntoView using next step selector"
+      }
+    ],
+    "workflow_normalization_enabled": false,
+    "workflow_generation_mode": "cdp_commands",
+    "workflow_from_cdp_commands": true
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "workflow_id": "wf_20260511_181230_f467",
+  "source_session_id": "5d8bf3235585",
+  "created_at": "2026-05-11T18:17:30+05:30",
+  "name": "session-5d8bf3235585",
+  "start_url": "about:blank",
+  "parameters": {},
+  "steps": [
+    {
+      "step_id": 1,
+      "action": {
+        "type": "accept_declaration_modal",
+        "checkbox_labels": [
+          "Choose file"
+        ],
+        "next_button_name": "Next",
+        "modal_selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "modal_text": "Choose file Next"
+      },
+      "validation": {
+        "type": "modalGone",
+        "selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "text": "Choose file Next",
+        "timeout_ms": 5000
+      },
+      "description": "Accept declaration modal",
+      "source": {
+        "actor": "compiled",
+        "event_ids": [
+          11505,
+          11506,
+          11507,
+          11508,
+          11509,
+          11510
+        ]
+      },
+      "metadata": {
+        "url_before": "about:blank",
+        "screencast_after_id": 1456
+      }
+    },
+    {
+      "step_id": 2,
+      "action": {
+        "type": "click",
+        "selector": "label:has-text(\"Choose file\")",
+        "button": "left",
+        "element_name": "Apply now",
+        "element_text": "",
+        "selector_source": "label-text",
+        "fallback_selectors": [
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > label:nth-of-type(1)"
+        ],
+        "role_name": "Apply now",
+        "nearby_label_text": "Apply now"
+      },
+      "validation": {
+        "type": "urlMatches",
+        "pattern": "https://evisa\\.gov\\.vn/e\\-visa/foreigners.*"
+      },
+      "description": "Click Apply now",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          11511
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "selector": "label:has-text(\"Choose file\")",
+        "selector_source": "label-text",
+        "fallback_selectors": [
+          "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > label:nth-of-type(1)"
+        ],
+        "role_name": "Apply now",
+        "nearby_label_text": "Apply now",
+        "href": "",
+        "tag": "button",
+        "url_after": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 1456,
+        "screencast_after_id": 1462
+      }
+    },
+    {
+      "step_id": 3,
+      "action": {
+        "type": "click",
+        "selector": "div:nth-of-type(1) > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "button": "left",
+        "element_name": "Choose file",
+        "element_text": "",
+        "selector_source": "css-path",
+        "role_name": "Choose file"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "div:nth-of-type(1) > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "timeout_ms": 5000
+      },
+      "description": "Click Choose file",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          11517
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "div:nth-of-type(1) > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "selector_source": "css-path",
+        "role_name": "Choose file",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 1462
+      }
+    }
+  ],
+  "metadata": {
+    "generation_warnings": [
+      {
+        "event_id": 11508,
+        "reason": "browser-use click selector missing (kept as opaque for modal detection)"
+      },
+      {
+        "event_id": 11512,
+        "reason": "browser-use action switch not implemented"
+      },
+      {
+        "event_id": 11513,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 11514,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 11515,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 11518,
+        "reason": "filtered failed browser-use diagnostic action"
+      },
+      {
+        "event_id": 11510,
+        "reason": "compiled modal declaration actions into accept_declaration_modal"
+      },
+      {
+        "event_id": null,
+        "reason": "replaced internal browser start URL with first recorded page URL"
+      }
+    ]
+  }
+}

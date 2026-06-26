@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Autowser current setup architecture</title>
+  <desc id="desc">Diagram of launch, relay, Chromium CDP, browser-use, Gemini, user app, persistence, and fallback paths.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f9fb; }
+      .band { fill: #ffffff; stroke: #d7dee8; stroke-width: 1.5; }
+      .node { fill: #ffffff; stroke: #39485a; stroke-width: 1.6; rx: 8; }
+      .node-blue { fill: #e8f2ff; stroke: #275d9f; }
+      .node-green { fill: #e9f7ef; stroke: #2f7d4f; }
+      .node-amber { fill: #fff4df; stroke: #a06b1f; }
+      .node-red { fill: #fff0ef; stroke: #a43b35; }
+      .node-gray { fill: #f1f3f5; stroke: #66717d; }
+      .store { fill: #f5f1ff; stroke: #6f52a3; }
+      .title { font: 700 24px Arial, sans-serif; fill: #17202a; }
+      .section { font: 700 15px Arial, sans-serif; fill: #344255; }
+      .label { font: 700 14px Arial, sans-serif; fill: #1f2933; }
+      .small { font: 12px Arial, sans-serif; fill: #344255; }
+      .tiny { font: 11px Arial, sans-serif; fill: #52616f; }
+      .edge { fill: none; stroke: #53657a; stroke-width: 2; marker-end: url(#arrow); }
+      .edge-ws { stroke: #1e6fb8; stroke-dasharray: 7 5; }
+      .edge-cdp { stroke: #7b4ab8; }
+      .edge-ai { stroke: #b35b1e; }
+      .edge-fallback { stroke: #b02a37; stroke-dasharray: 4 4; marker-end: url(#arrow-red); }
+      .edge-rest { stroke: #2f7d4f; }
+      .edge-store { stroke: #6f52a3; stroke-dasharray: 2 4; }
+      .legend-line { stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .legend-text { font: 12px Arial, sans-serif; fill: #344255; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#53657a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b02a37"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1100"/>
+  <text class="title" x="40" y="46">Autowser Current Setup: APIs, WebSockets, CDP, AI Models, Fallbacks</text>
+  <text class="small" x="40" y="72">Active launch path: Chromium :9222 + Relay/Admin :9121 + User App :9122. Legacy server.py is shown separately.</text>
+
+  <rect class="band" x="30" y="100" width="1540" height="110" rx="8"/>
+  <text class="section" x="50" y="128">Supervisor</text>
+  <rect class="node node-gray" x="70" y="145" width="250" height="48"/>
+  <text class="label" x="90" y="166">launch.sh</text>
+  <text class="tiny" x="90" y="184">starts services, stages files, test controller</text>
+
+  <rect class="band" x="30" y="240" width="1540" height="380" rx="8"/>
+  <text class="section" x="50" y="268">Admin relay and browser automation core</text>
+
+  <rect class="node node-blue" x="70" y="300" width="255" height="78"/>
+  <text class="label" x="90" y="323">Admin browser UI</text>
+  <text class="tiny" x="90" y="343">public/index.html</text>
+  <text class="tiny" x="90" y="361">frames, input, mode, workflows</text>
+
+  <rect class="node node-green" x="430" y="285" width="315" height="122"/>
+  <text class="label" x="452" y="310">Relay aiohttp app :9121</text>
+  <text class="tiny" x="452" y="330">/ws frontend WebSocket</text>
+  <text class="tiny" x="452" y="348">REST: /workflow, /api/replay, /api/templates</text>
+  <text class="tiny" x="452" y="366">CDP proxy: /json*, /devtools/*</text>
+  <text class="tiny" x="452" y="384">mode gate, target filter, recorder</text>
+
+  <rect class="node node-blue" x="855" y="278" width="295" height="98"/>
+  <text class="label" x="875" y="303">Relay Playwright client</text>
+  <text class="tiny" x="875" y="323">direct connect_over_cdp</text>
+  <text class="tiny" x="875" y="341">screencast, active page, human input</text>
+  <text class="tiny" x="875" y="359">deterministic replay dispatch</text>
+
+  <rect class="node node-amber" x="1260" y="285" width="250" height="92"/>
+  <text class="label" x="1280" y="310">Headless Chromium :9222</text>
+  <text class="tiny" x="1280" y="330">remote debugging CDP</text>
+  <text class="tiny" x="1280" y="348">renders target site</text>
+  <text class="tiny" x="1280" y="366">network, DOM, tabs</text>
+
+  <rect class="node node-amber" x="425" y="470" width="300" height="110"/>
+  <text class="label" x="447" y="495">Browser-use agent</text>
+  <text class="tiny" x="447" y="515">BrowserSession cdp_url=http://localhost:9121</text>
+  <text class="tiny" x="447" y="533">vision, file paths, step callbacks</text>
+  <text class="tiny" x="447" y="551">records browser_use_action events</text>
+
+  <rect class="node node-red" x="830" y="462" width="330" height="128"/>
+  <text class="label" x="852" y="488">Replay fallback ladder</text>
+  <text class="tiny" x="852" y="508">selector: semantic -> primary -> fallback</text>
+  <text class="tiny" x="852" y="526">then coordinate + fingerprint</text>
+  <text class="tiny" x="852" y="544">then Gemini self-heal selector</text>
+  <text class="tiny" x="852" y="562">failure: blank/overlay recovery -> agent</text>
+  <text class="tiny" x="852" y="580">uploads: deterministic only, no agent recovery</text>
+
+  <rect class="node node-amber" x="1260" y="468" width="250" height="82"/>
+  <text class="label" x="1280" y="493">External target website</text>
+  <text class="tiny" x="1280" y="513">navigation and form interaction</text>
+  <text class="tiny" x="1280" y="531">only through Chromium</text>
+
+  <rect class="band" x="30" y="650" width="1540" height="245" rx="8"/>
+  <text class="section" x="50" y="678">User-facing app and data flow</text>
+
+  <rect class="node node-blue" x="70" y="715" width="270" height="72"/>
+  <text class="label" x="90" y="740">Applicant browser UI</text>
+  <text class="tiny" x="90" y="760">user_app/public/app.js</text>
+  <text class="tiny" x="90" y="778">dashboard, upload, review, status polling</text>
+
+  <rect class="node node-green" x="430" y="705" width="290" height="94"/>
+  <text class="label" x="452" y="730">User FastAPI app :9122</text>
+  <text class="tiny" x="452" y="750">/api/applications/*</text>
+  <text class="tiny" x="452" y="768">relay_client HTTP to :9121</text>
+  <text class="tiny" x="452" y="786">extractor calls Gemini</text>
+
+  <rect class="node store" x="840" y="704" width="285" height="96"/>
+  <text class="label" x="862" y="729">User app persistence</text>
+  <text class="tiny" x="862" y="749">user_app/user_app.db</text>
+  <text class="tiny" x="862" y="767">user_app/uploads/</text>
+  <text class="tiny" x="862" y="785">application status and files</text>
+
+  <rect class="node node-red" x="1245" y="700" width="275" height="104"/>
+  <text class="label" x="1265" y="725">Google Gemini APIs</text>
+  <text class="tiny" x="1265" y="745">browser-use ChatGoogle models</text>
+  <text class="tiny" x="1265" y="763">default: gemini-2.5-flash, gemini-2.0-flash</text>
+  <text class="tiny" x="1265" y="781">passport extraction: gemini-2.5-flash</text>
+
+  <rect class="band" x="30" y="925" width="1540" height="125" rx="8"/>
+  <text class="section" x="50" y="953">Persistence, artifacts, and legacy</text>
+
+  <rect class="node store" x="70" y="975" width="360" height="54"/>
+  <text class="label" x="90" y="997">Relay persistence and artifacts</text>
+  <text class="tiny" x="90" y="1016">sessions.sqlite3, workflows/, reports/, uploads/, logs/</text>
+
+  <rect class="node node-gray" x="540" y="975" width="315" height="54"/>
+  <text class="label" x="560" y="997">Legacy server.py</text>
+  <text class="tiny" x="560" y="1016">older bridge, not launched by launch.sh</text>
+
+  <rect class="node node-gray" x="980" y="975" width="500" height="54"/>
+  <text class="label" x="1000" y="997">Control-state guardrails</text>
+  <text class="tiny" x="1000" y="1016">human/browser_use mode gate, active-session target filtering, workflow status snapshots</text>
+
+  <!-- Supervisor edges -->
+  <path class="edge" d="M 320 169 C 420 150, 1130 130, 1260 300"/>
+  <text class="tiny" x="730" y="142">starts Chromium :9222</text>
+  <path class="edge" d="M 320 172 C 370 190, 430 230, 520 285"/>
+  <text class="tiny" x="385" y="220">starts relay :9121</text>
+  <path class="edge" d="M 195 193 C 245 470, 350 650, 450 705"/>
+  <text class="tiny" x="225" y="505">starts user_app :9122</text>
+
+  <!-- Admin core edges -->
+  <path class="edge edge-ws" d="M 325 329 C 355 325, 385 323, 430 325"/>
+  <text class="tiny" x="342" y="312">WS /ws controls</text>
+  <path class="edge edge-ws" d="M 430 360 C 390 375, 355 375, 325 360"/>
+  <text class="tiny" x="342" y="392">frames/status/logs</text>
+  <path class="edge edge-cdp" d="M 745 332 C 790 325, 815 322, 855 320"/>
+  <text class="tiny" x="770" y="307">direct CDP</text>
+  <path class="edge edge-cdp" d="M 1150 320 C 1185 320, 1220 320, 1260 320"/>
+  <text class="tiny" x="1172" y="306">CDP :9222</text>
+  <path class="edge edge-cdp" d="M 725 505 C 790 470, 790 390, 745 365"/>
+  <text class="tiny" x="735" y="455">CDP proxy /json + /devtools</text>
+  <path class="edge edge-cdp" d="M 725 525 C 950 640, 1210 530, 1260 370"/>
+  <text class="tiny" x="965" y="642">proxied browser-use CDP</text>
+  <path class="edge edge-ai" d="M 605 580 C 730 650, 1080 760, 1245 755"/>
+  <text class="tiny" x="790" y="690">ChatGoogle + fallback models</text>
+  <path class="edge edge-fallback" d="M 995 462 C 965 420, 820 385, 745 372"/>
+  <text class="tiny" x="842" y="424">recovery invokes agent</text>
+  <path class="edge edge-rest" d="M 1150 350 C 1190 380, 1225 425, 1260 490"/>
+  <text class="tiny" x="1175" y="435">browser actions</text>
+
+  <!-- User app edges -->
+  <path class="edge edge-rest" d="M 340 748 C 375 746, 395 746, 430 746"/>
+  <text class="tiny" x="352" y="734">REST :9122</text>
+  <path class="edge edge-rest" d="M 575 705 C 560 615, 555 520, 560 407"/>
+  <text class="tiny" x="575" y="620">server HTTP to relay</text>
+  <path class="edge edge-rest" d="M 210 715 C 250 610, 355 470, 430 386"/>
+  <text class="tiny" x="140" y="620">browser fetch templates from :9121</text>
+  <path class="edge edge-store" d="M 720 750 C 770 750, 800 750, 840 750"/>
+  <text class="tiny" x="752" y="734">SQLite/files</text>
+  <path class="edge edge-ai" d="M 720 780 C 870 855, 1110 845, 1245 785"/>
+  <text class="tiny" x="915" y="865">passport extraction</text>
+  <path class="edge edge-ai" d="M 1160 526 C 1195 575, 1245 650, 1320 700"/>
+  <text class="tiny" x="1165" y="626">LLM self-heal</text>
+
+  <!-- Store and legacy edges -->
+  <path class="edge edge-store" d="M 555 407 C 460 655, 310 850, 250 975"/>
+  <text class="tiny" x="310" y="875">events, templates, workflows</text>
+  <path class="edge edge" d="M 697 975 C 662 770, 645 550, 670 407"/>
+  <text class="tiny" x="705" y="930">legacy connects to relay if run manually</text>
+
+  <!-- Legend -->
+  <rect class="band" x="1120" y="112" width="420" height="98" rx="8"/>
+  <text class="section" x="1140" y="138">Legend</text>
+  <path class="legend-line edge-rest" d="M 1142 158 L 1200 158"/>
+  <text class="legend-text" x="1212" y="162">HTTP/REST or process start</text>
+  <path class="legend-line edge-ws" d="M 1142 178 L 1200 178"/>
+  <text class="legend-text" x="1212" y="182">WebSocket</text>
+  <path class="legend-line edge-cdp" d="M 1360 158 L 1418 158"/>
+  <text class="legend-text" x="1430" y="162">CDP</text>
+  <path class="legend-line edge-fallback" d="M 1360 178 L 1418 178"/>
+  <text class="legend-text" x="1430" y="182">Fallback/recovery</text>
+  <path class="legend-line edge-ai" d="M 1142 198 L 1200 198"/>
+  <text class="legend-text" x="1212" y="202">AI model call</text>
+</svg>

@@ -1,0 +1,809 @@
+[launch] Using browser: /snap/bin/chromium
+[launch] Clearing stale process(es) on :9121 …
+[launch] Starting Chromium on :9222 (DISPLAY=:0) …
+[launch] Chromium ready on :9222
+[launch] Starting relay on :9121 (logs → relay.log) …
+[launch] Staging upload file: /home/user/Downloads/passport.jpg
+[launch] Staging upload file: /home/user/Downloads/photo.png
+2026-05-08 16:57:40,953 [relay] INFO CDP relay starting on :9121
+2026-05-08 16:57:40,954 [relay] INFO Log file: /home/user/autowser_2/logs/relay_2026-05-08_16-57-40.log
+2026-05-08 16:57:40,954 [relay] INFO Staged CLI upload file: /home/user/Downloads/passport.jpg
+2026-05-08 16:57:40,955 [relay] INFO Staged CLI upload file: /home/user/Downloads/photo.png
+2026-05-08 16:57:41,624 [relay] INFO Connecting to Chromium directly for screencast …
+(node:3306335) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2026-05-08 16:57:41,690 [relay] INFO Connected to Chromium.
+2026-05-08 16:57:41,754 [relay] INFO Session 35918898ea46 owns tab target 7A92D2330662AD306D550DAD00D24091 (chrome://newtab/)
+2026-05-08 16:57:41,757 [relay] INFO Screencast started.
+2026-05-08 16:57:41,759 [relay] INFO Serving on http://localhost:9121
+[launch] Relay ready on :9121
+
+[launch] All services up.
+[launch]   Open → http://localhost:9121
+[launch]   Relay logs → /home/user/autowser_2/logs/
+
+[launch] Test mode enabled: recording browser-use for 300s, then replaying.
+[launch:test] Connecting automation controller to ws://127.0.0.1:9121/ws
+2026-05-08 16:57:42,248 [relay] INFO Frontend client connected (1 total)
+[launch:test] Starting workflow recording
+2026-05-08 16:57:42,366 [relay] INFO Workflow recording started: wf_20260508_165742_0567
+[launch:test] workflow status: recording
+[launch:test] Starting browser-use agent from prompt: /home/user/autowser_2/vietnam_prompt.md
+2026-05-08 16:57:42,368 [relay] INFO Agent task received: goto https://evisa.gov.vn/e-visa/foreigners and navigate to the application page.
+clicking on the apply button will open the actual form in a separate tab.
+fill the form, stop at the review application page.
+
+# ── FOREIGNER'S IMAGES ──────────────────────────────────────────────
+PORTRAIT_PHOTO=/home/user/Downloads/photo.png
+PASSPORT_DATA_PAGE_IMAGE=/home/user/Downloads/passport.jpg
+
+# ── PERSONAL INFORMATION ────────────────────────────────────────────
+SURNAME=Sharma
+MIDDLE_AND_GIVEN_NAME=Anirudh Kumar
+DATE_OF_BIRTH_TYPE=full
+DATE_OF_BIRTH_VALUE=14/03/1993
+SEX=male
+NATIONALITY=India
+IDENTITY_CARD=XXXXXXX
+EMAIL=anirudh.sharma93@gmail.com
+RE_ENTER_EMAIL=anirudh.sharma93@gmail.com
+AGREE_TO_CREATE_ACCOUNT_BY_EMAIL=true
+RELIGION=Hindu
+PLACE_OF_BIRTH=Kolkata, West Bengal, India
+OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY=no
+MULTIPLE_NATIONALITIES=no
+VIOLATION_OF_VietnamESE_LAWS=no
+
+# ── REQUESTED INFORMATION ───────────────────────────────────────────
+VISA_ENTRY_TYPE=single_entry
+VISA_VALID_FROM=20/06/2026
+VISA_VALID_TO=04/07/2026
+
+# ── PASSPORT INFORMATION ────────────────────────────────────────────
+PASSPORT_NUMBER=N3847291
+PASSPORT_ISSUING_AUTHORITY=Passport Seva Kendra, Kolkata
+PASSPORT_TYPE=ordinary
+PASSPORT_DATE_OF_ISSUE=08/11/2019
+PASSPORT_EXPIRY_DATE=07/11/2029
+HOLDS_OTHER_VALID_PASSPORT=no
+
+# ── CONTACT INFORMATION ─────────────────────────────────────────────
+PERMANENT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+CONTACT_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+TELEPHONE_NUMBER=+919830XXXXXX
+EMERGENCY_CONTACT_FULL_NAME=Meera Sharma
+EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+EMERGENCY_CONTACT_TELEPHONE_NUMBER=+919831XXXXXX
+EMERGENCY_CONTACT_RELATIONSHIP=Mother
+
+# ── OCCUPATION ──────────────────────────────────────────────────────
+OCCUPATION=Software Engineer
+OCCUPATION_INFO=Full-time employment
+COMPANY_AGENCY_SCHOOL_NAME=Infosys Limited
+POSITION_COURSE_OF_STUDY=Senior Software Engineer
+COMPANY_AGENCY_SCHOOL_ADDRESS=Plot No. 44, Electronics City, Bengaluru, Karnataka 560100
+COMPANY_AGENCY_SCHOOL_PHONE=+918067XXXXXX
+
+# ── TRIP INFORMATION ────────────────────────────────────────────────
+PURPOSE_OF_ENTRY=tourism
+INTENDED_DATE_OF_ENTRY=20/06/2026
+INTENDED_LENGTH_OF_STAY=15
+PHONE_NUMBER_IN_Vietnam=
+RESIDENTIAL_ADDRESS_IN_Vietnam=152 Bui Vien Street, Pham Ngu Lao Ward
+PROVINCE_CITY=Ho Chi Minh City
+WARD_COMMUNE=Pham Ngu Lao
+INTENDED_BORDER_GATE_OF_ENTRY=Tan Son Nhat International Airport
+INTENDED_BORDER_GATE_OF_EXIT=Tan Son Nhat International Airport
+COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE=true
+HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam=no
+VISITED_Vietnam_LAST_YEAR=no
+HAS_RELATIVES_IN_Vietnam=no
+
+# ── ACCOMPANYING CHILDREN ───────────────────────────────────────────
+# None
+
+# ── TRIP EXPENSES & INSURANCE ───────────────────────────────────────
+INTENDED_EXPENSES_USD=1200
+DID_BUY_INSURANCE=yes
+EXPENSE_COVERED_BY=self
+
+# ── FORM FOOTER ─────────────────────────────────────────────────────
+CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS=true
+CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED=true
+
+
+## Structured Data
+
+### Foreigner's Images
+- `PORTRAIT_PHOTO`: `/home/user/Downloads/photo.png`
+- `PASSPORT_DATA_PAGE_IMAGE`: `/home/user/Downloads/passport.jpg`
+
+### Personal Information
+- `SURNAME`: `Sharma`
+- `MIDDLE_AND_GIVEN_NAME`: `Anirudh Kumar`
+- `DATE_OF_BIRTH_TYPE`: `full`
+- `DATE_OF_BIRTH_VALUE`: `14/03/1993`
+- `SEX`: `male`
+- `NATIONALITY`: `India`
+- `IDENTITY_CARD`: `XXXXXXX`
+- `EMAIL`: `anirudh.sharma93@gmail.com`
+- `RE_ENTER_EMAIL`: `anirudh.sharma93@gmail.com`
+- `AGREE_TO_CREATE_ACCOUNT_BY_EMAIL`: `true`
+- `RELIGION`: `Hindu`
+- `PLACE_OF_BIRTH`: `Kolkata, West Bengal, India`
+- `OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY`: `no`
+- `MULTIPLE_NATIONALITIES`: `no`
+- `VIOLATION_OF_VietnamESE_LAWS`: `no`
+
+### Requested Information
+- `VISA_ENTRY_TYPE`: `single_entry`
+- `VISA_VALID_FROM`: `20/06/2026`
+- `VISA_VALID_TO`: `04/07/2026`
+
+### Passport Information
+- `PASSPORT_NUMBER`: `N3847291`
+- `PASSPORT_ISSUING_AUTHORITY`: `Passport Seva Kendra, Kolkata`
+- `PASSPORT_TYPE`: `ordinary`
+- `PASSPORT_DATE_OF_ISSUE`: `08/11/2019`
+- `PASSPORT_EXPIRY_DATE`: `07/11/2029`
+- `HOLDS_OTHER_VALID_PASSPORT`: `no`
+
+### Contact Information
+- `PERMANENT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `CONTACT_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `TELEPHONE_NUMBER`: `+919830XXXXXX`
+- `EMERGENCY_CONTACT_FULL_NAME`: `Meera Sharma`
+- `EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `EMERGENCY_CONTACT_TELEPHONE_NUMBER`: `+919831XXXXXX`
+- `EMERGENCY_CONTACT_RELATIONSHIP`: `Mother`
+
+### Occupation
+- `OCCUPATION`: `Software Engineer`
+- `OCCUPATION_INFO`: `Full-time employment`
+- `COMPANY_AGENCY_SCHOOL_NAME`: `Infosys Limited`
+- `POSITION_COURSE_OF_STUDY`: `Senior Software Engineer`
+- `COMPANY_AGENCY_SCHOOL_ADDRESS`: `Plot No. 44, Electronics City, Bengaluru, Karnataka 560100`
+- `COMPANY_AGENCY_SCHOOL_PHONE`: `+918067XXXXXX`
+
+### Trip Information
+- `PURPOSE_OF_ENTRY`: `tourism`
+- `INTENDED_DATE_OF_ENTRY`: `20/06/2026`
+- `INTENDED_LENGTH_OF_STAY`: `15`
+- `PHONE_NUMBER_IN_Vietnam`: ``
+- `RESIDENTIAL_ADDRESS_IN_Vietnam`: `152 Bui Vien Street, Pham Ngu Lao Ward`
+- `PROVINCE_CITY`: `Ho Chi Minh City`
+- `WARD_COMMUNE`: `Pham Ngu Lao`
+- `INTENDED_BORDER_GATE_OF_ENTRY`: `Tan Son Nhat International Airport`
+- `INTENDED_BORDER_GATE_OF_EXIT`: `Tan Son Nhat International Airport`
+- `COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE`: `true`
+- `HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam`: `no`
+- `VISITED_Vietnam_LAST_YEAR`: `no`
+- `HAS_RELATIVES_IN_Vietnam`: `no`
+
+### Accompanying Children
+- None
+
+### Trip Expenses & Insurance
+- `INTENDED_EXPENSES_USD`: `1200`
+- `DID_BUY_INSURANCE`: `yes`
+- `EXPENSE_COVERED_BY`: `self`
+
+### Form Footer
+- `CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS`: `true`
+- `CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED`: `true`
+2026-05-08 16:57:42,378 [relay] INFO Mode switched to: browser_use
+[launch:test] agent system: Starting agent for: Autowser session id: 35918898ea46. Stay in this session's active tab only. goto https://evisa.gov.vn/e-visa/foreigners and navigate to the application page. clicking on the apply button will open the actual form in a ...
+2026-05-08 16:57:45,908 [browser_use.telemetry.service] INFO Using anonymized telemetry, see https://docs.browser-use.com/development/monitoring/telemetry.
+2026-05-08 16:57:45,960 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 --] INFO 🔗 Found URL in task: https://evisa.gov.vn/e-visa/foreigners, adding as initial action...
+2026-05-08 16:57:46,421 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 --] INFO [34m🎯 Task: Autowser session id: 35918898ea46. Stay in this session's active tab only.
+
+goto https://evisa.gov.vn/e-visa/foreigners and navigate to the application page.
+clicking on the apply button will open the actual form in a separate tab.
+fill the form, stop at the review application page.
+
+# ── FOREIGNER'S IMAGES ──────────────────────────────────────────────
+PORTRAIT_PHOTO=/home/user/Downloads/photo.png
+PASSPORT_DATA_PAGE_IMAGE=/home/user/Downloads/passport.jpg
+
+# ── PERSONAL INFORMATION ────────────────────────────────────────────
+SURNAME=Sharma
+MIDDLE_AND_GIVEN_NAME=Anirudh Kumar
+DATE_OF_BIRTH_TYPE=full
+DATE_OF_BIRTH_VALUE=14/03/1993
+SEX=male
+NATIONALITY=India
+IDENTITY_CARD=XXXXXXX
+EMAIL=anirudh.sharma93@gmail.com
+RE_ENTER_EMAIL=anirudh.sharma93@gmail.com
+AGREE_TO_CREATE_ACCOUNT_BY_EMAIL=true
+RELIGION=Hindu
+PLACE_OF_BIRTH=Kolkata, West Bengal, India
+OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY=no
+MULTIPLE_NATIONALITIES=no
+VIOLATION_OF_VietnamESE_LAWS=no
+
+# ── REQUESTED INFORMATION ───────────────────────────────────────────
+VISA_ENTRY_TYPE=single_entry
+VISA_VALID_FROM=20/06/2026
+VISA_VALID_TO=04/07/2026
+
+# ── PASSPORT INFORMATION ────────────────────────────────────────────
+PASSPORT_NUMBER=N3847291
+PASSPORT_ISSUING_AUTHORITY=Passport Seva Kendra, Kolkata
+PASSPORT_TYPE=ordinary
+PASSPORT_DATE_OF_ISSUE=08/11/2019
+PASSPORT_EXPIRY_DATE=07/11/2029
+HOLDS_OTHER_VALID_PASSPORT=no
+
+# ── CONTACT INFORMATION ─────────────────────────────────────────────
+PERMANENT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+CONTACT_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+TELEPHONE_NUMBER=+919830XXXXXX
+EMERGENCY_CONTACT_FULL_NAME=Meera Sharma
+EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+EMERGENCY_CONTACT_TELEPHONE_NUMBER=+919831XXXXXX
+EMERGENCY_CONTACT_RELATIONSHIP=Mother
+
+# ── OCCUPATION ──────────────────────────────────────────────────────
+OCCUPATION=Software Engineer
+OCCUPATION_INFO=Full-time employment
+COMPANY_AGENCY_SCHOOL_NAME=Infosys Limited
+POSITION_COURSE_OF_STUDY=Senior Software Engineer
+COMPANY_AGENCY_SCHOOL_ADDRESS=Plot No. 44, Electronics City, Bengaluru, Karnataka 560100
+COMPANY_AGENCY_SCHOOL_PHONE=+918067XXXXXX
+
+# ── TRIP INFORMATION ────────────────────────────────────────────────
+PURPOSE_OF_ENTRY=tourism
+INTENDED_DATE_OF_ENTRY=20/06/2026
+INTENDED_LENGTH_OF_STAY=15
+PHONE_NUMBER_IN_Vietnam=
+RESIDENTIAL_ADDRESS_IN_Vietnam=152 Bui Vien Street, Pham Ngu Lao Ward
+PROVINCE_CITY=Ho Chi Minh City
+WARD_COMMUNE=Pham Ngu Lao
+INTENDED_BORDER_GATE_OF_ENTRY=Tan Son Nhat International Airport
+INTENDED_BORDER_GATE_OF_EXIT=Tan Son Nhat International Airport
+COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE=true
+HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam=no
+VISITED_Vietnam_LAST_YEAR=no
+HAS_RELATIVES_IN_Vietnam=no
+
+# ── ACCOMPANYING CHILDREN ───────────────────────────────────────────
+# None
+
+# ── TRIP EXPENSES & INSURANCE ───────────────────────────────────────
+INTENDED_EXPENSES_USD=1200
+DID_BUY_INSURANCE=yes
+EXPENSE_COVERED_BY=self
+
+# ── FORM FOOTER ─────────────────────────────────────────────────────
+CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS=true
+CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED=true
+
+
+## Structured Data
+
+### Foreigner's Images
+- `PORTRAIT_PHOTO`: `/home/user/Downloads/photo.png`
+- `PASSPORT_DATA_PAGE_IMAGE`: `/home/user/Downloads/passport.jpg`
+
+### Personal Information
+- `SURNAME`: `Sharma`
+- `MIDDLE_AND_GIVEN_NAME`: `Anirudh Kumar`
+- `DATE_OF_BIRTH_TYPE`: `full`
+- `DATE_OF_BIRTH_VALUE`: `14/03/1993`
+- `SEX`: `male`
+- `NATIONALITY`: `India`
+- `IDENTITY_CARD`: `XXXXXXX`
+- `EMAIL`: `anirudh.sharma93@gmail.com`
+- `RE_ENTER_EMAIL`: `anirudh.sharma93@gmail.com`
+- `AGREE_TO_CREATE_ACCOUNT_BY_EMAIL`: `true`
+- `RELIGION`: `Hindu`
+- `PLACE_OF_BIRTH`: `Kolkata, West Bengal, India`
+- `OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY`: `no`
+- `MULTIPLE_NATIONALITIES`: `no`
+- `VIOLATION_OF_VietnamESE_LAWS`: `no`
+
+### Requested Information
+- `VISA_ENTRY_TYPE`: `single_entry`
+- `VISA_VALID_FROM`: `20/06/2026`
+- `VISA_VALID_TO`: `04/07/2026`
+
+### Passport Information
+- `PASSPORT_NUMBER`: `N3847291`
+- `PASSPORT_ISSUING_AUTHORITY`: `Passport Seva Kendra, Kolkata`
+- `PASSPORT_TYPE`: `ordinary`
+- `PASSPORT_DATE_OF_ISSUE`: `08/11/2019`
+- `PASSPORT_EXPIRY_DATE`: `07/11/2029`
+- `HOLDS_OTHER_VALID_PASSPORT`: `no`
+
+### Contact Information
+- `PERMANENT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `CONTACT_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `TELEPHONE_NUMBER`: `+919830XXXXXX`
+- `EMERGENCY_CONTACT_FULL_NAME`: `Meera Sharma`
+- `EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `EMERGENCY_CONTACT_TELEPHONE_NUMBER`: `+919831XXXXXX`
+- `EMERGENCY_CONTACT_RELATIONSHIP`: `Mother`
+
+### Occupation
+- `OCCUPATION`: `Software Engineer`
+- `OCCUPATION_INFO`: `Full-time employment`
+- `COMPANY_AGENCY_SCHOOL_NAME`: `Infosys Limited`
+- `POSITION_COURSE_OF_STUDY`: `Senior Software Engineer`
+- `COMPANY_AGENCY_SCHOOL_ADDRESS`: `Plot No. 44, Electronics City, Bengaluru, Karnataka 560100`
+- `COMPANY_AGENCY_SCHOOL_PHONE`: `+918067XXXXXX`
+
+### Trip Information
+- `PURPOSE_OF_ENTRY`: `tourism`
+- `INTENDED_DATE_OF_ENTRY`: `20/06/2026`
+- `INTENDED_LENGTH_OF_STAY`: `15`
+- `PHONE_NUMBER_IN_Vietnam`: ``
+- `RESIDENTIAL_ADDRESS_IN_Vietnam`: `152 Bui Vien Street, Pham Ngu Lao Ward`
+- `PROVINCE_CITY`: `Ho Chi Minh City`
+- `WARD_COMMUNE`: `Pham Ngu Lao`
+- `INTENDED_BORDER_GATE_OF_ENTRY`: `Tan Son Nhat International Airport`
+- `INTENDED_BORDER_GATE_OF_EXIT`: `Tan Son Nhat International Airport`
+- `COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE`: `true`
+- `HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam`: `no`
+- `VISITED_Vietnam_LAST_YEAR`: `no`
+- `HAS_RELATIVES_IN_Vietnam`: `no`
+
+### Accompanying Children
+- None
+
+### Trip Expenses & Insurance
+- `INTENDED_EXPENSES_USD`: `1200`
+- `DID_BUY_INSURANCE`: `yes`
+- `EXPENSE_COVERED_BY`: `self`
+
+### Form Footer
+- `CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS`: `true`
+- `CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED`: `true`
+
+Files available for upload (use the exact path when uploading):
+  - passport.jpg  →  /home/user/Downloads/passport.jpg
+  - photo.png  →  /home/user/Downloads/photo.png
+
+Document upload hints:
+- For a Photo document, select the in-page Photo document row/tab/card only if needed to reveal its file input; do not click a native file-picker button. Then upload /home/user/Downloads/photo.png to the revealed file input.
+- For a Passport document, select the in-page Passport document row/tab/card only if needed to reveal its file input; do not click a native file-picker button. Then upload /home/user/Downloads/passport.jpg to the revealed file input. If front and back are requested and separate inputs appear, use this same file for each requested side.
+
+Human handoff since/around the interruption:
+No human actions were recorded during the pause.
+
+Current active page: chrome://newtab/[0m
+2026-05-08 16:57:46,588 [httpx] INFO HTTP Request: GET https://pypi.org/pypi/browser-use/json "HTTP/1.1 200 OK"
+2026-05-08 16:57:46,612 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 --] INFO Starting a browser-use agent with version 0.12.6, with provider=google and model=gemini-2.5-flash
+2026-05-08 16:57:46,757 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:16:57:46 +0530] "GET /json/version HTTP/1.1" 200 551 "-" "browser-use/0.12.6"
+2026-05-08 16:57:46,758 [httpx] INFO HTTP Request: GET http://localhost:9121/json/version "HTTP/1.1 200 OK"
+2026-05-08 16:57:46,805 [cdp_use.client] INFO Connecting to ws://localhost:9121/devtools/browser/c7dc7724-115f-4e50-99b9-9a5383d15eb6 (max frame size: 200MB)
+2026-05-08 16:57:46,924 [relay] INFO Relaying /devtools/browser/c7dc7724-115f-4e50-99b9-9a5383d15eb6 → ws://localhost:9222/devtools/browser/c7dc7724-115f-4e50-99b9-9a5383d15eb6
+2026-05-08 16:57:47,153 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mnavigate[0m: [35murl[0m: https://evisa.gov.vn/e-visa/foreigners, [35mnew_tab[0m: False
+2026-05-08 16:57:55,704 [browser_use.BrowserSession🅑 9121 🅣 91] ERROR ❌ No lifecycle events received for https://evisa.gov.vn/e-visa/foreigners after 8546ms! Monitoring may have failed. Target: 7A92D233
+2026-05-08 16:57:55,780 [browser_use.BrowserSession🅑 9121 🅣 91] WARNING ⚠️ Empty DOM detected after navigation to https://evisa.gov.vn/e-visa/foreigners, waiting 3s and rechecking...
+2026-05-08 16:57:58,820 [browser_use.BrowserSession🅑 9121 🅣 91] WARNING ⚠️ Still empty after 3s, attempting page reload for https://evisa.gov.vn/e-visa/foreigners...
+2026-05-08 16:58:01,992 [browser_use.BrowserSession🅑 9121 🅣 91] ERROR ❌ No lifecycle events received for https://evisa.gov.vn/e-visa/foreigners after 3171ms! Monitoring may have failed. Target: 7A92D233
+2026-05-08 16:58:07,037 [browser_use.tools.service] INFO 🔗 Navigated to https://evisa.gov.vn/e-visa/foreigners
+2026-05-08 16:58:07,103 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:58:07,103 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 1:
+2026-05-08 16:58:07,252 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:58:11,801 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully initialized the agent and loaded the initial URL.[0m
+2026-05-08 16:58:11,801 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: The agent is currently on a new tab page and needs to navigate to the specified e-visa application website.
+2026-05-08 16:58:11,802 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Navigate to the e-visa application website: https://evisa.gov.vn/e-visa/foreigners.[0m
+2026-05-08 16:58:11,829 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mnavigate[0m: [35murl[0m: https://evisa.gov.vn/e-visa/foreigners, [35mnew_tab[0m: False
+2026-05-08 16:58:15,030 [browser_use.BrowserSession🅑 9121 🅣 91] ERROR ❌ No lifecycle events received for https://evisa.gov.vn/e-visa/foreigners after 3199ms! Monitoring may have failed. Target: 7A92D233
+2026-05-08 16:58:15,070 [browser_use.BrowserSession🅑 9121 🅣 91] WARNING ⚠️ Empty DOM detected after navigation to https://evisa.gov.vn/e-visa/foreigners, waiting 3s and rechecking...
+2026-05-08 16:58:18,622 [browser_use.tools.service] INFO 🔗 Navigated to https://evisa.gov.vn/e-visa/foreigners
+2026-05-08 16:58:19,729 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:58:19,729 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 2:
+2026-05-08 16:58:19,805 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:58:27,680 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully navigated to the e-visa application website. Verdict: Success[0m
+2026-05-08 16:58:27,680 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Currently on the e-visa application page, a modal with instructions is open. The 'Next' button is disabled.
+2026-05-08 16:58:27,680 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the modal to find an agreement checkbox or button to enable the 'Next' button.[0m
+2026-05-08 16:58:27,710 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 16:58:27,976 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 16:58:28,415 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:58:28,415 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 3:
+2026-05-08 16:58:28,440 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:58:35,908 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the modal, but the 'Next' button is still disabled, indicating the agreement checkbox has not yet been revealed. Verdict: Failure[0m
+2026-05-08 16:58:35,908 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Currently on the e-visa application page, a modal with instructions is open. The 'Next' button is disabled. I need to scroll further down the modal to find an agreement checkbox or button to enable the 'Next' button.
+2026-05-08 16:58:35,908 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the modal further to reveal the agreement checkbox or button that will enable the 'Next' button.[0m
+2026-05-08 16:58:35,930 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 16:58:36,188 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 16:58:36,189 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:58:36,544 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:58:36,544 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 4:
+2026-05-08 16:58:36,566 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:58:44,546 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the modal, but the 'Next' button is still disabled, indicating the agreement checkbox has not yet been revealed. Verdict: Failure[0m
+2026-05-08 16:58:44,546 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Currently on the e-visa application page, a modal with instructions is open. The 'Next' button is disabled. I need to scroll further down the modal to find an agreement checkbox or button to enable the 'Next' button.
+2026-05-08 16:58:44,546 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the modal further to reveal the agreement checkbox or button that will enable the 'Next' button.[0m
+2026-05-08 16:58:44,572 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 16:58:44,824 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 16:58:44,825 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:58:45,191 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:58:45,191 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 5:
+2026-05-08 16:58:45,217 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:58:52,536 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the modal, but the 'Next' button is still disabled, indicating the agreement checkbox has not yet been revealed. Verdict: Failure[0m
+2026-05-08 16:58:52,536 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Currently on the e-visa application page, a modal with instructions is open. The 'Next' button is disabled. I have scrolled multiple times but the checkboxes are now visible. I need to click the checkboxes to enable the 'Next' button.
+2026-05-08 16:58:52,536 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Click the agreement checkboxes to enable the 'Next' button.[0m
+2026-05-08 16:58:52,544 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 1021
+2026-05-08 16:58:53,354 [browser_use.tools.service] INFO 🖱️ Clicked label "Confirm compliance with Vietna..."
+2026-05-08 16:58:53,355 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:58:53,868 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:58:53,868 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 6:
+2026-05-08 16:58:53,894 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:58:59,394 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully clicked the first agreement checkbox. Verdict: Success[0m
+2026-05-08 16:58:59,394 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: First agreement checkbox is checked. Need to check the second one to enable the 'Next' button.
+2026-05-08 16:58:59,394 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Click the second agreement checkbox to enable the 'Next' button.[0m
+2026-05-08 16:58:59,405 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 1030
+2026-05-08 16:59:00,218 [browser_use.tools.service] INFO 🖱️ Clicked label "Confirmation of reading carefu..."
+2026-05-08 16:59:00,219 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:59:00,608 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:00,608 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 7:
+2026-05-08 16:59:00,633 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:59:07,103 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully clicked the second agreement checkbox. Verdict: Success[0m
+2026-05-08 16:59:07,103 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Both agreement checkboxes are now checked. I am ready to proceed to the next step of the application.
+2026-05-08 16:59:07,103 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Click the 'Next' button to proceed to the application form.[0m
+2026-05-08 16:59:07,124 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 622
+2026-05-08 16:59:07,940 [browser_use.tools.service] INFO 🖱️ Clicked button "Next"
+2026-05-08 16:59:07,941 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:59:08,354 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:08,354 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 8:
+2026-05-08 16:59:08,377 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:59:13,999 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully clicked the 'Next' button on the modal. Verdict: Success[0m
+2026-05-08 16:59:13,999 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa website and dismissed the initial instruction modal. Now on the main page, ready to start the application.
+2026-05-08 16:59:13,999 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Click the 'Apply now' button to open the application form.[0m
+2026-05-08 16:59:14,012 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 503
+2026-05-08 16:59:14,029 [browser_use.BrowserSession🅑 9121 🅣 91] WARNING Could not get element geometry from any method, falling back to JavaScript click
+2026-05-08 16:59:14,636 [browser_use.tools.service] INFO 🖱️ Clicked button "Apply now"
+2026-05-08 16:59:14,636 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:59:14,752 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:14,752 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 9:
+2026-05-08 16:59:14,896 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:59:20,302 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully clicked the 'Apply now' button. Verdict: Success[0m
+2026-05-08 16:59:20,302 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Navigated to the application form. The next step is to upload images and fill out the form.
+2026-05-08 16:59:20,302 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the page to find the image upload fields.[0m
+2026-05-08 16:59:20,314 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 16:59:20,534 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 16:59:20,535 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:59:20,637 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:20,637 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 10:
+2026-05-08 16:59:20,656 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:59:25,933 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the page, but the image upload fields are still not visible. Verdict: Failure[0m
+2026-05-08 16:59:25,934 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form. Need to find the image upload fields by scrolling down the page. I have scrolled once, and will scroll again.
+2026-05-08 16:59:25,934 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the page further to reveal the image upload fields.[0m
+2026-05-08 16:59:25,948 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 16:59:26,178 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 16:59:26,292 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:26,292 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 11:
+2026-05-08 16:59:26,310 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:59:29,687 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the page, but the image upload fields are still not visible. Verdict: Failure[0m
+2026-05-08 16:59:29,688 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form. Need to find the image upload fields by scrolling down the page. I have scrolled twice, and will scroll again.
+2026-05-08 16:59:29,688 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the page further to reveal the image upload fields.[0m
+2026-05-08 16:59:29,721 [relay] WARNING Agent loop detected (3/3): 'scroll:' — injecting redirect
+2026-05-08 16:59:29,721 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 16:59:29,960 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 16:59:30,074 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:30,074 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 12:
+2026-05-08 16:59:30,094 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:59:33,966 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the page, but the image upload fields are still not visible. Verdict: Failure[0m
+2026-05-08 16:59:33,966 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form. The image upload fields are not yet visible after multiple scrolls. The page appears to be still loading. I will now wait for the page to load completely.
+2026-05-08 16:59:33,967 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Wait for the page to fully load before attempting to find the image upload fields again.[0m
+2026-05-08 16:59:33,978 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mwait[0m: [35mseconds[0m: 3
+2026-05-08 16:59:33,978 [browser_use.tools.service] INFO 🕒 waited for 3 seconds
+2026-05-08 16:59:36,077 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:36,077 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 13:
+2026-05-08 16:59:36,096 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:59:41,012 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Waited for 3 seconds to allow the page to load, which was an appropriate action after repeated scrolling failed. Verdict: Success[0m
+2026-05-08 16:59:41,012 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form and dismissed the initial modal. I have waited for the page to load and will now attempt to scroll to find the image upload fields.
+2026-05-08 16:59:41,012 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the page to reveal the image upload fields, which should now be loaded after the wait.[0m
+2026-05-08 16:59:41,039 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 16:59:41,251 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 16:59:41,252 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:59:41,343 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:41,343 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 14:
+2026-05-08 16:59:41,362 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:59:47,501 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the page, but the image upload fields are still not visible. Verdict: Failure[0m
+2026-05-08 16:59:47,501 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form. I have tried scrolling and waiting, but the image upload fields are still not visible. I will now search the page for relevant keywords to understand if the elements are present in the DOM.
+2026-05-08 16:59:47,501 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Search the page for keywords like "upload" or "image" to determine if the image upload fields are present in the DOM but hidden, or if they are not loaded yet.[0m
+2026-05-08 16:59:47,529 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34msearch_page[0m: [35mpattern[0m: upload|image|photo|passport, [35mregex[0m: True, [35mcase_sensitive[0m: False, [35mcontext_chars[0m: 100, [35mcss_scope[0m: None, [35mmax_results[0m: 10
+2026-05-08 16:59:47,536 [browser_use.tools.service] INFO 🔎 Searched page for "upload|image|photo|passport": 0 matches found.
+2026-05-08 16:59:47,537 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:59:47,624 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:47,624 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 15:
+2026-05-08 16:59:47,645 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 16:59:52,881 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Searching the page for keywords related to image uploads yielded no results, confirming that the elements are not present in the DOM, likely due to the page not being fully loaded. Verdict: Failure[0m
+2026-05-08 16:59:52,881 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form, but the image upload fields are not visible. Previous attempts to scroll and search for elements failed. The page appears to be still loading. I will try waiting for a longer duration to allow the page to fully render.
+2026-05-08 16:59:52,881 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Wait for 5 seconds to allow the page to fully load, then re-evaluate the page content to find the image upload fields.[0m
+2026-05-08 16:59:52,906 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mwait[0m: [35mseconds[0m: 5
+2026-05-08 16:59:52,906 [browser_use.tools.service] INFO 🕒 waited for 5 seconds
+2026-05-08 16:59:56,907 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 16:59:57,131 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 16:59:57,131 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 16:
+2026-05-08 16:59:57,150 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:00:02,046 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Waited for 5 seconds to allow the page to load, but the image upload fields are still not visible, and a search for related keywords found no matches. Verdict: Failure[0m
+2026-05-08 17:00:02,047 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form and dismissed the initial modal. Repeated attempts to scroll and search for image upload fields have failed. The page appears to be loading slowly. I have waited twice for the page to load.
+2026-05-08 17:00:02,047 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Search for common form elements like 'form' or 'input' to check if any part of the application form has loaded into the DOM.[0m
+2026-05-08 17:00:02,057 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mfind_elements[0m: [35mselector[0m: form, input, [35mattributes[0m: [], [35mmax_results[0m: 20, [35minclude_text[0m: True
+2026-05-08 17:00:02,064 [browser_use.tools.service] INFO 🔍 Found 2 elements matching "form, input".
+2026-05-08 17:00:02,179 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:00:02,179 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 17:
+2026-05-08 17:00:02,198 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:00:09,470 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Searching for 'form' or 'input' elements successfully confirmed the presence of some elements in the DOM, but did not reveal the image upload fields or the full form content. Verdict: Success[0m
+2026-05-08 17:00:09,470 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form and dismissed the initial modal. I have tried scrolling and waiting, and confirmed that image upload fields are not visible and not found via text search. Some form elements are in the DOM, but the page content is not visible. I need to investigate the page structure further.
+2026-05-08 17:00:09,470 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Examine the page's DOM structure using `find_elements` with a general 'div' selector to identify any hidden or unrendered containers that might hold the application form content.[0m
+2026-05-08 17:00:09,497 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mfind_elements[0m: [35mselector[0m: div, [35mattributes[0m: ['class', 'style'], [35mmax_results[0m: 50, [35minclude_text[0m: False
+2026-05-08 17:00:09,503 [browser_use.tools.service] INFO 🔍 Found 129 elements matching "div".
+2026-05-08 17:00:09,504 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:00:09,596 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:00:09,596 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 18:
+2026-05-08 17:00:09,615 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:00:15,179 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Searching for 'div' elements confirmed that there is content in the DOM, but it is not visible on the screen. Verdict: Success[0m
+2026-05-08 17:00:15,179 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form and dismissed the initial modal. I have tried scrolling and waiting, and confirmed that image upload fields are not visible and not found via text search. Some form elements are in the DOM, but the page content is not visible. I will now attempt to scroll the entire page to reveal the content.
+2026-05-08 17:00:15,179 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll the entire page down to reveal the application form content, including the image upload fields.[0m
+2026-05-08 17:00:15,190 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 17:00:15,422 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 17:00:15,512 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:00:15,513 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 19:
+2026-05-08 17:00:15,522 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 🔁 Loop detection nudge injected (repetition=5, stagnation=0)
+2026-05-08 17:00:15,533 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:00:21,241 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the page, but the image upload fields are still not visible. Verdict: Failure[0m
+2026-05-08 17:00:21,241 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa application form. I have tried scrolling multiple times and waiting for extended periods, but the image upload fields are still not visible. Searching the DOM for relevant keywords also yielded no results. The page seems to be stuck in a loading state, displaying only skeleton content. I will try to force a scroll to the bottom using JavaScript.
+2026-05-08 17:00:21,241 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll to the very bottom of the page using JavaScript to ensure all content is loaded and visible, then re-evaluate the page for image upload fields.[0m
+2026-05-08 17:00:21,267 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mevaluate[0m: [35mcode[0m: (function(){window.scrollTo(0, document.body.scrollHeight);})()
+2026-05-08 17:00:21,273 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:00:21,378 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:00:21,378 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 20:
+2026-05-08 17:00:21,397 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:00:29,998 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Attempting to scroll to the bottom of the page using JavaScript did not reveal the application form content. Verdict: Failure[0m
+2026-05-08 17:00:29,999 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa website and dismissed the initial instruction modal. The 'Apply now' button was clicked, but the application form did not load. I am still on the main page. I need to re-click the 'Apply now' button to attempt to load the form again.
+2026-05-08 17:00:29,999 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Re-click the 'Apply now' button to attempt to load the application form correctly, as it did not open a new tab or display the form content previously.[0m
+2026-05-08 17:00:30,030 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 2859
+2026-05-08 17:00:30,805 [browser_use.tools.service] INFO 🖱️ Clicked div role=button "1
+Fill out the Application for..."
+2026-05-08 17:00:30,805 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:00:30,892 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:00:30,892 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 21:
+2026-05-08 17:00:30,911 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:00:40,123 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Re-clicking the 'Fill out the Application form' button did not open the application form in a new tab, and the current page remained unchanged. Verdict: Failure[0m
+2026-05-08 17:00:40,124 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Still on the main e-visa page. The 'Fill out the Application form' button has been clicked multiple times, but the application form has not loaded, nor has a new tab opened as expected by the user. The page appears to be stuck in a loading state or there is an issue with the navigation to the form.
+2026-05-08 17:00:40,124 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Click the 'Fill out the Application form' button again and then check for new tabs to see if the application form loads as expected. If not, I will consider navigating to the main URL again.[0m
+2026-05-08 17:00:40,130 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 2859
+2026-05-08 17:00:40,888 [browser_use.tools.service] INFO 🖱️ Clicked div role=button "1
+Fill out the Application for..."
+2026-05-08 17:00:40,889 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:00:40,998 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:00:40,998 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 22:
+2026-05-08 17:00:41,163 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:00:48,252 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Re-clicking the 'Fill out the Application form' button did not open the application form or a new tab. Verdict: Failure[0m
+2026-05-08 17:00:48,252 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Still on the main e-visa page. The application form is not loading, and no new tab is opening after clicking the 'Apply now' button multiple times. I have tried scrolling, waiting, and searching the DOM without success. The page seems stuck in a loading state.
+2026-05-08 17:00:48,253 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Reload the current page by navigating to the same URL to resolve potential loading issues and then re-attempt to click the 'Apply now' button.[0m
+2026-05-08 17:00:48,270 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mnavigate[0m: [35murl[0m: https://evisa.gov.vn/e-visa/foreigners, [35mnew_tab[0m: False
+2026-05-08 17:00:51,644 [browser_use.BrowserSession🅑 9121 🅣 91] ERROR ❌ No lifecycle events received for https://evisa.gov.vn/e-visa/foreigners after 3369ms! Monitoring may have failed. Target: 7A92D233
+2026-05-08 17:00:51,709 [browser_use.BrowserSession🅑 9121 🅣 91] WARNING ⚠️ Empty DOM detected after navigation to https://evisa.gov.vn/e-visa/foreigners, waiting 3s and rechecking...
+2026-05-08 17:00:54,744 [browser_use.BrowserSession🅑 9121 🅣 91] WARNING ⚠️ Still empty after 3s, attempting page reload for https://evisa.gov.vn/e-visa/foreigners...
+2026-05-08 17:00:57,900 [browser_use.BrowserSession🅑 9121 🅣 91] ERROR ❌ No lifecycle events received for https://evisa.gov.vn/e-visa/foreigners after 3154ms! Monitoring may have failed. Target: 7A92D233
+2026-05-08 17:01:03,095 [browser_use.tools.service] INFO 🔗 Navigated to https://evisa.gov.vn/e-visa/foreigners
+2026-05-08 17:01:03,095 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:01:03,419 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:01:03,419 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 23:
+2026-05-08 17:01:03,442 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:01:14,793 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Reloading the page successfully brought me back to the initial state, which is a necessary step to retry loading the application form. Verdict: Success[0m
+2026-05-08 17:01:14,793 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: The page reloaded, and the initial modal is present. I need to dismiss the modal and then click 'Apply now' again. This is a repeat of the initial steps.
+2026-05-08 17:01:14,793 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the modal to reveal the agreement checkboxes to enable the 'Next' button.[0m
+2026-05-08 17:01:14,815 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 17:01:15,077 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 17:01:15,078 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:01:15,554 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:01:15,554 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 24:
+2026-05-08 17:01:15,576 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:01:23,916 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the modal, but the agreement checkboxes are still not visible. Verdict: Failure[0m
+2026-05-08 17:01:23,916 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: The page reloaded, and I'm back to the initial modal. I need to dismiss this modal by scrolling and clicking the agreement checkboxes, then click 'Next', and then click 'Apply now' to reach the application form.
+2026-05-08 17:01:23,916 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the modal further to reveal the agreement checkboxes that will enable the 'Next' button.[0m
+2026-05-08 17:01:23,939 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 17:01:24,181 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 17:01:24,182 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:01:24,538 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:01:24,538 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 25:
+2026-05-08 17:01:24,560 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:01:31,743 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [31m⚠️ Eval: Scrolled down the modal, but the agreement checkboxes are still not visible. Verdict: Failure[0m
+2026-05-08 17:01:31,743 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: The page reloaded, and I am back to the initial modal. I need to scroll down and click the agreement checkboxes, then click 'Next', and finally click 'Apply now' to get to the application form. I have scrolled once in this reloaded state.
+2026-05-08 17:01:31,743 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Scroll down the modal further to reveal the agreement checkboxes that will enable the 'Next' button.[0m
+2026-05-08 17:01:31,768 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 17:01:32,008 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 17:01:32,008 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:01:32,355 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:01:32,355 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 26:
+2026-05-08 17:01:32,378 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:01:38,992 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Scrolled down the modal, and the agreement checkboxes are now visible. Verdict: Success[0m
+2026-05-08 17:01:38,992 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully reloaded the page and scrolled down the initial modal. The agreement checkboxes are now visible. Need to click both checkboxes and then the 'Next' button to proceed.
+2026-05-08 17:01:38,992 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Click the first agreement checkbox to enable the 'Next' button.[0m
+2026-05-08 17:01:39,032 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 5093
+2026-05-08 17:01:39,832 [browser_use.tools.service] INFO 🖱️ Clicked label "Confirm compliance with Vietna..."
+2026-05-08 17:01:39,833 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:01:40,344 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:01:40,344 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 27:
+2026-05-08 17:01:40,366 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:01:47,261 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully clicked the first agreement checkbox. Verdict: Success[0m
+2026-05-08 17:01:47,261 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: The page reloaded, and I'm back to the initial modal. I have clicked the first agreement checkbox. I need to click the second one, then 'Next', then 'Apply now' to reach the application form.
+2026-05-08 17:01:47,261 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Click the second agreement checkbox to enable the 'Next' button.[0m
+2026-05-08 17:01:47,284 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 5106
+2026-05-08 17:01:48,089 [browser_use.tools.service] INFO 🖱️ Clicked label "Confirmation of reading carefu..."
+2026-05-08 17:01:48,090 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:01:48,478 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:01:48,478 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 28:
+2026-05-08 17:01:48,501 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:01:55,034 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully clicked the second agreement checkbox. Verdict: Success[0m
+2026-05-08 17:01:55,034 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Both agreement checkboxes are now checked. I am ready to proceed to the next step of the application.
+2026-05-08 17:01:55,034 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Click the 'Next' button to proceed to the application form.[0m
+2026-05-08 17:01:55,054 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 3251
+2026-05-08 17:01:55,855 [browser_use.tools.service] INFO 🖱️ Clicked button "Next"
+2026-05-08 17:01:55,856 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:01:56,247 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:01:56,247 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 29:
+2026-05-08 17:01:56,270 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:02:03,381 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully clicked the 'Next' button on the modal. Verdict: Success[0m
+2026-05-08 17:02:03,382 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the e-visa website and dismissed the initial instruction modal twice. Now on the main page, ready to start the application.
+2026-05-08 17:02:03,382 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Click the 'Apply now' button to open the application form.[0m
+2026-05-08 17:02:03,405 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 3226
+2026-05-08 17:02:03,414 [browser_use.BrowserSession🅑 9121 🅣 91] WARNING Could not get element geometry from any method, falling back to JavaScript click
+2026-05-08 17:02:04,020 [browser_use.tools.service] INFO 🖱️ Clicked button "Apply now"
+2026-05-08 17:02:04,021 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:02:04,465 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:02:04,465 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 30:
+2026-05-08 17:02:04,487 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:02:10,343 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Re-clicking the 'Apply now' button successfully loaded the application form, which was previously failing. Verdict: Success[0m
+2026-05-08 17:02:10,343 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the application form. The next step is to upload the portrait photo and passport data page image, then fill out the personal information.
+2026-05-08 17:02:10,343 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Upload the portrait photo and passport data page image, then update the plan to reflect the current progress.[0m
+2026-05-08 17:02:10,359 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mclick[0m: [35mindex[0m: 5833
+2026-05-08 17:02:11,143 [browser_use.tools.service] INFO 🖱️ Clicked div "Choose file"
+2026-05-08 17:02:11,144 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:02:11,444 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:02:11,444 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 31:
+2026-05-08 17:02:11,471 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:02:20,294 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Clicked 'Choose file' for the portrait photo. This action was a success in terms of clicking the button, but the file was not uploaded yet. Verdict: Success[0m
+2026-05-08 17:02:20,294 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the application form. Now I need to upload the portrait photo and passport data page image. I have clicked the 'Choose file' button for the portrait photo and will now find the file input element.
+2026-05-08 17:02:20,294 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Find the file input element for the portrait photo to upload `/home/user/Downloads/photo.png`.[0m
+2026-05-08 17:02:20,325 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mfind_elements[0m: [35mselector[0m: input[type='file'], [35mattributes[0m: [], [35mmax_results[0m: 10, [35minclude_text[0m: False
+2026-05-08 17:02:20,328 [browser_use.tools.service] INFO 🔍 Found 2 elements matching "input[type='file']".
+2026-05-08 17:02:20,328 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:02:20,622 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:02:20,622 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 32:
+2026-05-08 17:02:20,827 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:02:27,863 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully found two input[type='file'] elements on the page. Verdict: Success[0m
+2026-05-08 17:02:27,864 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Successfully navigated to the application form. Ready to upload the portrait photo and passport data page image. I have identified the two file input elements.
+2026-05-08 17:02:27,864 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Upload the portrait photo to the designated input field and then upload the passport data page image.[0m
+2026-05-08 17:02:27,880 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mupload_file[0m: [35mindex[0m: 5832, [35mpath[0m: /home/user/Downloads/photo.png
+2026-05-08 17:02:27,901 [browser_use.BrowserSession🅑 9121 🅣 91] INFO 📎 Uploaded file /home/user/Downloads/photo.png to element 5838
+2026-05-08 17:02:27,902 [browser_use.tools.service] INFO 📁 Successfully uploaded file to index 5832
+2026-05-08 17:02:27,902 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 13 steps
+2026-05-08 17:02:28,202 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:02:28,202 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 33:
+2026-05-08 17:02:28,229 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:02:37,558 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [32m👍 Eval: Successfully uploaded the portrait photo to the designated input field. Verdict: Success[0m
+2026-05-08 17:02:37,558 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   🧠 Memory: Portrait photo uploaded. Next, upload passport data page image. Then, fill out personal information.
+2026-05-08 17:02:37,559 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   [34m🎯 Next goal: Upload the passport data page image to the second file input element, then proceed to fill out the personal information section of the form.[0m
+2026-05-08 17:02:37,571 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO   ▶️   [34mupload_file[0m: [35mindex[0m: 8382, [35mpath[0m: /home/user/Downloads/passport.jpg
+2026-05-08 17:02:37,587 [browser_use.BrowserSession🅑 9121 🅣 91] INFO 📎 Uploaded file /home/user/Downloads/passport.jpg to element 5864
+2026-05-08 17:02:37,590 [browser_use.tools.service] INFO 📁 Successfully uploaded file to index 8382
+2026-05-08 17:02:37,590 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📋 Plan updated with 14 steps
+2026-05-08 17:02:37,898 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+
+2026-05-08 17:02:37,898 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 📍 Step 34:
+2026-05-08 17:02:37,932 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+[launch:test] Pausing browser-use agent before replay
+2026-05-08 17:02:42,368 [relay] INFO Mode switched to: human
+[launch:test] Stopping workflow recording
+[launch:test] agent system: Agent paused. Human control is active.
+2026-05-08 17:02:43,194 [relay] INFO Recorded 34 browser-use actions for workflow capture
+[launch:test] workflow status: loaded
+2026-05-08 17:02:43,222 [relay] INFO Workflow recording stopped: wf_20260508_165742_0567 (13 steps)
+2026-05-08 17:02:43,227 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:17:02:43 +0530] "POST /workflow/save HTTP/1.1" 200 12102 "-" "Python/3.12 aiohttp/3.13.3"
+[launch:test] Saved generated workflow: /home/user/autowser_2/workflows/session-35918898ea46_1778239963.json
+[launch:test] Starting workflow replay
+2026-05-08 17:02:43,228 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO ⏹️ Agent stopping
+2026-05-08 17:02:43,339 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO 
+2026-05-08 17:02:43,340 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO Did the Agent not work as expected? Let us fix this!
+2026-05-08 17:02:43,340 [browser_use.Agent🅰 0dad ⇢ 🅑 16da 🅣 91] INFO    Open a short issue on GitHub: https://github.com/browser-use/browser-use/issues
+2026-05-08 17:02:46,354 [browser_use.BrowserSession🅑 9121 🅣 91] INFO 📢 on_BrowserStopEvent - Calling reset() (force=True, keep_alive=None)
+2026-05-08 17:02:46,354 [browser_use.BrowserSession🅑 9121 🅣 [91m--[0m] INFO [SessionManager] Cleared all owned data (targets, sessions, mappings)
+2026-05-08 17:02:56,358 [browser_use.BrowserSession🅑 9121 🅣 [91m--[0m] INFO ✅ Browser session reset complete
+2026-05-08 17:02:56,396 [browser_use.BrowserSession🅑 9121 🅣 [91m--[0m] INFO ✅ Browser session reset complete
+[launch:test] agent system: Agent task cancelled.
+2026-05-08 17:02:56,664 [relay] ERROR Cannot connect to Chromium WS ws://localhost:9222/devtools/browser/c7dc7724-115f-4e50-99b9-9a5383d15eb6: Cannot write to closing transport
+2026-05-08 17:02:56,664 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:16:57:46 +0530] "GET /devtools/browser/c7dc7724-115f-4e50-99b9-9a5383d15eb6 HTTP/1.1" 101 0 "-" "browser-use/0.12.6"
+2026-05-08 17:02:56,795 [relay] INFO Mode switched to: browser_use
+2026-05-08 17:02:58,119 [relay] INFO Session report saved to /home/user/autowser_2/reports/35918898ea46_2026-05-08_16-57-45
+2026-05-08 17:03:07,341 [relay] WARNING Replay action failed at step 1: Locator.click: Element is not visible
+Call log:
+  - waiting for locator("[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]").filter(has_text=re.compile(r"Next", re.IGNORECASE)).last.locator("input[type=\"checkbox\"]").first
+    - locator resolved to <input type="checkbox" class="ant-checkbox-input"/>
+  - attempting click action
+    - scrolling into view if needed
+
+[launch:test] workflow status: replaying
+2026-05-08 17:03:18,150 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:03:22,943 [relay] INFO LLM self-heal proposed selector: text=Apply now
+2026-05-08 17:03:22,955 [relay] WARNING Replay action failed at step 2: replay target did not appear after page-load wait
+[launch:test] workflow status: replaying
+[launch:test] workflow status: replaying
+[launch:test] workflow status: replaying
+[launch:test] workflow status: replaying
+[launch:test] workflow status: replaying
+[launch:test] workflow status: replaying
+2026-05-08 17:03:23,443 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:23,466 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:23,897 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:24,213 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:24,527 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:24,844 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:25,180 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:25,526 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:25,884 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:26,231 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:26,594 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:26,965 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:27,342 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:27,656 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:27,972 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:28,308 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:28,658 [relay] INFO Replay locator resolved via semantic-role
+2026-05-08 17:03:29,072 [relay] INFO Replay locator resolved via primary
+2026-05-08 17:03:29,075 [relay] INFO Click effect accepted because upcoming step 13 target is visible
+[launch:test] workflow status: replaying
+2026-05-08 17:03:39,371 [relay] WARNING Replay action failed at step 9: Locator.click: Element is not visible
+Call log:
+  - waiting for locator("[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]").filter(has_text=re.compile(r"Next", re.IGNORECASE)).last.locator("input[type=\"checkbox\"]").first
+    - locator resolved to <input type="checkbox" class="ant-checkbox-input"/>
+  - attempting click action
+    - scrolling into view if needed
+
+[launch:test] workflow status: replaying
+2026-05-08 17:03:50,016 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:03:59,799 [relay] INFO LLM self-heal proposed selector: text="Apply now"
+2026-05-08 17:03:59,819 [relay] WARNING Replay action failed at step 10: replay target did not appear after page-load wait
+[launch:test] workflow status: replaying
+2026-05-08 17:04:10,322 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:04:22,219 [relay] INFO LLM self-heal proposed selector: text="Full name"
+2026-05-08 17:04:22,231 [relay] WARNING Replay action failed at step 11: replay target did not appear after page-load wait
+2026-05-08 17:04:22,566 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 17:04:37,356 [relay] INFO LLM self-heal proposed selector: td
+[launch:test] agent system: Starting agent for: Autowser session id: 35918898ea46. Stay in this session's active tab only. Workflow replay failed at step 11. Action: {"type": "click", "selector": "xpath=html/body/div[1]/div[2]/div[3]/div/div/div/form/div[1]/div[2]/...
+[launch:test] Browser-use recovery was triggered during replay; stopping replay
+[launch] Test mode exited with status 3.
+
+[launch] Shutting down…
+[launch] Done.

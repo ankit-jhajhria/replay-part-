@@ -1,0 +1,769 @@
+[launch] Using browser: /snap/bin/chromium
+[launch] Starting Chromium on :9222 (DISPLAY=:0) …
+[launch] Chromium ready on :9222
+[launch] Starting relay on :9121 (logs → relay.log) …
+[launch] Staging upload file: /home/user/Downloads/passport.jpg
+[launch] Staging upload file: /home/user/Downloads/photo.png
+2026-05-08 18:04:50,665 [relay] INFO CDP relay starting on :9121
+2026-05-08 18:04:50,666 [relay] INFO Log file: /home/user/autowser_2/logs/relay_2026-05-08_18-04-50.log
+2026-05-08 18:04:50,666 [relay] INFO Staged CLI upload file: /home/user/Downloads/passport.jpg
+2026-05-08 18:04:50,667 [relay] INFO Staged CLI upload file: /home/user/Downloads/photo.png
+2026-05-08 18:04:51,377 [relay] INFO Connecting to Chromium directly for screencast …
+(node:3533895) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2026-05-08 18:04:51,433 [relay] INFO Connected to Chromium.
+2026-05-08 18:04:51,505 [relay] INFO Session 11f23edab3a2 owns tab target C9273BD8D7A4A9FF9C8AEE5F55A269CF (chrome://newtab/)
+2026-05-08 18:04:51,507 [relay] INFO Screencast started.
+2026-05-08 18:04:51,509 [relay] INFO Serving on http://localhost:9121
+[launch] Relay ready on :9121
+
+[launch] All services up.
+[launch]   Open → http://localhost:9121
+[launch]   Relay logs → /home/user/autowser_2/logs/
+
+[launch] Test mode enabled: recording browser-use for 300s, then replaying.
+[launch:test] Connecting automation controller to ws://127.0.0.1:9121/ws
+2026-05-08 18:04:51,978 [relay] INFO Frontend client connected (1 total)
+[launch:test] Starting workflow recording
+2026-05-08 18:04:52,087 [relay] INFO Workflow recording started: wf_20260508_180452_b91f
+[launch:test] workflow status: recording
+[launch:test] Starting browser-use agent from prompt: /home/user/autowser_2/vietnam_prompt.md
+2026-05-08 18:04:52,088 [relay] INFO Agent task received: goto https://evisa.gov.vn/e-visa/foreigners and navigate to the application page.
+clicking on the apply button will open the actual form in a separate tab.
+fill the form, stop at the review application page.
+
+# ── FOREIGNER'S IMAGES ──────────────────────────────────────────────
+PORTRAIT_PHOTO=/home/user/Downloads/photo.png
+PASSPORT_DATA_PAGE_IMAGE=/home/user/Downloads/passport.jpg
+
+# ── PERSONAL INFORMATION ────────────────────────────────────────────
+SURNAME=Sharma
+MIDDLE_AND_GIVEN_NAME=Anirudh Kumar
+DATE_OF_BIRTH_TYPE=full
+DATE_OF_BIRTH_VALUE=14/03/1993
+SEX=male
+NATIONALITY=India
+IDENTITY_CARD=XXXXXXX
+EMAIL=anirudh.sharma93@gmail.com
+RE_ENTER_EMAIL=anirudh.sharma93@gmail.com
+AGREE_TO_CREATE_ACCOUNT_BY_EMAIL=true
+RELIGION=Hindu
+PLACE_OF_BIRTH=Kolkata, West Bengal, India
+OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY=no
+MULTIPLE_NATIONALITIES=no
+VIOLATION_OF_VietnamESE_LAWS=no
+
+# ── REQUESTED INFORMATION ───────────────────────────────────────────
+VISA_ENTRY_TYPE=single_entry
+VISA_VALID_FROM=20/06/2026
+VISA_VALID_TO=04/07/2026
+
+# ── PASSPORT INFORMATION ────────────────────────────────────────────
+PASSPORT_NUMBER=N3847291
+PASSPORT_ISSUING_AUTHORITY=Passport Seva Kendra, Kolkata
+PASSPORT_TYPE=ordinary
+PASSPORT_DATE_OF_ISSUE=08/11/2019
+PASSPORT_EXPIRY_DATE=07/11/2029
+HOLDS_OTHER_VALID_PASSPORT=no
+
+# ── CONTACT INFORMATION ─────────────────────────────────────────────
+PERMANENT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+CONTACT_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+TELEPHONE_NUMBER=+919830XXXXXX
+EMERGENCY_CONTACT_FULL_NAME=Meera Sharma
+EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+EMERGENCY_CONTACT_TELEPHONE_NUMBER=+919831XXXXXX
+EMERGENCY_CONTACT_RELATIONSHIP=Mother
+
+# ── OCCUPATION ──────────────────────────────────────────────────────
+OCCUPATION=Software Engineer
+OCCUPATION_INFO=Full-time employment
+COMPANY_AGENCY_SCHOOL_NAME=Infosys Limited
+POSITION_COURSE_OF_STUDY=Senior Software Engineer
+COMPANY_AGENCY_SCHOOL_ADDRESS=Plot No. 44, Electronics City, Bengaluru, Karnataka 560100
+COMPANY_AGENCY_SCHOOL_PHONE=+918067XXXXXX
+
+# ── TRIP INFORMATION ────────────────────────────────────────────────
+PURPOSE_OF_ENTRY=tourism
+INTENDED_DATE_OF_ENTRY=20/06/2026
+INTENDED_LENGTH_OF_STAY=15
+PHONE_NUMBER_IN_Vietnam=
+RESIDENTIAL_ADDRESS_IN_Vietnam=152 Bui Vien Street, Pham Ngu Lao Ward
+PROVINCE_CITY=Ho Chi Minh City
+WARD_COMMUNE=Pham Ngu Lao
+INTENDED_BORDER_GATE_OF_ENTRY=Tan Son Nhat International Airport
+INTENDED_BORDER_GATE_OF_EXIT=Tan Son Nhat International Airport
+COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE=true
+HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam=no
+VISITED_Vietnam_LAST_YEAR=no
+HAS_RELATIVES_IN_Vietnam=no
+
+# ── ACCOMPANYING CHILDREN ───────────────────────────────────────────
+# None
+
+# ── TRIP EXPENSES & INSURANCE ───────────────────────────────────────
+INTENDED_EXPENSES_USD=1200
+DID_BUY_INSURANCE=yes
+EXPENSE_COVERED_BY=self
+
+# ── FORM FOOTER ─────────────────────────────────────────────────────
+CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS=true
+CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED=true
+
+
+## Structured Data
+
+### Foreigner's Images
+- `PORTRAIT_PHOTO`: `/home/user/Downloads/photo.png`
+- `PASSPORT_DATA_PAGE_IMAGE`: `/home/user/Downloads/passport.jpg`
+
+### Personal Information
+- `SURNAME`: `Sharma`
+- `MIDDLE_AND_GIVEN_NAME`: `Anirudh Kumar`
+- `DATE_OF_BIRTH_TYPE`: `full`
+- `DATE_OF_BIRTH_VALUE`: `14/03/1993`
+- `SEX`: `male`
+- `NATIONALITY`: `India`
+- `IDENTITY_CARD`: `XXXXXXX`
+- `EMAIL`: `anirudh.sharma93@gmail.com`
+- `RE_ENTER_EMAIL`: `anirudh.sharma93@gmail.com`
+- `AGREE_TO_CREATE_ACCOUNT_BY_EMAIL`: `true`
+- `RELIGION`: `Hindu`
+- `PLACE_OF_BIRTH`: `Kolkata, West Bengal, India`
+- `OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY`: `no`
+- `MULTIPLE_NATIONALITIES`: `no`
+- `VIOLATION_OF_VietnamESE_LAWS`: `no`
+
+### Requested Information
+- `VISA_ENTRY_TYPE`: `single_entry`
+- `VISA_VALID_FROM`: `20/06/2026`
+- `VISA_VALID_TO`: `04/07/2026`
+
+### Passport Information
+- `PASSPORT_NUMBER`: `N3847291`
+- `PASSPORT_ISSUING_AUTHORITY`: `Passport Seva Kendra, Kolkata`
+- `PASSPORT_TYPE`: `ordinary`
+- `PASSPORT_DATE_OF_ISSUE`: `08/11/2019`
+- `PASSPORT_EXPIRY_DATE`: `07/11/2029`
+- `HOLDS_OTHER_VALID_PASSPORT`: `no`
+
+### Contact Information
+- `PERMANENT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `CONTACT_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `TELEPHONE_NUMBER`: `+919830XXXXXX`
+- `EMERGENCY_CONTACT_FULL_NAME`: `Meera Sharma`
+- `EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `EMERGENCY_CONTACT_TELEPHONE_NUMBER`: `+919831XXXXXX`
+- `EMERGENCY_CONTACT_RELATIONSHIP`: `Mother`
+
+### Occupation
+- `OCCUPATION`: `Software Engineer`
+- `OCCUPATION_INFO`: `Full-time employment`
+- `COMPANY_AGENCY_SCHOOL_NAME`: `Infosys Limited`
+- `POSITION_COURSE_OF_STUDY`: `Senior Software Engineer`
+- `COMPANY_AGENCY_SCHOOL_ADDRESS`: `Plot No. 44, Electronics City, Bengaluru, Karnataka 560100`
+- `COMPANY_AGENCY_SCHOOL_PHONE`: `+918067XXXXXX`
+
+### Trip Information
+- `PURPOSE_OF_ENTRY`: `tourism`
+- `INTENDED_DATE_OF_ENTRY`: `20/06/2026`
+- `INTENDED_LENGTH_OF_STAY`: `15`
+- `PHONE_NUMBER_IN_Vietnam`: ``
+- `RESIDENTIAL_ADDRESS_IN_Vietnam`: `152 Bui Vien Street, Pham Ngu Lao Ward`
+- `PROVINCE_CITY`: `Ho Chi Minh City`
+- `WARD_COMMUNE`: `Pham Ngu Lao`
+- `INTENDED_BORDER_GATE_OF_ENTRY`: `Tan Son Nhat International Airport`
+- `INTENDED_BORDER_GATE_OF_EXIT`: `Tan Son Nhat International Airport`
+- `COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE`: `true`
+- `HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam`: `no`
+- `VISITED_Vietnam_LAST_YEAR`: `no`
+- `HAS_RELATIVES_IN_Vietnam`: `no`
+
+### Accompanying Children
+- None
+
+### Trip Expenses & Insurance
+- `INTENDED_EXPENSES_USD`: `1200`
+- `DID_BUY_INSURANCE`: `yes`
+- `EXPENSE_COVERED_BY`: `self`
+
+### Form Footer
+- `CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS`: `true`
+- `CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED`: `true`
+2026-05-08 18:04:52,095 [relay] INFO Mode switched to: browser_use
+[launch:test] agent system: Starting agent for: Autowser session id: 11f23edab3a2. Stay in this session's active tab only. goto https://evisa.gov.vn/e-visa/foreigners and navigate to the application page. clicking on the apply button will open the actual form in a ...
+2026-05-08 18:04:54,498 [browser_use.telemetry.service] INFO Using anonymized telemetry, see https://docs.browser-use.com/development/monitoring/telemetry.
+2026-05-08 18:04:54,530 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 --] INFO 🔗 Found URL in task: https://evisa.gov.vn/e-visa/foreigners, adding as initial action...
+2026-05-08 18:04:54,764 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 --] INFO [34m🎯 Task: Autowser session id: 11f23edab3a2. Stay in this session's active tab only.
+
+goto https://evisa.gov.vn/e-visa/foreigners and navigate to the application page.
+clicking on the apply button will open the actual form in a separate tab.
+fill the form, stop at the review application page.
+
+# ── FOREIGNER'S IMAGES ──────────────────────────────────────────────
+PORTRAIT_PHOTO=/home/user/Downloads/photo.png
+PASSPORT_DATA_PAGE_IMAGE=/home/user/Downloads/passport.jpg
+
+# ── PERSONAL INFORMATION ────────────────────────────────────────────
+SURNAME=Sharma
+MIDDLE_AND_GIVEN_NAME=Anirudh Kumar
+DATE_OF_BIRTH_TYPE=full
+DATE_OF_BIRTH_VALUE=14/03/1993
+SEX=male
+NATIONALITY=India
+IDENTITY_CARD=XXXXXXX
+EMAIL=anirudh.sharma93@gmail.com
+RE_ENTER_EMAIL=anirudh.sharma93@gmail.com
+AGREE_TO_CREATE_ACCOUNT_BY_EMAIL=true
+RELIGION=Hindu
+PLACE_OF_BIRTH=Kolkata, West Bengal, India
+OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY=no
+MULTIPLE_NATIONALITIES=no
+VIOLATION_OF_VietnamESE_LAWS=no
+
+# ── REQUESTED INFORMATION ───────────────────────────────────────────
+VISA_ENTRY_TYPE=single_entry
+VISA_VALID_FROM=20/06/2026
+VISA_VALID_TO=04/07/2026
+
+# ── PASSPORT INFORMATION ────────────────────────────────────────────
+PASSPORT_NUMBER=N3847291
+PASSPORT_ISSUING_AUTHORITY=Passport Seva Kendra, Kolkata
+PASSPORT_TYPE=ordinary
+PASSPORT_DATE_OF_ISSUE=08/11/2019
+PASSPORT_EXPIRY_DATE=07/11/2029
+HOLDS_OTHER_VALID_PASSPORT=no
+
+# ── CONTACT INFORMATION ─────────────────────────────────────────────
+PERMANENT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+CONTACT_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+TELEPHONE_NUMBER=+919830XXXXXX
+EMERGENCY_CONTACT_FULL_NAME=Meera Sharma
+EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+EMERGENCY_CONTACT_TELEPHONE_NUMBER=+919831XXXXXX
+EMERGENCY_CONTACT_RELATIONSHIP=Mother
+
+# ── OCCUPATION ──────────────────────────────────────────────────────
+OCCUPATION=Software Engineer
+OCCUPATION_INFO=Full-time employment
+COMPANY_AGENCY_SCHOOL_NAME=Infosys Limited
+POSITION_COURSE_OF_STUDY=Senior Software Engineer
+COMPANY_AGENCY_SCHOOL_ADDRESS=Plot No. 44, Electronics City, Bengaluru, Karnataka 560100
+COMPANY_AGENCY_SCHOOL_PHONE=+918067XXXXXX
+
+# ── TRIP INFORMATION ────────────────────────────────────────────────
+PURPOSE_OF_ENTRY=tourism
+INTENDED_DATE_OF_ENTRY=20/06/2026
+INTENDED_LENGTH_OF_STAY=15
+PHONE_NUMBER_IN_Vietnam=
+RESIDENTIAL_ADDRESS_IN_Vietnam=152 Bui Vien Street, Pham Ngu Lao Ward
+PROVINCE_CITY=Ho Chi Minh City
+WARD_COMMUNE=Pham Ngu Lao
+INTENDED_BORDER_GATE_OF_ENTRY=Tan Son Nhat International Airport
+INTENDED_BORDER_GATE_OF_EXIT=Tan Son Nhat International Airport
+COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE=true
+HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam=no
+VISITED_Vietnam_LAST_YEAR=no
+HAS_RELATIVES_IN_Vietnam=no
+
+# ── ACCOMPANYING CHILDREN ───────────────────────────────────────────
+# None
+
+# ── TRIP EXPENSES & INSURANCE ───────────────────────────────────────
+INTENDED_EXPENSES_USD=1200
+DID_BUY_INSURANCE=yes
+EXPENSE_COVERED_BY=self
+
+# ── FORM FOOTER ─────────────────────────────────────────────────────
+CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS=true
+CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED=true
+
+
+## Structured Data
+
+### Foreigner's Images
+- `PORTRAIT_PHOTO`: `/home/user/Downloads/photo.png`
+- `PASSPORT_DATA_PAGE_IMAGE`: `/home/user/Downloads/passport.jpg`
+
+### Personal Information
+- `SURNAME`: `Sharma`
+- `MIDDLE_AND_GIVEN_NAME`: `Anirudh Kumar`
+- `DATE_OF_BIRTH_TYPE`: `full`
+- `DATE_OF_BIRTH_VALUE`: `14/03/1993`
+- `SEX`: `male`
+- `NATIONALITY`: `India`
+- `IDENTITY_CARD`: `XXXXXXX`
+- `EMAIL`: `anirudh.sharma93@gmail.com`
+- `RE_ENTER_EMAIL`: `anirudh.sharma93@gmail.com`
+- `AGREE_TO_CREATE_ACCOUNT_BY_EMAIL`: `true`
+- `RELIGION`: `Hindu`
+- `PLACE_OF_BIRTH`: `Kolkata, West Bengal, India`
+- `OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY`: `no`
+- `MULTIPLE_NATIONALITIES`: `no`
+- `VIOLATION_OF_VietnamESE_LAWS`: `no`
+
+### Requested Information
+- `VISA_ENTRY_TYPE`: `single_entry`
+- `VISA_VALID_FROM`: `20/06/2026`
+- `VISA_VALID_TO`: `04/07/2026`
+
+### Passport Information
+- `PASSPORT_NUMBER`: `N3847291`
+- `PASSPORT_ISSUING_AUTHORITY`: `Passport Seva Kendra, Kolkata`
+- `PASSPORT_TYPE`: `ordinary`
+- `PASSPORT_DATE_OF_ISSUE`: `08/11/2019`
+- `PASSPORT_EXPIRY_DATE`: `07/11/2029`
+- `HOLDS_OTHER_VALID_PASSPORT`: `no`
+
+### Contact Information
+- `PERMANENT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `CONTACT_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `TELEPHONE_NUMBER`: `+919830XXXXXX`
+- `EMERGENCY_CONTACT_FULL_NAME`: `Meera Sharma`
+- `EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `EMERGENCY_CONTACT_TELEPHONE_NUMBER`: `+919831XXXXXX`
+- `EMERGENCY_CONTACT_RELATIONSHIP`: `Mother`
+
+### Occupation
+- `OCCUPATION`: `Software Engineer`
+- `OCCUPATION_INFO`: `Full-time employment`
+- `COMPANY_AGENCY_SCHOOL_NAME`: `Infosys Limited`
+- `POSITION_COURSE_OF_STUDY`: `Senior Software Engineer`
+- `COMPANY_AGENCY_SCHOOL_ADDRESS`: `Plot No. 44, Electronics City, Bengaluru, Karnataka 560100`
+- `COMPANY_AGENCY_SCHOOL_PHONE`: `+918067XXXXXX`
+
+### Trip Information
+- `PURPOSE_OF_ENTRY`: `tourism`
+- `INTENDED_DATE_OF_ENTRY`: `20/06/2026`
+- `INTENDED_LENGTH_OF_STAY`: `15`
+- `PHONE_NUMBER_IN_Vietnam`: ``
+- `RESIDENTIAL_ADDRESS_IN_Vietnam`: `152 Bui Vien Street, Pham Ngu Lao Ward`
+- `PROVINCE_CITY`: `Ho Chi Minh City`
+- `WARD_COMMUNE`: `Pham Ngu Lao`
+- `INTENDED_BORDER_GATE_OF_ENTRY`: `Tan Son Nhat International Airport`
+- `INTENDED_BORDER_GATE_OF_EXIT`: `Tan Son Nhat International Airport`
+- `COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE`: `true`
+- `HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam`: `no`
+- `VISITED_Vietnam_LAST_YEAR`: `no`
+- `HAS_RELATIVES_IN_Vietnam`: `no`
+
+### Accompanying Children
+- None
+
+### Trip Expenses & Insurance
+- `INTENDED_EXPENSES_USD`: `1200`
+- `DID_BUY_INSURANCE`: `yes`
+- `EXPENSE_COVERED_BY`: `self`
+
+### Form Footer
+- `CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS`: `true`
+- `CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED`: `true`
+
+Files available for upload (use the exact path when uploading):
+  - passport.jpg  →  /home/user/Downloads/passport.jpg
+  - photo.png  →  /home/user/Downloads/photo.png
+
+Document upload hints:
+- For a Photo document, select the in-page Photo document row/tab/card only if needed to reveal its file input; do not click a native file-picker button. Then upload /home/user/Downloads/photo.png to the revealed file input.
+- For a Passport document, select the in-page Passport document row/tab/card only if needed to reveal its file input; do not click a native file-picker button. Then upload /home/user/Downloads/passport.jpg to the revealed file input. If front and back are requested and separate inputs appear, use this same file for each requested side.
+
+Human handoff since/around the interruption:
+No human actions were recorded during the pause.
+
+Current active page: chrome://newtab/[0m
+2026-05-08 18:04:54,903 [httpx] INFO HTTP Request: GET https://pypi.org/pypi/browser-use/json "HTTP/1.1 200 OK"
+2026-05-08 18:04:54,927 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 --] INFO Starting a browser-use agent with version 0.12.6, with provider=google and model=gemini-2.5-flash
+2026-05-08 18:04:55,033 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:18:04:55 +0530] "GET /json/version HTTP/1.1" 200 551 "-" "browser-use/0.12.6"
+2026-05-08 18:04:55,033 [httpx] INFO HTTP Request: GET http://localhost:9121/json/version "HTTP/1.1 200 OK"
+2026-05-08 18:04:55,058 [cdp_use.client] INFO Connecting to ws://localhost:9121/devtools/browser/58f5e13a-d56f-4ac6-b5ee-193f1784b297 (max frame size: 200MB)
+2026-05-08 18:04:55,062 [relay] INFO Relaying /devtools/browser/58f5e13a-d56f-4ac6-b5ee-193f1784b297 → ws://localhost:9222/devtools/browser/58f5e13a-d56f-4ac6-b5ee-193f1784b297
+2026-05-08 18:04:55,284 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mnavigate[0m: [35murl[0m: https://evisa.gov.vn/e-visa/foreigners, [35mnew_tab[0m: False
+2026-05-08 18:05:03,886 [browser_use.BrowserSession🅑 9121 🅣 CF] ERROR ❌ No lifecycle events received for https://evisa.gov.vn/e-visa/foreigners after 8600ms! Monitoring may have failed. Target: C9273BD8
+2026-05-08 18:05:04,113 [browser_use.tools.service] INFO 🔗 Navigated to https://evisa.gov.vn/e-visa/foreigners
+2026-05-08 18:05:04,749 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:05:04,749 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 1:
+2026-05-08 18:05:04,970 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:05:10,814 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully navigated to the initial URL. Verdict: Success[0m
+2026-05-08 18:05:10,814 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Navigated to the e-visa website. Currently facing a 'DECLARATION INSTRUCTIONS' modal with a disabled 'Next' button.
+2026-05-08 18:05:10,814 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Scroll down the modal to check for a checkbox or more content that needs to be acknowledged to enable the 'Next' button.[0m
+2026-05-08 18:05:10,831 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 18:05:11,102 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 18:05:11,765 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:05:11,765 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 2:
+2026-05-08 18:05:11,928 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:05:16,539 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully scrolled down the modal. Verdict: Success[0m
+2026-05-08 18:05:16,539 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Navigated to the e-visa website. Currently facing a 'DECLARATION INSTRUCTIONS' modal with a disabled 'Next' button. I have scrolled down once and need to scroll further to find the acknowledgement.
+2026-05-08 18:05:16,539 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Scroll down the modal again to reveal more content and check if the 'Next' button becomes enabled or if a checkbox appears.[0m
+2026-05-08 18:05:16,548 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: 17
+2026-05-08 18:05:16,705 [browser_use.tools.service] INFO 🔍 Scrolled down element 17 941px
+2026-05-08 18:05:17,323 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:05:17,323 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 3:
+2026-05-08 18:05:17,365 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:05:24,418 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully scrolled down the modal. New interactive elements (checkboxes) have appeared. Verdict: Success[0m
+2026-05-08 18:05:24,418 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Navigated to the e-visa website. Currently facing a 'DECLARATION INSTRUCTIONS' modal. I have scrolled down twice and now I need to click the checkboxes to enable the 'Next' button.
+2026-05-08 18:05:24,418 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click the two checkboxes to enable the 'Next' button.[0m
+2026-05-08 18:05:24,431 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 1945
+2026-05-08 18:05:25,116 [browser_use.tools.service] INFO 🖱️ Clicked span
+2026-05-08 18:05:25,862 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:05:25,863 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 4:
+2026-05-08 18:05:25,910 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:05:31,447 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [31m⚠️ Eval: The previous action of clicking a span element did not check the second checkbox. Verdict: Failure[0m
+2026-05-08 18:05:31,447 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Navigated to the e-visa website. Currently facing a 'DECLARATION INSTRUCTIONS' modal. I have scrolled down twice and clicked the first checkbox. I need to click the second checkbox to enable the 'Next' button.
+2026-05-08 18:05:31,447 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click the second checkbox to enable the 'Next' button. The second checkbox is labeled 'Confirmation of reading carefully instructions and having completed application' and has index 1955.[0m
+2026-05-08 18:05:31,455 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 1955
+2026-05-08 18:05:32,327 [browser_use.tools.service] INFO 🖱️ Clicked label "Confirmation of reading carefu..."
+2026-05-08 18:05:33,199 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:05:33,199 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 5:
+2026-05-08 18:05:33,218 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Exploration nudge injected after 5 steps without a plan
+2026-05-08 18:05:33,246 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:05:38,396 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully clicked the second checkbox, which is now checked. Verdict: Success[0m
+2026-05-08 18:05:38,397 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Navigated to the e-visa website. Successfully scrolled down and checked both checkboxes in the 'DECLARATION INSTRUCTIONS' modal. Now need to click the 'Next' button. However, I am on the wrong tab.
+2026-05-08 18:05:38,397 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Switch to the correct tab (69CF) to continue with the application process and then click the 'Next' button.[0m
+2026-05-08 18:05:38,406 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mswitch[0m: [35mtab_id[0m: 69CF
+2026-05-08 18:05:38,419 [browser_use.tools.service] INFO 🔄  Switched to tab #69CF
+2026-05-08 18:05:39,214 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:05:39,214 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 6:
+2026-05-08 18:05:39,232 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Exploration nudge injected after 6 steps without a plan
+2026-05-08 18:05:39,255 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:05:45,082 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully switched to the correct tab. Verdict: Success[0m
+2026-05-08 18:05:45,082 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Navigated to the e-visa website, scrolled down the 'DECLARATION INSTRUCTIONS' modal, and checked both checkboxes. Switched to the correct tab. The 'Next' button should now be enabled.
+2026-05-08 18:05:45,082 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click the 'Next' button (index 103) to close the 'DECLARATION INSTRUCTIONS' modal and proceed to the application form. Then, I will create a plan for the remaining task.[0m
+2026-05-08 18:05:45,090 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 103
+2026-05-08 18:05:45,967 [browser_use.tools.service] INFO 🖱️ Clicked button "Next"
+2026-05-08 18:05:46,656 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:05:46,657 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 7:
+2026-05-08 18:05:46,678 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Exploration nudge injected after 7 steps without a plan
+2026-05-08 18:05:46,707 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:05:55,601 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: The previous action to click the 'Next' button (index 103) to close the 'DECLARATION INSTRUCTIONS' modal and proceed to the application form was unsuccessful, as the browser is still on the main page. Verdict: Failure[0m
+2026-05-08 18:05:55,601 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully navigated to the e-visa website, scrolled down the 'DECLARATION INSTRUCTIONS' modal, and checked both checkboxes. However, clicking 'Next' did not lead to the application page. Now I need to click the 'Apply now' button on the main page.
+2026-05-08 18:05:55,601 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click the 'Apply now' button to open the application form in a new tab and then create a detailed plan to fill out the form.[0m
+2026-05-08 18:05:55,626 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 78
+2026-05-08 18:05:55,635 [browser_use.BrowserSession🅑 9121 🅣 CF] WARNING Could not get element geometry from any method, falling back to JavaScript click
+2026-05-08 18:05:56,241 [browser_use.tools.service] INFO 🖱️ Clicked button "Apply now"
+2026-05-08 18:05:56,242 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Plan updated with 12 steps
+2026-05-08 18:05:56,746 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:05:56,746 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 8:
+2026-05-08 18:05:56,944 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:06:06,109 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: The 'Apply now' button successfully navigated to the application form page, but it did not open a new tab as expected. Verdict: Success with modification.[0m
+2026-05-08 18:06:06,109 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully navigated to the e-visa application form. The 'DECLARATION INSTRUCTIONS' modal has been handled. Now on the 'Fill out the Application form' page within the same tab.
+2026-05-08 18:06:06,109 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Update the todo.md to reflect that I am on the application form page and then proceed with uploading the foreigner's images.[0m
+2026-05-08 18:06:06,130 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mreplace_file[0m: [35mfile_name[0m: todo.md, [35mold_str[0m: - [ ] 0: Click the 'Apply now' button to open the application form in a new tab., [35mnew_str[0m: - [x] 0: Click the 'Apply now' button to open the application form in a new tab.
+2026-05-08 18:06:06,131 [browser_use.tools.service] INFO 💾 Successfully replaced all occurrences of "- [ ] 0: Click the 'Apply now' button to open the application form in a new tab." with "- [x] 0: Click the 'Apply now' button to open the application form in a new tab." in file todo.md
+2026-05-08 18:06:06,132 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Plan updated with 11 steps
+2026-05-08 18:06:06,558 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:06:06,558 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 9:
+2026-05-08 18:06:06,595 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:06:12,956 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully updated the todo.md file. Verdict: Success[0m
+2026-05-08 18:06:12,956 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully navigated to the e-visa application form and marked the initial navigation step as complete in todo.md. Now need to upload the portrait photo and passport data page image.
+2026-05-08 18:06:12,956 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Find the file input elements for 'Portrait photography' and 'Passport data page image' using CSS selectors to prepare for uploading the images.[0m
+2026-05-08 18:06:12,981 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mfind_elements[0m: [35mselector[0m: input[type='file'], [35mattributes[0m: [], [35mmax_results[0m: 2, [35minclude_text[0m: False
+2026-05-08 18:06:12,984 [browser_use.tools.service] INFO 🔍 Found 2 elements matching "input[type='file']".
+2026-05-08 18:06:13,457 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:06:13,457 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 10:
+2026-05-08 18:06:13,497 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:06:22,900 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully found two file input elements, but their interactive indices were not provided. Verdict: Success with modification.[0m
+2026-05-08 18:06:22,900 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully navigated to the e-visa application form. The 'DECLARATION INSTRUCTIONS' modal has been handled. Currently on the 'Fill out the Application form' page. Need to identify the correct indices for the file input elements to upload the images.
+2026-05-08 18:06:22,900 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Find the file input elements again, this time including their attributes, to get their interactive indices and correctly identify which input corresponds to 'Portrait photography' and 'Passport data page image'.[0m
+2026-05-08 18:06:22,909 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mfind_elements[0m: [35mselector[0m: input[type='file'], [35mattributes[0m: ['id', 'name', 'title'], [35mmax_results[0m: 2, [35minclude_text[0m: False
+2026-05-08 18:06:22,912 [browser_use.tools.service] INFO 🔍 Found 2 elements matching "input[type='file']".
+2026-05-08 18:06:22,912 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Plan updated with 11 steps
+2026-05-08 18:06:23,580 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:06:23,580 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 11:
+2026-05-08 18:06:23,624 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:06:33,297 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully found two file input elements, but their interactive indices were not provided in the `find_elements` output. However, the browser state provided clickable 'Choose file' elements. Verdict: Success with modification.[0m
+2026-05-08 18:06:33,297 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully navigated to the e-visa application form and marked the initial navigation step as complete in todo.md. Now I need to upload the portrait photo and passport data page image. I have identified the 'Choose file' buttons for both uploads.
+2026-05-08 18:06:33,297 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Upload the 'Portrait photography' image using the provided file path and the identified interactive element index.[0m
+2026-05-08 18:06:33,319 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mupload_file[0m: [35mindex[0m: 2649, [35mpath[0m: /home/user/Downloads/photo.png
+2026-05-08 18:06:33,330 [browser_use.BrowserSession🅑 9121 🅣 CF] INFO 📎 Uploaded file /home/user/Downloads/photo.png to element 2654
+2026-05-08 18:06:33,331 [browser_use.tools.service] INFO 📁 Successfully uploaded file to index 2649
+2026-05-08 18:06:33,331 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Plan updated with 11 steps
+2026-05-08 18:06:33,894 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:06:33,894 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 12:
+2026-05-08 18:06:33,954 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:06:42,961 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully uploaded the 'Portrait photography' image. Verdict: Success[0m
+2026-05-08 18:06:42,961 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully navigated to the e-visa application form and uploaded the portrait photo. Now need to upload the passport data page image.
+2026-05-08 18:06:42,961 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Upload the 'Passport data page image' using the provided file path and the identified interactive element index.[0m
+2026-05-08 18:06:42,974 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mupload_file[0m: [35mindex[0m: 5192, [35mpath[0m: /home/user/Downloads/passport.jpg
+2026-05-08 18:06:42,990 [browser_use.BrowserSession🅑 9121 🅣 CF] INFO 📎 Uploaded file /home/user/Downloads/passport.jpg to element 2680
+2026-05-08 18:06:42,992 [browser_use.tools.service] INFO 📁 Successfully uploaded file to index 5192
+2026-05-08 18:06:42,993 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Plan updated with 11 steps
+2026-05-08 18:06:43,433 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:06:43,433 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 13:
+2026-05-08 18:06:43,455 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:06:50,804 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully uploaded the 'Passport data page image'. Verdict: Success[0m
+2026-05-08 18:06:50,804 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both the portrait photo and the passport data page image. Now proceeding to fill the 'PERSONAL INFORMATION' section of the application form.
+2026-05-08 18:06:50,804 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Input the 'SURNAME' into the 'Surname (Last name)' field.[0m
+2026-05-08 18:06:50,851 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34minput[0m: [35mindex[0m: 2711, [35mtext[0m: Sharma, [35mclear[0m: True
+2026-05-08 18:06:51,339 [browser_use.BrowserSession🅑 9121 🅣 CF] INFO ⌨️ Typed "Sharma" into element with index 2711
+2026-05-08 18:06:51,341 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Plan updated with 11 steps
+2026-05-08 18:06:52,076 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:06:52,076 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 14:
+2026-05-08 18:06:52,133 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:06:59,297 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully input 'Sharma' into the 'Surname (Last name)' field, although the page reformatted it to 'SHARMA'. Verdict: Success[0m
+2026-05-08 18:06:59,297 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both images and filled the surname. Now proceeding with filling the 'Middle and given name' field in the 'PERSONAL INFORMATION' section.
+2026-05-08 18:06:59,298 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Input the 'MIDDLE_AND_GIVEN_NAME' into the 'Middle and given name (First name)' field.[0m
+2026-05-08 18:06:59,321 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34minput[0m: [35mindex[0m: 2721, [35mtext[0m: Anirudh Kumar, [35mclear[0m: True
+2026-05-08 18:06:59,688 [browser_use.BrowserSession🅑 9121 🅣 CF] INFO ⌨️ Typed "Anirudh Kumar" into element with index 2721
+2026-05-08 18:06:59,690 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Plan updated with 11 steps
+2026-05-08 18:06:59,932 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:06:59,933 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 15:
+2026-05-08 18:06:59,954 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:07:10,949 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully input 'Anirudh Kumar' into the 'Middle and given name (First name)' field, although the page reformatted it to 'ANIRUDH KUMAR'. Verdict: Success[0m
+2026-05-08 18:07:10,949 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both images and filled the surname and middle and given name. Now proceeding to fill the date of birth.
+2026-05-08 18:07:10,949 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Input the correct date of birth '14/03/1993' into the 'Date of birth' field.[0m
+2026-05-08 18:07:10,977 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34minput[0m: [35mindex[0m: 2743, [35mtext[0m: 14/03/1993, [35mclear[0m: True
+2026-05-08 18:07:11,371 [browser_use.BrowserSession🅑 9121 🅣 CF] INFO ⌨️ Typed "14/03/1993" into element with index 2743
+2026-05-08 18:07:11,373 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📋 Plan updated with 11 steps
+2026-05-08 18:07:11,858 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:07:11,858 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 16:
+2026-05-08 18:07:11,884 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:07:18,193 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [31m⚠️ Eval: The input of the date of birth was reformatted incorrectly, and a calendar widget appeared, indicating that direct input is not the correct method. Verdict: Failure.[0m
+2026-05-08 18:07:18,194 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both images and filled the surname and middle and given name. The date of birth field requires interaction with a calendar widget. I need to select 14/03/1993.
+2026-05-08 18:07:18,194 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click on the year '2000' in the calendar widget to see if I can directly select the year 1993. The year '2000' is part of an element with index 5399.[0m
+2026-05-08 18:07:18,207 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 5399
+2026-05-08 18:07:19,000 [browser_use.tools.service] INFO 🖱️ Clicked button "2000"
+2026-05-08 18:07:19,287 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:07:19,287 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 17:
+2026-05-08 18:07:19,311 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:07:29,675 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully clicked on the year '2000' and opened the year selection in the calendar widget. Verdict: Success[0m
+2026-05-08 18:07:29,675 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both images, filled surname and middle and given name. Now I am in the process of selecting the date of birth using the calendar widget. I need to navigate to the year 1993.
+2026-05-08 18:07:29,675 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click the left arrow '«' button (index 6054) to navigate to the previous range of years in the calendar widget to find 1993.[0m
+2026-05-08 18:07:29,683 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 6054
+2026-05-08 18:07:30,462 [browser_use.tools.service] INFO 🖱️ Clicked button
+2026-05-08 18:07:30,941 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:07:30,941 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 18:
+2026-05-08 18:07:30,965 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:07:35,832 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully navigated to the previous range of years in the calendar widget. Verdict: Success[0m
+2026-05-08 18:07:35,832 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both images, filled surname and middle and given name. Currently selecting the date of birth. I am in the year selection part of the calendar, and 1993 is now visible.
+2026-05-08 18:07:35,832 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click on the year '1993' in the calendar widget to select it.[0m
+2026-05-08 18:07:35,862 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 6070
+2026-05-08 18:07:36,661 [browser_use.tools.service] INFO 🖱️ Clicked td "1993"
+2026-05-08 18:07:36,946 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:07:36,946 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 19:
+2026-05-08 18:07:36,970 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:07:42,092 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully selected the year '1993' in the calendar widget. Verdict: Success[0m
+2026-05-08 18:07:42,092 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both images, filled surname and middle and given name. Currently selecting the date of birth. I have selected the year 1993 in the calendar.
+2026-05-08 18:07:42,092 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click on 'Th03' to select March as the month for the date of birth.[0m
+2026-05-08 18:07:42,102 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 6194
+2026-05-08 18:07:42,885 [browser_use.tools.service] INFO 🖱️ Clicked td "Th03"
+2026-05-08 18:07:43,653 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:07:43,653 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 20:
+2026-05-08 18:07:43,700 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:07:49,210 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully selected the month 'March' in the calendar widget. Verdict: Success[0m
+2026-05-08 18:07:49,210 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both images, filled surname and middle and given name. Currently selecting the date of birth. I have selected the year 1993 and the month March in the calendar. Now I need to select the day 14.
+2026-05-08 18:07:49,210 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click on the day '14' in the calendar widget to complete the date of birth selection.[0m
+2026-05-08 18:07:49,237 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 6325
+2026-05-08 18:07:50,068 [browser_use.tools.service] INFO 🖱️ Clicked td "14"
+2026-05-08 18:07:50,448 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:07:50,448 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 21:
+2026-05-08 18:07:50,488 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:07:56,092 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully selected the day '14' in the calendar widget. Verdict: Success[0m
+2026-05-08 18:07:56,092 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both images, filled surname, middle and given name, and date of birth. Now proceeding to fill the 'Sex' field and then the 'Nationality' field.
+2026-05-08 18:07:56,092 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Select 'Male' for the 'Sex' field, which appears to be already selected, then fill the 'Nationality' field with 'India'.[0m
+2026-05-08 18:07:56,108 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 2763
+2026-05-08 18:07:56,901 [browser_use.tools.service] INFO 🖱️ Clicked span "Male"
+2026-05-08 18:07:57,397 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:07:57,397 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 22:
+2026-05-08 18:07:57,420 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:08:25,733 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: The previous action of clicking 'Male' for the 'Sex' field opened a dropdown, but did not explicitly select it. Verdict: Success (opened dropdown, but not fully selected).[0m
+2026-05-08 18:08:25,733 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled name and DOB. Now selecting 'Sex' as 'Male' and then 'Nationality' as 'India'.
+2026-05-08 18:08:25,733 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Select 'Male' from the dropdown options for the 'Sex' field to ensure it is correctly registered, then fill the 'Nationality' field with 'India'.[0m
+2026-05-08 18:08:25,760 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 6916
+2026-05-08 18:08:26,546 [browser_use.tools.service] INFO 🖱️ Clicked div "Male"
+2026-05-08 18:08:26,854 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:08:26,854 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 23:
+2026-05-08 18:08:26,879 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:08:32,940 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully selected 'Male' for the 'Sex' field. Verdict: Success[0m
+2026-05-08 18:08:32,940 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded both images, filled surname, middle and given name, date of birth, and sex. Now moving to Identity Card.
+2026-05-08 18:08:32,940 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Input the 'IDENTITY_CARD' into the 'Identity Card' field.[0m
+2026-05-08 18:08:32,953 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34minput[0m: [35mindex[0m: 2797, [35mtext[0m: XXXXXXX, [35mclear[0m: True
+2026-05-08 18:08:33,182 [browser_use.BrowserSession🅑 9121 🅣 CF] INFO ⌨️ Typed "XXXXXXX" into element with index 2797
+2026-05-08 18:08:33,476 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:08:33,476 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 24:
+2026-05-08 18:08:33,501 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:08:38,852 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully input 'XXXXXXX' into the 'Identity Card' field. Verdict: Success[0m
+2026-05-08 18:08:38,852 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled surname, middle and given name, date of birth, sex, and identity card. Now I need to fill the nationality field and then the email fields.
+2026-05-08 18:08:38,852 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Select 'India' for the 'Nationality' field, which is a combobox. Then, input the email address into the 'Email' and 'Re-enter Email' fields, and check the 'Agree to create account by email' checkbox.[0m
+2026-05-08 18:08:38,875 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 2788
+2026-05-08 18:08:39,537 [browser_use.tools.service] INFO 🖱️ Clicked span
+2026-05-08 18:08:39,799 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:08:39,799 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 25:
+2026-05-08 18:08:39,822 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:08:46,366 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [31m⚠️ Eval: The previous action of clicking a span for 'Nationality' did not result in selecting 'India'. Verdict: Failure.[0m
+2026-05-08 18:08:46,366 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled surname, middle and given name, date of birth, sex, and identity card. Need to select 'India' for Nationality, then fill email fields and check the 'Agree to create account by email' checkbox.
+2026-05-08 18:08:46,366 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Select 'India' for the 'Nationality' field by clicking on the text 'India' (index 2784 or the text itself). Then, input the email address into the 'Email' and 'Re-enter Email' fields, and check the 'Agree to create account by email' checkbox.[0m
+2026-05-08 18:08:46,393 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 2784
+2026-05-08 18:08:47,181 [browser_use.tools.service] INFO 🖱️ Clicked div "India"
+2026-05-08 18:08:47,480 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:08:47,480 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 26:
+2026-05-08 18:08:47,711 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:08:51,999 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully selected 'India' for the 'Nationality' field. Verdict: Success[0m
+2026-05-08 18:08:51,999 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled surname, middle and given name, date of birth, sex, and identity card, and nationality. Now I am filling the email information.
+2026-05-08 18:08:51,999 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Input the email address 'anirudh.sharma93@gmail.com' into the 'Email' field.[0m
+2026-05-08 18:08:52,027 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34minput[0m: [35mindex[0m: 2805, [35mtext[0m: anirudh.sharma93@gmail.com, [35mclear[0m: True
+2026-05-08 18:08:52,629 [browser_use.BrowserSession🅑 9121 🅣 CF] INFO ⌨️ Typed "anirudh.sharma93@gmail.com" into element with index 2805
+2026-05-08 18:08:52,938 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:08:52,938 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 27:
+2026-05-08 18:08:52,963 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:08:58,508 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully input 'anirudh.sharma93@gmail.com' into the 'Email' field. Verdict: Success[0m
+2026-05-08 18:08:58,508 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled surname, middle and given name, date of birth, sex, identity card, nationality, and email. Now proceeding with re-entering email and checking the account creation agreement.
+2026-05-08 18:08:58,508 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Input the re-enter email address 'anirudh.sharma93@gmail.com' into the 'Re-enter Email' field.[0m
+2026-05-08 18:08:58,528 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34minput[0m: [35mindex[0m: 2835, [35mtext[0m: anirudh.sharma93@gmail.com, [35mclear[0m: False
+2026-05-08 18:08:59,049 [browser_use.BrowserSession🅑 9121 🅣 CF] INFO ⌨️ Typed "anirudh.sharma93@gmail.com" into element with index 2835
+2026-05-08 18:08:59,361 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:08:59,361 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 28:
+2026-05-08 18:08:59,384 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:09:05,917 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully input 'anirudh.sharma93@gmail.com' into the 'Re-enter Email' field. Verdict: Success[0m
+2026-05-08 18:09:05,917 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled name, DOB, sex, identity card, nationality, and email fields. Next, I need to check the 'Agree to create account by email' checkbox.
+2026-05-08 18:09:05,917 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click the 'Agree to create account by email' checkbox (index 2812) to enable account creation.[0m
+2026-05-08 18:09:05,949 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 2812
+2026-05-08 18:09:06,637 [browser_use.tools.service] INFO 🖱️ Clicked span
+2026-05-08 18:09:07,171 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:09:07,171 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 29:
+2026-05-08 18:09:07,199 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:09:12,854 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [31m⚠️ Eval: The previous action of clicking the span for 'Agree to create account by email' did not check the checkbox. Verdict: Failure.[0m
+2026-05-08 18:09:12,854 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled name, DOB, sex, identity card, nationality, and email fields. The 'Agree to create account by email' checkbox is still unchecked and needs to be clicked.
+2026-05-08 18:09:12,854 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click the 'Agree to create account by email' checkbox (index 2812) to enable account creation.[0m
+2026-05-08 18:09:12,868 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 2812
+2026-05-08 18:09:13,558 [browser_use.tools.service] INFO 🖱️ Clicked span
+2026-05-08 18:09:13,834 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:09:13,834 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 30:
+2026-05-08 18:09:13,859 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:09:19,571 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [31m⚠️ Eval: The previous action of clicking the span for 'Agree to create account by email' did not check the checkbox. Verdict: Failure.[0m
+2026-05-08 18:09:19,571 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled name, DOB, sex, identity card, nationality, and email fields. The 'Agree to create account by email' checkbox is still unchecked and needs to be clicked.
+2026-05-08 18:09:19,571 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Click the 'Agree to create account by email' checkbox (index 2812) to enable account creation. If this fails again, I will use find_elements to identify the actual checkbox input.[0m
+2026-05-08 18:09:19,580 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mclick[0m: [35mindex[0m: 2812
+2026-05-08 18:09:20,253 [browser_use.tools.service] INFO 🖱️ Clicked span
+2026-05-08 18:09:20,786 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:09:20,786 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 31:
+2026-05-08 18:09:20,810 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:09:25,135 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [31m⚠️ Eval: The previous action of clicking the span for 'Agree to create account by email' did not check the checkbox. Verdict: Failure.[0m
+2026-05-08 18:09:25,135 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled name, DOB, sex, identity card, nationality, and email fields. The 'Agree to create account by email' checkbox is still unchecked and needs to be clicked. I will now try to find the actual checkbox input element.
+2026-05-08 18:09:25,136 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Find the actual input element for the 'Agree to create account by email' checkbox using a CSS selector and then click it to enable account creation.[0m
+2026-05-08 18:09:25,157 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mfind_elements[0m: [35mselector[0m: input[type='checkbox'], [35mattributes[0m: [], [35mmax_results[0m: 10, [35minclude_text[0m: True
+2026-05-08 18:09:25,163 [browser_use.tools.service] INFO 🔍 Found 5 elements matching "input[type='checkbox']".
+2026-05-08 18:09:25,525 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:09:25,525 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 32:
+2026-05-08 18:09:25,548 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:09:31,725 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully found five checkbox input elements, but I still need to identify the correct one to click. Verdict: Success with modification.[0m
+2026-05-08 18:09:31,725 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled name, DOB, sex, identity card, nationality, and email fields. The 'Agree to create account by email' checkbox is still unchecked. I need to find the specific checkbox element and click it.
+2026-05-08 18:09:31,725 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Find the specific input element for the 'Agree to create account by email' checkbox and click it to enable account creation.[0m
+2026-05-08 18:09:31,746 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mfind_elements[0m: [35mselector[0m: input[type='checkbox'], [35mattributes[0m: ['id', 'name', 'aria-label'], [35mmax_results[0m: 5, [35minclude_text[0m: True
+2026-05-08 18:09:31,748 [browser_use.tools.service] INFO 🔍 Found 5 elements matching "input[type='checkbox']".
+2026-05-08 18:09:32,010 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:09:32,010 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 33:
+2026-05-08 18:09:32,033 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:09:38,455 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully found five checkbox input elements, but I still need to identify the correct one to click. Verdict: Success with modification.[0m
+2026-05-08 18:09:38,455 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled surname, middle and given name, date of birth, sex, identity card, nationality, and email fields. The 'Agree to create account by email' checkbox is still unchecked. I need to find the specific checkbox element and click it.
+2026-05-08 18:09:38,455 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Find the specific input element for the 'Agree to create account by email' checkbox by examining the `browser_state` more closely and then click it to enable account creation.[0m
+2026-05-08 18:09:38,485 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mfind_elements[0m: [35mselector[0m: input[type='checkbox'], [35mattributes[0m: ['id', 'name', 'aria-label'], [35mmax_results[0m: 5, [35minclude_text[0m: True
+2026-05-08 18:09:38,490 [browser_use.tools.service] INFO 🔍 Found 5 elements matching "input[type='checkbox']".
+2026-05-08 18:09:39,015 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:09:39,015 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 34:
+2026-05-08 18:09:39,039 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:09:46,914 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [32m👍 Eval: Successfully found five checkbox input elements, but I still need to identify the correct one to click. Verdict: Success with modification.[0m
+2026-05-08 18:09:46,914 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   🧠 Memory: Successfully uploaded images, filled surname, middle and given name, date of birth, sex, identity card, nationality, and email fields. The 'Agree to create account by email' checkbox is still unchecked. I need to find the specific checkbox element and click it.
+2026-05-08 18:09:46,915 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   [34m🎯 Next goal: Scroll down the page to ensure all elements are loaded and then re-examine the interactive elements to find the correct index for the 'Agree to create account by email' checkbox.[0m
+2026-05-08 18:09:46,944 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO   ▶️   [34mscroll[0m: [35mdown[0m: True, [35mpages[0m: 1.0, [35mindex[0m: None
+2026-05-08 18:09:47,188 [browser_use.tools.service] INFO 🔍 Scrolled down 941px
+2026-05-08 18:09:47,480 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+
+2026-05-08 18:09:47,480 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 📍 Step 35:
+2026-05-08 18:09:47,506 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+[launch:test] Pausing browser-use agent before replay
+2026-05-08 18:09:52,093 [relay] INFO Mode switched to: human
+[launch:test] Stopping workflow recording
+[launch:test] agent system: Agent paused. Human control is active.
+2026-05-08 18:09:52,758 [relay] INFO Recorded 35 browser-use actions for workflow capture
+[launch:test] workflow status: loaded
+2026-05-08 18:09:52,767 [relay] INFO Workflow recording stopped: wf_20260508_180452_b91f (9 steps)
+2026-05-08 18:09:52,768 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:18:09:52 +0530] "POST /workflow/save HTTP/1.1" 200 11836 "-" "Python/3.12 aiohttp/3.13.3"
+[launch:test] Saved generated workflow: /home/user/autowser_2/workflows/session-11f23edab3a2_1778243992.json
+[launch:test] Starting workflow replay
+2026-05-08 18:09:52,769 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO ⏹️ Agent stopping
+2026-05-08 18:09:52,811 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO 
+2026-05-08 18:09:52,811 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO Did the Agent not work as expected? Let us fix this!
+2026-05-08 18:09:52,811 [browser_use.Agent🅰 46a9 ⇢ 🅑 56bd 🅣 CF] INFO    Open a short issue on GitHub: https://github.com/browser-use/browser-use/issues
+2026-05-08 18:09:55,818 [browser_use.BrowserSession🅑 9121 🅣 CF] INFO 📢 on_BrowserStopEvent - Calling reset() (force=True, keep_alive=None)
+2026-05-08 18:09:55,818 [browser_use.BrowserSession🅑 9121 🅣 [91m--[0m] INFO [SessionManager] Cleared all owned data (targets, sessions, mappings)
+2026-05-08 18:09:58,242 [cdp_use.client] WARNING ⚠️ PING not answered by browser... (>3s and no PONG received)
+2026-05-08 18:10:05,821 [browser_use.BrowserSession🅑 9121 🅣 [91m--[0m] INFO ✅ Browser session reset complete
+2026-05-08 18:10:05,836 [browser_use.BrowserSession🅑 9121 🅣 [91m--[0m] INFO ✅ Browser session reset complete
+[launch:test] agent system: Agent task cancelled.
+2026-05-08 18:10:06,242 [relay] ERROR Cannot connect to Chromium WS ws://localhost:9222/devtools/browser/58f5e13a-d56f-4ac6-b5ee-193f1784b297: Cannot write to closing transport
+2026-05-08 18:10:06,243 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:18:04:55 +0530] "GET /devtools/browser/58f5e13a-d56f-4ac6-b5ee-193f1784b297 HTTP/1.1" 101 0 "-" "browser-use/0.12.6"
+2026-05-08 18:10:06,356 [relay] INFO Mode switched to: browser_use
+[launch:test] workflow status: replaying
+[launch:test] workflow status: replaying
+2026-05-08 18:10:06,636 [relay] INFO Replay locator resolved via semantic-selector
+2026-05-08 18:10:06,664 [relay] INFO Replay locator resolved via semantic-selector
+2026-05-08 18:10:06,702 [relay] INFO Replay locator resolved via semantic-selector
+[launch:test] workflow status: replaying
+2026-05-08 18:10:06,852 [relay] INFO Replay locator resolved via id
+2026-05-08 18:10:06,889 [relay] INFO Replay locator resolved via id
+2026-05-08 18:10:06,961 [relay] INFO Replay locator resolved via id
+[launch:test] workflow status: replaying
+2026-05-08 18:10:07,075 [relay] INFO Replay locator resolved via id
+2026-05-08 18:10:07,122 [relay] INFO Replay locator resolved via id
+2026-05-08 18:10:07,628 [relay] INFO Replay locator resolved via id
+[launch:test] workflow status: replaying
+2026-05-08 18:10:07,726 [relay] INFO Replay locator resolved via semantic-selector first match with fingerprint (2 matches)
+2026-05-08 18:10:07,781 [relay] INFO Replay locator resolved via semantic-selector first match with fingerprint (2 matches)
+2026-05-08 18:10:07,847 [relay] INFO Replay locator resolved via semantic-selector first match with fingerprint (2 matches)
+[launch:test] workflow status: replaying
+2026-05-08 18:10:08,034 [relay] INFO Replay locator resolved via id
+2026-05-08 18:10:08,084 [relay] INFO Replay locator resolved via id
+2026-05-08 18:10:08,136 [relay] INFO Replay locator resolved via id
+[launch:test] workflow status: replaying
+2026-05-08 18:10:08,321 [relay] INFO Replay locator resolved via id
+2026-05-08 18:10:08,388 [relay] INFO Replay locator resolved via id
+2026-05-08 18:10:08,455 [relay] INFO Session report saved to /home/user/autowser_2/reports/11f23edab3a2_2026-05-08_18-04-54
+2026-05-08 18:10:08,455 [relay] INFO Replay locator resolved via id
+[launch:test] workflow status: replaying
+[launch:test] workflow status: replaying
+[launch:test] workflow status: complete
+[launch:test] Replay completed without browser-use recovery
+2026-05-08 18:10:09,106 [relay] INFO Replay video saved to /home/user/autowser_2/reports/11f23edab3a2_2026-05-08_18-04-54/replay_video.mp4 (7 frames)
+[launch:test] workflow status: replay_artifacts_saved
+[launch:test] Replay artifacts saved: /home/user/autowser_2/reports/11f23edab3a2_2026-05-08_18-04-54/replay_video.mp4 (7 frames)
+2026-05-08 18:10:09,107 [relay] INFO Mode switched to: human
+2026-05-08 18:10:09,114 [relay] INFO Frontend client disconnected (0 remaining)
+2026-05-08 18:10:09,114 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:18:04:51 +0530] "GET /ws HTTP/1.1" 101 0 "-" "Python/3.12 aiohttp/3.13.3"
+[launch] Test mode complete.
+
+[launch] Shutting down…
+[launch] Done.

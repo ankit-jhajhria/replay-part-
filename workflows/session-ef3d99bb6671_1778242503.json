@@ -1,0 +1,976 @@
+{
+  "schema_version": 1,
+  "workflow_id": "wf_20260508_174002_d0b9",
+  "source_session_id": "ef3d99bb6671",
+  "created_at": "2026-05-08T17:45:03+05:30",
+  "name": "session-ef3d99bb6671",
+  "start_url": "https://eta.gov.lk/slvisa/",
+  "parameters": {},
+  "steps": [
+    {
+      "step_id": 1,
+      "action": {
+        "type": "click",
+        "selector": "a[href=\"visainfo/center.jsp;jsessionid=33IHfvnX_C6v1dKtRz0CwFO2cEqGlHpYihLueuzuMDrsRaAWS8EX!-20306011?locale=en_US\"]",
+        "button": "left",
+        "element_name": "English",
+        "element_text": "",
+        "selector_source": "href",
+        "fallback_selectors": [
+          "a[href*=\"visainfo/center.jsp\"]"
+        ],
+        "role_name": "English",
+        "nearby_label_text": "English"
+      },
+      "validation": {
+        "type": "urlMatches",
+        "pattern": "https://eta\\.gov\\.lk/slvisa/visainfo/center\\.jsp.*"
+      },
+      "description": "Click English",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9976
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/slvisa/",
+        "selector": "a[href=\"visainfo/center.jsp;jsessionid=33IHfvnX_C6v1dKtRz0CwFO2cEqGlHpYihLueuzuMDrsRaAWS8EX!-20306011?locale=en_US\"]",
+        "selector_source": "href",
+        "fallback_selectors": [
+          "a[href*=\"visainfo/center.jsp\"]"
+        ],
+        "role_name": "English",
+        "nearby_label_text": "English",
+        "href": "visainfo/center.jsp;jsessionid=33IHfvnX_C6v1dKtRz0CwFO2cEqGlHpYihLueuzuMDrsRaAWS8EX!-20306011?locale=en_US",
+        "tag": "a",
+        "url_after": "https://eta.gov.lk/slvisa/visainfo/center.jsp;jsessionid=33IHfvnX_C6v1dKtRz0CwFO2cEqGlHpYihLueuzuMDrsRaAWS8EX!-20306011?locale=en_US",
+        "screencast_before_id": 1074,
+        "screencast_after_id": 1076
+      }
+    },
+    {
+      "step_id": 2,
+      "action": {
+        "type": "click",
+        "selector": "input[type=\"radio\"]:near(:text(\"yes\"))",
+        "button": "left",
+        "element_name": "yes",
+        "element_text": "yes",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[name=\"terms\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"radio\"]:near(:text(\"yes\"))"
+        ],
+        "name": "terms",
+        "role_name": "yes",
+        "visible_text": "yes",
+        "nearby_label_text": "yes"
+      },
+      "validation": {
+        "type": "urlMatches",
+        "pattern": "https://eta\\.gov\\.lk/etaslvisa/etaNavServ.*"
+      },
+      "description": "Click yes",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9978
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ?payType=1",
+        "selector": "input[type=\"radio\"]:near(:text(\"yes\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[name=\"terms\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"radio\"]:near(:text(\"yes\"))"
+        ],
+        "name": "terms",
+        "role_name": "yes",
+        "visible_text": "yes",
+        "nearby_label_text": "yes",
+        "href": "",
+        "tag": "input",
+        "url_after": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "screencast_before_id": 1076,
+        "screencast_after_id": 1077
+      }
+    },
+    {
+      "step_id": 3,
+      "action": {
+        "type": "click",
+        "selector": "a[id=\"1\"]",
+        "button": "left",
+        "element_name": "Apply for an Individual",
+        "element_text": "",
+        "selector_source": "id",
+        "fallback_selectors": [
+          "a[href=\"#\"]"
+        ],
+        "id": "1",
+        "role_name": "Apply for an Individual",
+        "nearby_label_text": "Apply for an Individual"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "a[id=\"1\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Click Apply for an Individual",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9979
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "a[id=\"1\"]",
+        "selector_source": "id",
+        "fallback_selectors": [
+          "a[href=\"#\"]"
+        ],
+        "id": "1",
+        "role_name": "Apply for an Individual",
+        "nearby_label_text": "Apply for an Individual",
+        "href": "#",
+        "tag": "a",
+        "screencast_before_id": 1077,
+        "screencast_after_id": 1080
+      }
+    },
+    {
+      "step_id": 4,
+      "action": {
+        "type": "click",
+        "selector": "input[type=\"radio\"]:near(:text(\"yes\"))",
+        "button": "left",
+        "element_name": "yes",
+        "element_text": "yes",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[name=\"terms\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"radio\"]:near(:text(\"yes\"))"
+        ],
+        "name": "terms",
+        "role_name": "yes",
+        "visible_text": "yes",
+        "nearby_label_text": "yes"
+      },
+      "validation": {
+        "type": "urlMatches",
+        "pattern": "https://eta\\.gov\\.lk/etaslvisa/etaNavServ.*"
+      },
+      "description": "Click yes",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9982
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ?payType=1",
+        "selector": "input[type=\"radio\"]:near(:text(\"yes\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[name=\"terms\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"radio\"]:near(:text(\"yes\"))"
+        ],
+        "name": "terms",
+        "role_name": "yes",
+        "visible_text": "yes",
+        "nearby_label_text": "yes",
+        "href": "",
+        "tag": "input",
+        "url_after": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "screencast_before_id": 1080,
+        "screencast_after_id": 1081
+      }
+    },
+    {
+      "step_id": 5,
+      "action": {
+        "type": "click",
+        "selector": "a[id=\"1\"]",
+        "button": "left",
+        "element_name": "Apply for an Individual",
+        "element_text": "",
+        "selector_source": "id",
+        "fallback_selectors": [
+          "a[href=\"#\"]"
+        ],
+        "id": "1",
+        "role_name": "Apply for an Individual",
+        "nearby_label_text": "Apply for an Individual"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "a[id=\"1\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Click Apply for an Individual",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9983
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "a[id=\"1\"]",
+        "selector_source": "id",
+        "fallback_selectors": [
+          "a[href=\"#\"]"
+        ],
+        "id": "1",
+        "role_name": "Apply for an Individual",
+        "nearby_label_text": "Apply for an Individual",
+        "href": "#",
+        "tag": "a",
+        "screencast_before_id": 1081,
+        "screencast_after_id": 1083
+      }
+    },
+    {
+      "step_id": 6,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"surname\"]",
+        "text": "Sharma",
+        "element_name": "Please enter Surname/Family name",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter Surname/Family name\"))",
+          "input[id=\"surname\"]",
+          "input[name=\"surname\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter Surname/Family name\"))"
+        ],
+        "id": "surname",
+        "name": "surname",
+        "role_name": "Please enter Surname/Family name",
+        "nearby_label_text": "Please enter Surname/Family name"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"surname\"]",
+        "text": "Sharma",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Please enter Surname/Family name",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9985
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter Surname/Family name\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"surname\"]",
+          "input[name=\"surname\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter Surname/Family name\"))"
+        ],
+        "id": "surname",
+        "name": "surname",
+        "role_name": "Please enter Surname/Family name",
+        "nearby_label_text": "Please enter Surname/Family name",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1083,
+        "screencast_after_id": 1084
+      }
+    },
+    {
+      "step_id": 7,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"othernames\"]",
+        "text": "Anirudh Kumar",
+        "element_name": "Please enter Other/Given name",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter Other/Given name\"))",
+          "input[id=\"othernames\"]",
+          "input[name=\"othernames\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter Other/Given name\"))"
+        ],
+        "id": "othernames",
+        "name": "othernames",
+        "role_name": "Please enter Other/Given name",
+        "nearby_label_text": "Please enter Other/Given name"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"othernames\"]",
+        "text": "Anirudh Kumar",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Please enter Other/Given name",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9986
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter Other/Given name\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"othernames\"]",
+          "input[name=\"othernames\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter Other/Given name\"))"
+        ],
+        "id": "othernames",
+        "name": "othernames",
+        "role_name": "Please enter Other/Given name",
+        "nearby_label_text": "Please enter Other/Given name",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1084,
+        "screencast_after_id": 1087
+      }
+    },
+    {
+      "step_id": 8,
+      "action": {
+        "type": "click",
+        "selector": "input[type=\"text\"][id=\"bdate\"]",
+        "button": "left",
+        "element_name": "Please enter birth date",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter birth date\"))",
+          "input[id=\"bdate\"]",
+          "input[name=\"bdate\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter birth date\"))"
+        ],
+        "id": "bdate",
+        "name": "bdate",
+        "role_name": "Please enter birth date",
+        "nearby_label_text": "Please enter birth date"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "input[type=\"text\"][id=\"bdate\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Open date picker for Please enter birth date",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9989
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter birth date\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"bdate\"]",
+          "input[name=\"bdate\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter birth date\"))"
+        ],
+        "id": "bdate",
+        "name": "bdate",
+        "role_name": "Please enter birth date",
+        "nearby_label_text": "Please enter birth date",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1087,
+        "screencast_after_id": 1090
+      }
+    },
+    {
+      "step_id": 9,
+      "action": {
+        "type": "click",
+        "selector": "td[id=\"scwCell_13\"]",
+        "button": "left",
+        "element_name": "14",
+        "element_text": "",
+        "selector_source": "id",
+        "id": "scwCell_13",
+        "role_name": "14",
+        "nearby_label_text": "14"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "td[id=\"scwCell_13\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Click 14",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9992
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "td[id=\"scwCell_13\"]",
+        "selector_source": "id",
+        "id": "scwCell_13",
+        "role_name": "14",
+        "nearby_label_text": "14",
+        "href": "",
+        "tag": "td",
+        "screencast_before_id": 1090,
+        "screencast_after_id": 1091
+      }
+    },
+    {
+      "step_id": 10,
+      "action": {
+        "type": "click",
+        "selector": "input[type=\"text\"][id=\"reenteredbdate\"]",
+        "button": "left",
+        "element_name": "Please re enter birth date",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please re enter birth date\"))",
+          "input[id=\"reenteredbdate\"]",
+          "input[name=\"reenteredbdate\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please re enter birth date\"))"
+        ],
+        "id": "reenteredbdate",
+        "name": "reenteredbdate",
+        "role_name": "Please re enter birth date",
+        "nearby_label_text": "Please re enter birth date"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "input[type=\"text\"][id=\"reenteredbdate\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Open date picker for Please re enter birth date",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9993
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "input[type=\"text\"]:near(:text(\"Please re enter birth date\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"reenteredbdate\"]",
+          "input[name=\"reenteredbdate\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please re enter birth date\"))"
+        ],
+        "id": "reenteredbdate",
+        "name": "reenteredbdate",
+        "role_name": "Please re enter birth date",
+        "nearby_label_text": "Please re enter birth date",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1091,
+        "screencast_after_id": 1094
+      }
+    },
+    {
+      "step_id": 11,
+      "action": {
+        "type": "click",
+        "selector": "td[id=\"scwCell_13\"]",
+        "button": "left",
+        "element_name": "14",
+        "element_text": "",
+        "selector_source": "id",
+        "id": "scwCell_13",
+        "role_name": "14",
+        "nearby_label_text": "14"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "td[id=\"scwCell_13\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Click 14",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          9996
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "td[id=\"scwCell_13\"]",
+        "selector_source": "id",
+        "id": "scwCell_13",
+        "role_name": "14",
+        "nearby_label_text": "14",
+        "href": "",
+        "tag": "td",
+        "screencast_before_id": 1094,
+        "screencast_after_id": 1099
+      }
+    },
+    {
+      "step_id": 12,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"occupation\"]",
+        "text": "Software Engineer",
+        "element_name": "Please enter occupation",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter occupation\"))",
+          "input[id=\"occupation\"]",
+          "input[name=\"occupation\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter occupation\"))"
+        ],
+        "id": "occupation",
+        "name": "occupation",
+        "role_name": "Please enter occupation",
+        "nearby_label_text": "Please enter occupation"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"occupation\"]",
+        "text": "Software Engineer",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Please enter occupation",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          10001
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter occupation\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"occupation\"]",
+          "input[name=\"occupation\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter occupation\"))"
+        ],
+        "id": "occupation",
+        "name": "occupation",
+        "role_name": "Please enter occupation",
+        "nearby_label_text": "Please enter occupation",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1099,
+        "screencast_after_id": 1100
+      }
+    },
+    {
+      "step_id": 13,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"passportno\"]",
+        "text": "N3847291",
+        "element_name": "Please enter passport number",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport number\"))",
+          "input[id=\"passportno\"]",
+          "input[name=\"passportno\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport number\"))"
+        ],
+        "id": "passportno",
+        "name": "passportno",
+        "role_name": "Please enter passport number",
+        "nearby_label_text": "Please enter passport number"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"passportno\"]",
+        "text": "N3847291",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Please enter passport number",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          10002
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter passport number\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"passportno\"]",
+          "input[name=\"passportno\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport number\"))"
+        ],
+        "id": "passportno",
+        "name": "passportno",
+        "role_name": "Please enter passport number",
+        "nearby_label_text": "Please enter passport number",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1100,
+        "screencast_after_id": 1101
+      }
+    },
+    {
+      "step_id": 14,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"reenteredpassportno\"]",
+        "text": "N3847291",
+        "element_name": "Please enter passport number again",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport number again\"))",
+          "input[id=\"reenteredpassportno\"]",
+          "input[name=\"reenteredpassportno\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport number again\"))"
+        ],
+        "id": "reenteredpassportno",
+        "name": "reenteredpassportno",
+        "role_name": "Please enter passport number again",
+        "nearby_label_text": "Please enter passport number again"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"reenteredpassportno\"]",
+        "text": "N3847291",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Please enter passport number again",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          10003
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter passport number again\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"reenteredpassportno\"]",
+          "input[name=\"reenteredpassportno\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport number again\"))"
+        ],
+        "id": "reenteredpassportno",
+        "name": "reenteredpassportno",
+        "role_name": "Please enter passport number again",
+        "nearby_label_text": "Please enter passport number again",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1101,
+        "screencast_after_id": 1103
+      }
+    },
+    {
+      "step_id": 15,
+      "action": {
+        "type": "click",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter passport issued date\"))",
+        "button": "left",
+        "element_name": "Please enter passport issued date",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"pidate\"]",
+          "input[name=\"pidate\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport issued date\"))"
+        ],
+        "id": "pidate",
+        "name": "pidate",
+        "role_name": "Please enter passport issued date",
+        "nearby_label_text": "Please enter passport issued date"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter passport issued date\"))",
+        "timeout_ms": 5000
+      },
+      "description": "Click Please enter passport issued date",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          10005
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter passport issued date\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"pidate\"]",
+          "input[name=\"pidate\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport issued date\"))"
+        ],
+        "id": "pidate",
+        "name": "pidate",
+        "role_name": "Please enter passport issued date",
+        "nearby_label_text": "Please enter passport issued date",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1103,
+        "screencast_after_id": 1106
+      }
+    },
+    {
+      "step_id": 16,
+      "action": {
+        "type": "click",
+        "selector": "td[id=\"scwCell_8\"]",
+        "button": "left",
+        "element_name": "5",
+        "element_text": "",
+        "selector_source": "id",
+        "id": "scwCell_8",
+        "role_name": "5",
+        "nearby_label_text": "5"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "td[id=\"scwCell_8\"]",
+        "timeout_ms": 5000
+      },
+      "description": "Click 5",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          10008
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "td[id=\"scwCell_8\"]",
+        "selector_source": "id",
+        "id": "scwCell_8",
+        "role_name": "5",
+        "nearby_label_text": "5",
+        "href": "",
+        "tag": "td",
+        "screencast_before_id": 1106,
+        "screencast_after_id": 1107
+      }
+    },
+    {
+      "step_id": 17,
+      "action": {
+        "type": "click",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter passport expiry date\"))",
+        "button": "left",
+        "element_name": "Please enter passport expiry date",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"pedate\"]",
+          "input[name=\"pedate\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport expiry date\"))"
+        ],
+        "id": "pedate",
+        "name": "pedate",
+        "role_name": "Please enter passport expiry date",
+        "nearby_label_text": "Please enter passport expiry date"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter passport expiry date\"))",
+        "timeout_ms": 5000
+      },
+      "description": "Click Please enter passport expiry date",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          10009
+        ]
+      },
+      "metadata": {
+        "url_before": "https://eta.gov.lk/etaslvisa/etaNavServ",
+        "selector": "input[type=\"text\"]:near(:text(\"Please enter passport expiry date\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"pedate\"]",
+          "input[name=\"pedate\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Please enter passport expiry date\"))"
+        ],
+        "id": "pedate",
+        "name": "pedate",
+        "role_name": "Please enter passport expiry date",
+        "nearby_label_text": "Please enter passport expiry date",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1107
+      }
+    }
+  ],
+  "metadata": {
+    "generation_warnings": [
+      {
+        "event_id": 9975,
+        "reason": "browser-use click selector missing"
+      },
+      {
+        "event_id": 9977,
+        "reason": "browser-use click selector missing"
+      },
+      {
+        "event_id": 9980,
+        "reason": "browser-use action switch not implemented"
+      },
+      {
+        "event_id": 9981,
+        "reason": "browser-use click selector missing"
+      },
+      {
+        "event_id": 9984,
+        "reason": "browser-use action write_file not implemented"
+      },
+      {
+        "event_id": 9985,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 9986,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 9987,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 9988,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 9989,
+        "reason": "converted date-like input recording into date-picker opener click"
+      },
+      {
+        "event_id": 9990,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 9991,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 9993,
+        "reason": "converted date-like input recording into date-picker opener click"
+      },
+      {
+        "event_id": 9994,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 9995,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 9997,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 9998,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 9999,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 10000,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 10001,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 10002,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 10003,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 10004,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 10006,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 10007,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 10010,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 10011,
+        "reason": "browser-use action select_dropdown not implemented"
+      },
+      {
+        "event_id": 9974,
+        "reason": "removed no-op navigation during workflow generation"
+      },
+      {
+        "event_id": null,
+        "reason": "replaced internal browser start URL with first recorded page URL"
+      }
+    ]
+  }
+}

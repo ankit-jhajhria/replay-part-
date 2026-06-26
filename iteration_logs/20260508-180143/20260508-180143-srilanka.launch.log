@@ -1,0 +1,444 @@
+[launch] Using browser: /snap/bin/chromium
+[launch] Starting Chromium on :9222 (DISPLAY=:0) …
+[launch] Chromium ready on :9222
+[launch] Starting relay on :9121 (logs → relay.log) …
+[launch] Staging upload file: /home/user/Downloads/passport.jpg
+[launch] Staging upload file: /home/user/Downloads/photo.png
+2026-05-08 18:01:44,733 [relay] INFO CDP relay starting on :9121
+2026-05-08 18:01:44,733 [relay] INFO Log file: /home/user/autowser_2/logs/relay_2026-05-08_18-01-44.log
+2026-05-08 18:01:44,733 [relay] INFO Staged CLI upload file: /home/user/Downloads/passport.jpg
+2026-05-08 18:01:44,733 [relay] INFO Staged CLI upload file: /home/user/Downloads/photo.png
+2026-05-08 18:01:45,002 [relay] INFO Connecting to Chromium directly for screencast …
+(node:3522717) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2026-05-08 18:01:45,030 [relay] INFO Connected to Chromium.
+2026-05-08 18:01:45,080 [relay] INFO Session b08bbfb3cfd3 owns tab target AD30613AA509E631D4A457086DB53D17 (chrome://newtab/)
+2026-05-08 18:01:45,083 [relay] INFO Screencast started.
+2026-05-08 18:01:45,084 [relay] INFO Serving on http://localhost:9121
+[launch] Relay ready on :9121
+
+[launch] All services up.
+[launch]   Open → http://localhost:9121
+[launch]   Relay logs → /home/user/autowser_2/logs/
+
+[launch] Test mode enabled: recording browser-use for 20s, then replaying.
+[launch:test] Connecting automation controller to ws://127.0.0.1:9121/ws
+2026-05-08 18:01:45,682 [relay] INFO Frontend client connected (1 total)
+[launch:test] Starting workflow recording
+2026-05-08 18:01:45,805 [relay] INFO Workflow recording started: wf_20260508_180145_4159
+[launch:test] workflow status: recording
+[launch:test] Starting browser-use agent from prompt: /home/user/autowser_2/srilanka_prompt.md
+2026-05-08 18:01:45,805 [relay] INFO Agent task received: goto https://eta.gov.lk/slvisa/ and navigate to the application page.
+clicking on the apply button will open the actual form in a separate tab.
+fill the form, do not submit.
+
+# ── FOREIGNER'S IMAGES ──────────────────────────────────────────────
+PORTRAIT_PHOTO=/home/user/Downloads/photo.png
+PASSPORT_DATA_PAGE_IMAGE=/home/user/Downloads/passport.jpg
+
+# ── PERSONAL INFORMATION ────────────────────────────────────────────
+SURNAME=Sharma
+MIDDLE_AND_GIVEN_NAME=Anirudh Kumar
+DATE_OF_BIRTH_TYPE=full
+DATE_OF_BIRTH_VALUE=14/03/1993
+SEX=male
+NATIONALITY=India
+IDENTITY_CARD=XXXXXXX
+EMAIL=anirudh.sharma93@gmail.com
+RE_ENTER_EMAIL=anirudh.sharma93@gmail.com
+AGREE_TO_CREATE_ACCOUNT_BY_EMAIL=true
+RELIGION=Hindu
+PLACE_OF_BIRTH=Kolkata, West Bengal, India
+OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY=no
+MULTIPLE_NATIONALITIES=no
+VIOLATION_OF_VietnamESE_LAWS=no
+
+# ── REQUESTED INFORMATION ───────────────────────────────────────────
+VISA_ENTRY_TYPE=single_entry
+VISA_VALID_FROM=20/06/2026
+VISA_VALID_TO=04/07/2026
+
+# ── PASSPORT INFORMATION ────────────────────────────────────────────
+PASSPORT_NUMBER=N3847291
+PASSPORT_ISSUING_AUTHORITY=Passport Seva Kendra, Kolkata
+PASSPORT_TYPE=ordinary
+PASSPORT_DATE_OF_ISSUE=08/11/2019
+PASSPORT_EXPIRY_DATE=07/11/2029
+HOLDS_OTHER_VALID_PASSPORT=no
+
+# ── CONTACT INFORMATION ─────────────────────────────────────────────
+PERMANENT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+CONTACT_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+TELEPHONE_NUMBER=+919830XXXXXX
+EMERGENCY_CONTACT_FULL_NAME=Meera Sharma
+EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+EMERGENCY_CONTACT_TELEPHONE_NUMBER=+919831XXXXXX
+EMERGENCY_CONTACT_RELATIONSHIP=Mother
+
+# ── OCCUPATION ──────────────────────────────────────────────────────
+OCCUPATION=Software Engineer
+OCCUPATION_INFO=Full-time employment
+COMPANY_AGENCY_SCHOOL_NAME=Infosys Limited
+POSITION_COURSE_OF_STUDY=Senior Software Engineer
+COMPANY_AGENCY_SCHOOL_ADDRESS=Plot No. 44, Electronics City, Bengaluru, Karnataka 560100
+COMPANY_AGENCY_SCHOOL_PHONE=+918067XXXXXX
+
+# ── TRIP INFORMATION ────────────────────────────────────────────────
+PURPOSE_OF_ENTRY=tourism
+INTENDED_DATE_OF_ENTRY=20/06/2026
+INTENDED_LENGTH_OF_STAY=15
+PHONE_NUMBER_IN_Vietnam=
+RESIDENTIAL_ADDRESS_IN_Vietnam=152 Bui Vien Street, Pham Ngu Lao Ward
+PROVINCE_CITY=Ho Chi Minh City
+WARD_COMMUNE=Pham Ngu Lao
+INTENDED_BORDER_GATE_OF_ENTRY=Tan Son Nhat International Airport
+INTENDED_BORDER_GATE_OF_EXIT=Tan Son Nhat International Airport
+COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE=true
+HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam=no
+VISITED_Vietnam_LAST_YEAR=no
+HAS_RELATIVES_IN_Vietnam=no
+
+# ── ACCOMPANYING CHILDREN ───────────────────────────────────────────
+# None
+
+# ── TRIP EXPENSES & INSURANCE ───────────────────────────────────────
+INTENDED_EXPENSES_USD=1200
+DID_BUY_INSURANCE=yes
+EXPENSE_COVERED_BY=self
+
+# ── FORM FOOTER ─────────────────────────────────────────────────────
+CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS=true
+CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED=true
+
+
+## Structured Data
+
+### Foreigner's Images
+- `PORTRAIT_PHOTO`: `/home/user/Downloads/photo.png`
+- `PASSPORT_DATA_PAGE_IMAGE`: `/home/user/Downloads/passport.jpg`
+
+### Personal Information
+- `SURNAME`: `Sharma`
+- `MIDDLE_AND_GIVEN_NAME`: `Anirudh Kumar`
+- `DATE_OF_BIRTH_TYPE`: `full`
+- `DATE_OF_BIRTH_VALUE`: `14/03/1993`
+- `SEX`: `male`
+- `NATIONALITY`: `India`
+- `IDENTITY_CARD`: `XXXXXXX`
+- `EMAIL`: `anirudh.sharma93@gmail.com`
+- `RE_ENTER_EMAIL`: `anirudh.sharma93@gmail.com`
+- `AGREE_TO_CREATE_ACCOUNT_BY_EMAIL`: `true`
+- `RELIGION`: `Hindu`
+- `PLACE_OF_BIRTH`: `Kolkata, West Bengal, India`
+- `OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY`: `no`
+- `MULTIPLE_NATIONALITIES`: `no`
+- `VIOLATION_OF_VietnamESE_LAWS`: `no`
+
+### Requested Information
+- `VISA_ENTRY_TYPE`: `single_entry`
+- `VISA_VALID_FROM`: `20/06/2026`
+- `VISA_VALID_TO`: `04/07/2026`
+
+### Passport Information
+- `PASSPORT_NUMBER`: `N3847291`
+- `PASSPORT_ISSUING_AUTHORITY`: `Passport Seva Kendra, Kolkata`
+- `PASSPORT_TYPE`: `ordinary`
+- `PASSPORT_DATE_OF_ISSUE`: `08/11/2019`
+- `PASSPORT_EXPIRY_DATE`: `07/11/2029`
+- `HOLDS_OTHER_VALID_PASSPORT`: `no`
+
+### Contact Information
+- `PERMANENT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `CONTACT_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `TELEPHONE_NUMBER`: `+919830XXXXXX`
+- `EMERGENCY_CONTACT_FULL_NAME`: `Meera Sharma`
+- `EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `EMERGENCY_CONTACT_TELEPHONE_NUMBER`: `+919831XXXXXX`
+- `EMERGENCY_CONTACT_RELATIONSHIP`: `Mother`
+
+### Occupation
+- `OCCUPATION`: `Software Engineer`
+- `OCCUPATION_INFO`: `Full-time employment`
+- `COMPANY_AGENCY_SCHOOL_NAME`: `Infosys Limited`
+- `POSITION_COURSE_OF_STUDY`: `Senior Software Engineer`
+- `COMPANY_AGENCY_SCHOOL_ADDRESS`: `Plot No. 44, Electronics City, Bengaluru, Karnataka 560100`
+- `COMPANY_AGENCY_SCHOOL_PHONE`: `+918067XXXXXX`
+
+### Trip Information
+- `PURPOSE_OF_ENTRY`: `tourism`
+- `INTENDED_DATE_OF_ENTRY`: `20/06/2026`
+- `INTENDED_LENGTH_OF_STAY`: `15`
+- `PHONE_NUMBER_IN_Vietnam`: ``
+- `RESIDENTIAL_ADDRESS_IN_Vietnam`: `152 Bui Vien Street, Pham Ngu Lao Ward`
+- `PROVINCE_CITY`: `Ho Chi Minh City`
+- `WARD_COMMUNE`: `Pham Ngu Lao`
+- `INTENDED_BORDER_GATE_OF_ENTRY`: `Tan Son Nhat International Airport`
+- `INTENDED_BORDER_GATE_OF_EXIT`: `Tan Son Nhat International Airport`
+- `COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE`: `true`
+- `HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam`: `no`
+- `VISITED_Vietnam_LAST_YEAR`: `no`
+- `HAS_RELATIVES_IN_Vietnam`: `no`
+
+### Accompanying Children
+- None
+
+### Trip Expenses & Insurance
+- `INTENDED_EXPENSES_USD`: `1200`
+- `DID_BUY_INSURANCE`: `yes`
+- `EXPENSE_COVERED_BY`: `self`
+
+### Form Footer
+- `CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS`: `true`
+- `CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED`: `true`
+2026-05-08 18:01:45,810 [relay] INFO Mode switched to: browser_use
+[launch:test] agent system: Starting agent for: Autowser session id: b08bbfb3cfd3. Stay in this session's active tab only. goto https://eta.gov.lk/slvisa/ and navigate to the application page. clicking on the apply button will open the actual form in a separate tab...
+2026-05-08 18:01:47,666 [browser_use.telemetry.service] INFO Using anonymized telemetry, see https://docs.browser-use.com/development/monitoring/telemetry.
+2026-05-08 18:01:47,698 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 --] INFO 🔗 Found URL in task: https://eta.gov.lk/slvisa/, adding as initial action...
+2026-05-08 18:01:47,926 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 --] INFO [34m🎯 Task: Autowser session id: b08bbfb3cfd3. Stay in this session's active tab only.
+
+goto https://eta.gov.lk/slvisa/ and navigate to the application page.
+clicking on the apply button will open the actual form in a separate tab.
+fill the form, do not submit.
+
+# ── FOREIGNER'S IMAGES ──────────────────────────────────────────────
+PORTRAIT_PHOTO=/home/user/Downloads/photo.png
+PASSPORT_DATA_PAGE_IMAGE=/home/user/Downloads/passport.jpg
+
+# ── PERSONAL INFORMATION ────────────────────────────────────────────
+SURNAME=Sharma
+MIDDLE_AND_GIVEN_NAME=Anirudh Kumar
+DATE_OF_BIRTH_TYPE=full
+DATE_OF_BIRTH_VALUE=14/03/1993
+SEX=male
+NATIONALITY=India
+IDENTITY_CARD=XXXXXXX
+EMAIL=anirudh.sharma93@gmail.com
+RE_ENTER_EMAIL=anirudh.sharma93@gmail.com
+AGREE_TO_CREATE_ACCOUNT_BY_EMAIL=true
+RELIGION=Hindu
+PLACE_OF_BIRTH=Kolkata, West Bengal, India
+OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY=no
+MULTIPLE_NATIONALITIES=no
+VIOLATION_OF_VietnamESE_LAWS=no
+
+# ── REQUESTED INFORMATION ───────────────────────────────────────────
+VISA_ENTRY_TYPE=single_entry
+VISA_VALID_FROM=20/06/2026
+VISA_VALID_TO=04/07/2026
+
+# ── PASSPORT INFORMATION ────────────────────────────────────────────
+PASSPORT_NUMBER=N3847291
+PASSPORT_ISSUING_AUTHORITY=Passport Seva Kendra, Kolkata
+PASSPORT_TYPE=ordinary
+PASSPORT_DATE_OF_ISSUE=08/11/2019
+PASSPORT_EXPIRY_DATE=07/11/2029
+HOLDS_OTHER_VALID_PASSPORT=no
+
+# ── CONTACT INFORMATION ─────────────────────────────────────────────
+PERMANENT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+CONTACT_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+TELEPHONE_NUMBER=+919830XXXXXX
+EMERGENCY_CONTACT_FULL_NAME=Meera Sharma
+EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+EMERGENCY_CONTACT_TELEPHONE_NUMBER=+919831XXXXXX
+EMERGENCY_CONTACT_RELATIONSHIP=Mother
+
+# ── OCCUPATION ──────────────────────────────────────────────────────
+OCCUPATION=Software Engineer
+OCCUPATION_INFO=Full-time employment
+COMPANY_AGENCY_SCHOOL_NAME=Infosys Limited
+POSITION_COURSE_OF_STUDY=Senior Software Engineer
+COMPANY_AGENCY_SCHOOL_ADDRESS=Plot No. 44, Electronics City, Bengaluru, Karnataka 560100
+COMPANY_AGENCY_SCHOOL_PHONE=+918067XXXXXX
+
+# ── TRIP INFORMATION ────────────────────────────────────────────────
+PURPOSE_OF_ENTRY=tourism
+INTENDED_DATE_OF_ENTRY=20/06/2026
+INTENDED_LENGTH_OF_STAY=15
+PHONE_NUMBER_IN_Vietnam=
+RESIDENTIAL_ADDRESS_IN_Vietnam=152 Bui Vien Street, Pham Ngu Lao Ward
+PROVINCE_CITY=Ho Chi Minh City
+WARD_COMMUNE=Pham Ngu Lao
+INTENDED_BORDER_GATE_OF_ENTRY=Tan Son Nhat International Airport
+INTENDED_BORDER_GATE_OF_EXIT=Tan Son Nhat International Airport
+COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE=true
+HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam=no
+VISITED_Vietnam_LAST_YEAR=no
+HAS_RELATIVES_IN_Vietnam=no
+
+# ── ACCOMPANYING CHILDREN ───────────────────────────────────────────
+# None
+
+# ── TRIP EXPENSES & INSURANCE ───────────────────────────────────────
+INTENDED_EXPENSES_USD=1200
+DID_BUY_INSURANCE=yes
+EXPENSE_COVERED_BY=self
+
+# ── FORM FOOTER ─────────────────────────────────────────────────────
+CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS=true
+CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED=true
+
+
+## Structured Data
+
+### Foreigner's Images
+- `PORTRAIT_PHOTO`: `/home/user/Downloads/photo.png`
+- `PASSPORT_DATA_PAGE_IMAGE`: `/home/user/Downloads/passport.jpg`
+
+### Personal Information
+- `SURNAME`: `Sharma`
+- `MIDDLE_AND_GIVEN_NAME`: `Anirudh Kumar`
+- `DATE_OF_BIRTH_TYPE`: `full`
+- `DATE_OF_BIRTH_VALUE`: `14/03/1993`
+- `SEX`: `male`
+- `NATIONALITY`: `India`
+- `IDENTITY_CARD`: `XXXXXXX`
+- `EMAIL`: `anirudh.sharma93@gmail.com`
+- `RE_ENTER_EMAIL`: `anirudh.sharma93@gmail.com`
+- `AGREE_TO_CREATE_ACCOUNT_BY_EMAIL`: `true`
+- `RELIGION`: `Hindu`
+- `PLACE_OF_BIRTH`: `Kolkata, West Bengal, India`
+- `OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY`: `no`
+- `MULTIPLE_NATIONALITIES`: `no`
+- `VIOLATION_OF_VietnamESE_LAWS`: `no`
+
+### Requested Information
+- `VISA_ENTRY_TYPE`: `single_entry`
+- `VISA_VALID_FROM`: `20/06/2026`
+- `VISA_VALID_TO`: `04/07/2026`
+
+### Passport Information
+- `PASSPORT_NUMBER`: `N3847291`
+- `PASSPORT_ISSUING_AUTHORITY`: `Passport Seva Kendra, Kolkata`
+- `PASSPORT_TYPE`: `ordinary`
+- `PASSPORT_DATE_OF_ISSUE`: `08/11/2019`
+- `PASSPORT_EXPIRY_DATE`: `07/11/2029`
+- `HOLDS_OTHER_VALID_PASSPORT`: `no`
+
+### Contact Information
+- `PERMANENT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `CONTACT_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `TELEPHONE_NUMBER`: `+919830XXXXXX`
+- `EMERGENCY_CONTACT_FULL_NAME`: `Meera Sharma`
+- `EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `EMERGENCY_CONTACT_TELEPHONE_NUMBER`: `+919831XXXXXX`
+- `EMERGENCY_CONTACT_RELATIONSHIP`: `Mother`
+
+### Occupation
+- `OCCUPATION`: `Software Engineer`
+- `OCCUPATION_INFO`: `Full-time employment`
+- `COMPANY_AGENCY_SCHOOL_NAME`: `Infosys Limited`
+- `POSITION_COURSE_OF_STUDY`: `Senior Software Engineer`
+- `COMPANY_AGENCY_SCHOOL_ADDRESS`: `Plot No. 44, Electronics City, Bengaluru, Karnataka 560100`
+- `COMPANY_AGENCY_SCHOOL_PHONE`: `+918067XXXXXX`
+
+### Trip Information
+- `PURPOSE_OF_ENTRY`: `tourism`
+- `INTENDED_DATE_OF_ENTRY`: `20/06/2026`
+- `INTENDED_LENGTH_OF_STAY`: `15`
+- `PHONE_NUMBER_IN_Vietnam`: ``
+- `RESIDENTIAL_ADDRESS_IN_Vietnam`: `152 Bui Vien Street, Pham Ngu Lao Ward`
+- `PROVINCE_CITY`: `Ho Chi Minh City`
+- `WARD_COMMUNE`: `Pham Ngu Lao`
+- `INTENDED_BORDER_GATE_OF_ENTRY`: `Tan Son Nhat International Airport`
+- `INTENDED_BORDER_GATE_OF_EXIT`: `Tan Son Nhat International Airport`
+- `COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE`: `true`
+- `HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam`: `no`
+- `VISITED_Vietnam_LAST_YEAR`: `no`
+- `HAS_RELATIVES_IN_Vietnam`: `no`
+
+### Accompanying Children
+- None
+
+### Trip Expenses & Insurance
+- `INTENDED_EXPENSES_USD`: `1200`
+- `DID_BUY_INSURANCE`: `yes`
+- `EXPENSE_COVERED_BY`: `self`
+
+### Form Footer
+- `CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS`: `true`
+- `CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED`: `true`
+
+Files available for upload (use the exact path when uploading):
+  - passport.jpg  →  /home/user/Downloads/passport.jpg
+  - photo.png  →  /home/user/Downloads/photo.png
+
+Document upload hints:
+- For a Photo document, select the in-page Photo document row/tab/card only if needed to reveal its file input; do not click a native file-picker button. Then upload /home/user/Downloads/photo.png to the revealed file input.
+- For a Passport document, select the in-page Passport document row/tab/card only if needed to reveal its file input; do not click a native file-picker button. Then upload /home/user/Downloads/passport.jpg to the revealed file input. If front and back are requested and separate inputs appear, use this same file for each requested side.
+
+Human handoff since/around the interruption:
+No human actions were recorded during the pause.
+
+Current active page: chrome://newtab/[0m
+2026-05-08 18:01:48,065 [httpx] INFO HTTP Request: GET https://pypi.org/pypi/browser-use/json "HTTP/1.1 200 OK"
+2026-05-08 18:01:48,088 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 --] INFO Starting a browser-use agent with version 0.12.6, with provider=google and model=gemini-2.5-flash
+2026-05-08 18:01:48,191 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:18:01:48 +0530] "GET /json/version HTTP/1.1" 200 551 "-" "browser-use/0.12.6"
+2026-05-08 18:01:48,192 [httpx] INFO HTTP Request: GET http://localhost:9121/json/version "HTTP/1.1 200 OK"
+2026-05-08 18:01:48,218 [cdp_use.client] INFO Connecting to ws://localhost:9121/devtools/browser/d734486d-7b9f-4dac-9290-5bf61b4c96d1 (max frame size: 200MB)
+2026-05-08 18:01:48,223 [relay] INFO Relaying /devtools/browser/d734486d-7b9f-4dac-9290-5bf61b4c96d1 → ws://localhost:9222/devtools/browser/d734486d-7b9f-4dac-9290-5bf61b4c96d1
+2026-05-08 18:01:48,462 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO   ▶️   [34mnavigate[0m: [35murl[0m: https://eta.gov.lk/slvisa/, [35mnew_tab[0m: False
+2026-05-08 18:01:57,582 [browser_use.BrowserSession🅑 9121 🅣 17] WARNING ⚠️ Page readiness timeout (8.0s, 9118ms) for https://eta.gov.lk/slvisa/
+2026-05-08 18:01:57,674 [browser_use.tools.service] INFO 🔗 Navigated to https://eta.gov.lk/slvisa/
+2026-05-08 18:01:57,759 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO 
+
+2026-05-08 18:01:57,760 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO 📍 Step 1:
+2026-05-08 18:01:57,878 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:02:03,639 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO   [32m👍 Eval: Successfully navigated to the initial URL. Verdict: Success[0m
+2026-05-08 18:02:03,639 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO   🧠 Memory: Currently on the landing page with an emergency alert popup. The next step is to close the popup.
+2026-05-08 18:02:03,639 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO   [34m🎯 Next goal: Dismiss the emergency alert popup by clicking the 'OK' button.[0m
+2026-05-08 18:02:03,657 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO   ▶️   [34mclick[0m: [35mindex[0m: 163
+2026-05-08 18:02:04,444 [browser_use.tools.service] INFO 🖱️ Clicked button "OK"
+2026-05-08 18:02:04,642 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO 
+
+2026-05-08 18:02:04,642 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO 📍 Step 2:
+2026-05-08 18:02:04,662 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+[launch:test] Pausing browser-use agent before replay
+2026-05-08 18:02:05,808 [relay] INFO Mode switched to: human
+[launch:test] Stopping workflow recording
+[launch:test] agent system: Agent paused. Human control is active.
+2026-05-08 18:02:06,329 [relay] INFO Recorded 2 browser-use actions for workflow capture
+2026-05-08 18:02:06,334 [relay] INFO Workflow recording stopped: wf_20260508_180145_4159 (0 steps)
+[launch:test] workflow status: loaded
+2026-05-08 18:02:06,335 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:18:02:06 +0530] "POST /workflow/save HTTP/1.1" 200 863 "-" "Python/3.12 aiohttp/3.13.3"
+[launch:test] Saved generated workflow: /home/user/autowser_2/workflows/session-b08bbfb3cfd3_1778243526.json
+[launch:test] Starting workflow replay
+2026-05-08 18:02:06,336 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO ⏹️ Agent stopping
+2026-05-08 18:02:06,387 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO 
+2026-05-08 18:02:06,387 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO Did the Agent not work as expected? Let us fix this!
+2026-05-08 18:02:06,387 [browser_use.Agent🅰 6026 ⇢ 🅑 6439 🅣 17] INFO    Open a short issue on GitHub: https://github.com/browser-use/browser-use/issues
+2026-05-08 18:02:09,394 [browser_use.BrowserSession🅑 9121 🅣 17] INFO 📢 on_BrowserStopEvent - Calling reset() (force=True, keep_alive=None)
+2026-05-08 18:02:09,394 [browser_use.BrowserSession🅑 9121 🅣 [91m--[0m] INFO [SessionManager] Cleared all owned data (targets, sessions, mappings)
+2026-05-08 18:02:11,229 [cdp_use.client] WARNING ⚠️ PING not answered by browser... (>3s and no PONG received)
+2026-05-08 18:02:19,396 [browser_use.BrowserSession🅑 9121 🅣 [91m--[0m] INFO ✅ Browser session reset complete
+2026-05-08 18:02:19,407 [browser_use.BrowserSession🅑 9121 🅣 [91m--[0m] INFO ✅ Browser session reset complete
+[launch:test] agent system: Agent task cancelled.
+2026-05-08 18:02:19,587 [relay] INFO Mode switched to: browser_use
+2026-05-08 18:02:19,595 [relay] ERROR Cannot connect to Chromium WS ws://localhost:9222/devtools/browser/d734486d-7b9f-4dac-9290-5bf61b4c96d1: Cannot write to closing transport
+2026-05-08 18:02:19,595 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:18:01:48 +0530] "GET /devtools/browser/d734486d-7b9f-4dac-9290-5bf61b4c96d1 HTTP/1.1" 101 0 "-" "browser-use/0.12.6"
+[launch:test] workflow status: replaying
+[launch:test] workflow status: complete
+[launch:test] Replay completed without browser-use recovery
+2026-05-08 18:02:19,869 [relay] INFO Frontend client disconnected (0 remaining)
+2026-05-08 18:02:19,869 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:18:01:45 +0530] "GET /ws HTTP/1.1" 101 0 "-" "Python/3.12 aiohttp/3.13.3"
+2026-05-08 18:02:19,874 [relay] INFO Session report saved to /home/user/autowser_2/reports/b08bbfb3cfd3_2026-05-08_18-01-47
+[launch] Test mode complete.
+
+[launch] Shutting down…
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: write EPIPE
+    at WriteWrap.onWriteComplete [as oncomplete] (node:internal/stream_base_commons:87:19)
+Emitted 'error' event on Socket instance at:
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
+
+Node.js v24.13.0
+[launch] Done.

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Secrets / credentials
+.env
+*.env
+
+# Large databases / session files
+sessions.sqlite3
+sessions.db
+events.db
+*.sqlite3
+*.db
+
+# Logs (very large)
+logs/
+relay.log
+chromium.log
+user_app.log
+
+# Generated reports (8+ GB)
+reports/
+
+# Uploaded personal files
+uploads/
+
+# Workflow recordings with session IDs (user can add their own)
+# workflows/   <-- keep workflows, they are the recorded automation steps
+
+# Image artifacts
+image.png
+
+# OS
+.DS_Store
+Thumbs.db

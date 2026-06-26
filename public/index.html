@@ -1,0 +1,1762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Autowser</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #111;
+      color: #ddd;
+      font-family: system-ui, -apple-system, sans-serif;
+      height: 100vh;
+      display: grid;
+      grid-template-rows: 42px 1fr;
+      overflow: hidden;
+    }
+
+    /* ── Toolbar ── */
+    #toolbar {
+      background: #181818;
+      border-bottom: 1px solid #252525;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 12px;
+      flex-shrink: 0;
+    }
+    .mode-btn {
+      padding: 4px 14px;
+      border-radius: 4px;
+      border: 1px solid #383838;
+      background: #222;
+      color: #888;
+      cursor: pointer;
+      font-size: 12px;
+      transition: background 0.12s, color 0.12s, border-color 0.12s;
+    }
+    .mode-btn:hover { border-color: #555; color: #ccc; }
+    .mode-btn.active-human { background: #1b3a28; border-color: #2e6b43; color: #5ec87a; }
+    .mode-btn.active-ai    { background: #1b2a3a; border-color: #2e4a7a; color: #5e90c8; }
+    .mode-btn.active-advanced { background: #332d18; border-color: #695a26; color: #d0b85b; }
+    .mode-btn.active-smart { background: #2a1b3a; border-color: #6a3ab0; color: #b87ae8; }
+    #smartFillBanner { display:none; background:#1e1428; border-bottom:1px solid #3d2060; padding:5px 12px; font-size:11px; color:#b87ae8; gap:8px; align-items:center; }
+    #smartFillBanner.visible { display:flex; }
+    #smartFillStateLabel { flex:1; }
+    #btnSmartFillCancel { background:none; border:1px solid #5a3090; border-radius:4px; color:#b87ae8; font-size:10px; padding:2px 8px; cursor:pointer; }
+    .chat-msg.smart_fill { color: #c09af0; border-left: 2px solid #6a3ab0; padding-left: 8px; white-space: pre-wrap; }
+
+    #tbSep, #tbSep2 { width: 1px; height: 18px; background: #2a2a2a; margin: 0 2px; }
+    #statusDot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: #444; flex-shrink: 0; transition: background 0.2s;
+    }
+    #statusDot.connected    { background: #4caf50; }
+    #statusDot.disconnected { background: #e05050; }
+    #statusText { font-size: 11px; color: #555; white-space: nowrap; }
+    #sessionText { font-size: 11px; color: #666; white-space: nowrap; margin-left: auto; }
+
+    :root {
+      --left-panel-width: 50%;
+      --screen-section-height: 50%;
+      --splitter-size: 7px;
+    }
+
+    /* ── Main grid: resizable left + right stack ── */
+    #main {
+      display: grid;
+      grid-template-columns: minmax(260px, var(--left-panel-width)) var(--splitter-size) minmax(320px, 1fr);
+      overflow: hidden;
+      min-height: 0;
+    }
+
+    /* ── Left panel — browser-use ── */
+    #leftPanel {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    #leftHeader {
+      padding: 6px 12px;
+      font-size: 10px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #444;
+      border-bottom: 1px solid #1c1c1c;
+      flex-shrink: 0;
+    }
+    #chatMessages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 0;
+    }
+    .chat-msg {
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      line-height: 1.5;
+      max-width: 88%;
+      word-break: break-word;
+    }
+    .chat-msg.user   { background: #1b3455; align-self: flex-end; }
+    .chat-msg.agent  { background: #1c2b1c; align-self: flex-start; }
+    .chat-msg.system { background: #1e1e1e; align-self: flex-start; color: #555; font-size: 11px; }
+    #advancedPanel {
+      display: none;
+      flex-shrink: 0;
+      border-bottom: 1px solid #1c1c1c;
+      background: #141414;
+      max-height: 46vh;
+      overflow: hidden;
+      padding: 8px 10px;
+    }
+    #advancedPanel.open { display: block; }
+    .advanced-tabs {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 8px;
+      overflow-x: auto;
+    }
+    .advanced-tab.active-advanced {
+      background: #332d18;
+      border-color: #695a26;
+      color: #d0b85b;
+    }
+    .advanced-section {
+      display: none;
+      max-height: calc(46vh - 48px);
+      overflow: auto;
+    }
+    .advanced-section.active { display: block; }
+    .advanced-title {
+      color: #777;
+      font-size: 10px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .advanced-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .advanced-row label {
+      color: #777;
+      font-size: 11px;
+      min-width: 76px;
+    }
+    .advanced-row input[type="text"],
+    .advanced-row input[type="number"],
+    #systemPromptEditor,
+    #workflowJsonView {
+      width: 100%;
+      background: #101010;
+      border: 1px solid #303030;
+      border-radius: 4px;
+      color: #cfcfcf;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      outline: none;
+    }
+    .advanced-row input[type="text"],
+    .advanced-row input[type="number"] { padding: 4px 6px; }
+    .provider-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      width: 100%;
+    }
+    .provider-options label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      padding: 5px 8px;
+      background: #101010;
+      border: 1px solid #303030;
+      border-radius: 4px;
+      color: #aaa;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .provider-options input {
+      accent-color: #d0b85b;
+      flex-shrink: 0;
+    }
+    #systemPromptEditor,
+    #workflowJsonView {
+      min-height: 110px;
+      resize: vertical;
+      padding: 6px;
+      line-height: 1.35;
+    }
+    #workflowJsonView { min-height: 140px; }
+    .workflow-json-toggle {
+      margin-top: 6px;
+      color: #777;
+      font-size: 11px;
+    }
+    .workflow-json-toggle summary {
+      cursor: pointer;
+      user-select: none;
+      margin-bottom: 5px;
+    }
+    .advanced-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .workflow-controls {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    #workflowSkipCount {
+      color: #666;
+      font-size: 11px;
+      margin-left: 2px;
+    }
+    .workflow-feed {
+      background: #0f0f0f;
+      border: 1px solid #242424;
+      border-radius: 4px;
+      height: 220px;
+      overflow: auto;
+      padding: 2px 0;
+      font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+    }
+    .workflow-line {
+      display: grid;
+      grid-template-columns: 24px 48px 1fr;
+      gap: 6px;
+      padding: 2px 8px;
+      color: #aaa;
+      font-size: 10px;
+      line-height: 1.45;
+      word-break: break-word;
+      align-items: start;
+    }
+    .workflow-line.current {
+      background: #111a24;
+      color: #d5e6ff;
+    }
+    .workflow-line.skipped {
+      color: #686868;
+      background: #121212;
+    }
+    .workflow-line.meta { color: #666; }
+    .workflow-line input[type="checkbox"] {
+      width: 13px;
+      height: 13px;
+      margin-top: 1px;
+      accent-color: #d0b85b;
+    }
+    .workflow-line .workflow-step-num { color: #666; }
+    .workflow-line .workflow-step-detail { color: #555; font-size: 9px; margin-top: 1px; white-space: pre-wrap; }
+    .workflow-line .workflow-step-detail { color: #555; font-size: 9px; margin-top: 1px; white-space: pre-wrap; }
+    .trace-line {
+      color: #777;
+      font-size: 11px;
+      line-height: 1.35;
+      margin-top: 4px;
+      word-break: break-word;
+    }
+    #fileChips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 6px 10px 0;
+      flex-shrink: 0;
+    }
+    .file-chip {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: #1a2a1a;
+      border: 1px solid #2d4d2d;
+      border-radius: 4px;
+      padding: 2px 6px 2px 8px;
+      font-size: 11px;
+      color: #6ab86a;
+      max-width: 180px;
+    }
+    .file-chip span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .file-chip button {
+      background: none;
+      border: none;
+      color: #555;
+      cursor: pointer;
+      font-size: 13px;
+      padding: 0;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .file-chip button:hover { color: #aaa; }
+    #chatInputRow {
+      display: flex;
+      gap: 6px;
+      padding: 8px 10px;
+      border-top: 1px solid #1c1c1c;
+      flex-shrink: 0;
+    }
+    #btnAttach {
+      padding: 6px 9px;
+      background: #1a2a1a;
+      border: 1px solid #2d4d2d;
+      border-radius: 6px;
+      color: #6ab86a;
+      cursor: pointer;
+      font-size: 15px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    #btnAttach:hover { background: #1e3a1e; }
+    #chatInput {
+      flex: 1;
+      background: #1a1a1a;
+      border: 1px solid #303030;
+      border-radius: 6px;
+      color: #ddd;
+      padding: 6px 10px;
+      font-size: 13px;
+      outline: none;
+    }
+    #chatInput:focus { border-color: #3a6aaa; }
+    #chatSend {
+      padding: 6px 14px;
+      background: #1b3355;
+      border: 1px solid #2a548a;
+      border-radius: 6px;
+      color: #6aa0d8;
+      cursor: pointer;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    #chatSend:hover { background: #1e3e6a; }
+
+    /* ── Right panel ── */
+    #rightPanel {
+      display: flex;
+      flex-direction: column;
+      background: #0d0d0d;
+      min-height: 0;
+    }
+
+    .splitter {
+      position: relative;
+      z-index: 5;
+      flex-shrink: 0;
+      background: #151515;
+      touch-action: none;
+      user-select: none;
+    }
+    .splitter::before {
+      content: "";
+      position: absolute;
+      background: #303030;
+      transition: background 0.12s;
+    }
+    .splitter:hover::before,
+    .splitter.dragging::before {
+      background: #4f87c9;
+    }
+    #mainSplitter {
+      cursor: col-resize;
+      border-left: 1px solid #202020;
+      border-right: 1px solid #202020;
+    }
+    #mainSplitter::before {
+      top: 50%;
+      left: 50%;
+      width: 1px;
+      height: 44px;
+      transform: translate(-50%, -50%);
+    }
+    #rightSplitter {
+      height: var(--splitter-size);
+      cursor: row-resize;
+      border-top: 1px solid #202020;
+      border-bottom: 1px solid #202020;
+    }
+    #rightSplitter::before {
+      top: 50%;
+      left: 50%;
+      width: 44px;
+      height: 1px;
+      transform: translate(-50%, -50%);
+    }
+    body.resizing {
+      cursor: col-resize;
+      user-select: none;
+    }
+    body.resizing-vertical {
+      cursor: row-resize;
+      user-select: none;
+    }
+    body.resizing #inputOverlay,
+    body.resizing-vertical #inputOverlay {
+      pointer-events: none;
+    }
+
+    /* Screen section */
+    #screenSection {
+      flex: 0 0 var(--screen-section-height);
+      display: flex;
+      flex-direction: column;
+      min-height: 180px;
+    }
+    #screenHeader {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 6px;
+      background: #131313;
+      border-bottom: 1px solid #1c1c1c;
+      flex-shrink: 0;
+    }
+    #urlBar {
+      flex: 1;
+      background: #1a1a1a;
+      border: 1px solid #2e2e2e;
+      border-radius: 10px;
+      color: #ccc;
+      padding: 3px 8px;
+      font-size: 11px;
+      outline: none;
+      min-width: 0;
+    }
+    #urlBar:focus { border-color: #3a6aaa; }
+    #canvasWrapper {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 0;
+    }
+    #screen { display: block; image-rendering: pixelated; }
+    #inputOverlay {
+      position: absolute;
+      outline: none;
+      cursor: crosshair;
+    }
+    #inputOverlay.paused {
+      pointer-events: none;
+      cursor: default;
+    }
+    .selector-highlight {
+      position: absolute;
+      border: 2px solid #f3c84d;
+      background: rgba(243, 200, 77, 0.14);
+      pointer-events: none;
+      box-shadow: 0 0 0 1px rgba(0,0,0,.55);
+    }
+    .selector-highlight::after {
+      content: attr(data-label);
+      position: absolute;
+      left: 0;
+      top: -20px;
+      max-width: 260px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      background: #111;
+      color: #f3c84d;
+      border: 1px solid #5e4c18;
+      border-radius: 4px;
+      padding: 2px 5px;
+      font-size: 10px;
+    }
+
+    #logsSection {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 120px;
+    }
+    #logsHeader {
+      padding: 3px 8px;
+      font-size: 10px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #383838;
+      border-bottom: 1px solid #181818;
+      flex-shrink: 0;
+    }
+    #logMessages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 2px 0;
+      min-height: 0;
+    }
+    .log-line {
+      padding: 1px 8px;
+      font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+      font-size: 10px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+    .log-line.INFO    { color: #6a9a6a; }
+    .log-line.WARNING { color: #c8a050; }
+    .log-line.ERROR   { color: #c05050; }
+    .log-line.DEBUG   { color: #6a6a7a; }
+  </style>
+</head>
+<body>
+
+<header id="toolbar">
+  <button id="btnHuman" class="mode-btn active-human">Human Control</button>
+  <button id="btnAI"    class="mode-btn">Browser-Use</button>
+  <button id="btnNewSession" class="mode-btn">New Session</button>
+  <div id="tbSep"></div>
+  <button id="btnSmartFill" class="mode-btn">Smart Fill</button>
+  <button id="btnRecord" class="mode-btn">Record</button>
+  <button id="btnReplay" class="mode-btn" disabled>Replay</button>
+  <button id="btnDownload" class="mode-btn" disabled>Download</button>
+  <button id="btnUploadWf" class="mode-btn">Upload Workflow</button>
+  <button id="btnDeploy" class="mode-btn" disabled>Deploy as template</button>
+  <button id="btnAdvanced" class="mode-btn">Advanced</button>
+  <input id="workflowFile" type="file" accept=".json,application/json" style="display:none">
+  <input id="appIdLookup" placeholder="Open application_id…" style="background:#1a1a1a;border:1px solid #2e2e2e;border-radius:6px;color:#ccc;padding:3px 8px;font-size:11px;width:230px;outline:none">
+  <button id="btnLookupApp" class="mode-btn">Open</button>
+  <button id="btnListApps" class="mode-btn">All applications</button>
+  <div id="tbSep2"></div>
+  <div id="statusDot" class="disconnected"></div>
+  <span id="statusText">Disconnected</span>
+  <span id="sessionText"></span>
+  <span id="appIdText" style="font-size:11px;color:#666;white-space:nowrap;margin-left:8px"></span>
+</header>
+
+<div id="smartFillBanner">
+  <span id="smartFillStateLabel">Smart Fill</span>
+  <button id="btnSmartFillCancel">Cancel</button>
+</div>
+
+<dialog id="appsDialog" style="background:#181818;color:#ddd;border:1px solid #333;border-radius:8px;padding:18px;min-width:640px;max-width:90vw;max-height:80vh;font-family:inherit">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+    <div style="font-size:13px;color:#aaa;flex:1">Submitted applications (from user_app)</div>
+    <button id="appsRefresh" class="mode-btn">Refresh</button>
+    <button id="appsClose" class="mode-btn">Close</button>
+  </div>
+  <div id="appsListContent" style="max-height:60vh;overflow:auto"></div>
+</dialog>
+
+<dialog id="deployDialog" style="background:#181818;color:#ddd;border:1px solid #333;border-radius:8px;padding:18px;min-width:340px;font-family:inherit">
+  <form method="dialog" id="deployForm" style="display:flex;flex-direction:column;gap:10px">
+    <div style="font-size:13px;color:#aaa">Deploy the loaded workflow as the active template for a country.</div>
+    <label style="display:flex;flex-direction:column;gap:6px;font-size:12px;color:#888">
+      Country
+      <input id="deployCountry" type="text" required pattern="[A-Za-z][A-Za-z0-9_\-]*" placeholder="e.g. vietnam, srilanka"
+             style="background:#1a1a1a;border:1px solid #2e2e2e;border-radius:6px;color:#ddd;padding:6px 10px;font-size:13px;outline:none"
+             autofocus>
+    </label>
+    <div id="deployExisting" style="font-size:11px;color:#666"></div>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:6px">
+      <button type="button" id="deployCancel" class="mode-btn">Cancel</button>
+      <button type="submit" id="deployConfirm" class="mode-btn" style="background:#1b3a28;border-color:#2e6b43;color:#5ec87a">Deploy</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="main">
+
+  <!-- Left: browser-use chat interface -->
+  <div id="leftPanel">
+    <div id="leftHeader">Browser-Use Agent</div>
+    <div id="advancedPanel">
+      <div class="advanced-tabs">
+        <button class="mode-btn advanced-tab active-advanced" data-panel="run">Run</button>
+        <button class="mode-btn advanced-tab" data-panel="workflow">Workflow</button>
+        <button class="mode-btn advanced-tab" data-panel="llm">LLM</button>
+        <button class="mode-btn advanced-tab" data-panel="timing">Timing</button>
+        <button class="mode-btn advanced-tab" data-panel="prompt">Prompt</button>
+      </div>
+      <div id="advancedRun" class="advanced-section active">
+        <div class="advanced-title">Run Control</div>
+        <div class="advanced-actions">
+          <button id="btnPauseAgent" class="mode-btn">Pause Agent</button>
+          <button id="btnResumeAgent" class="mode-btn">Resume Agent</button>
+          <button id="btnPauseWorkflow" class="mode-btn">Pause Workflow</button>
+          <button id="btnStepWorkflow" class="mode-btn">Step Workflow</button>
+          <label class="advanced-row" style="margin:0">
+            <input id="chkHighlightSelectors" type="checkbox">
+            <span>Highlight matched selectors</span>
+          </label>
+        </div>
+        <div id="latestTrace" class="trace-line"></div>
+      </div>
+      <div id="advancedWorkflow" class="advanced-section">
+        <div class="advanced-title">Generated Workflow</div>
+        <div class="workflow-controls">
+          <button id="btnWorkflowSelectAll" class="mode-btn" title="Select all steps to skip during replay">Select All</button>
+          <button id="btnWorkflowDeselectAll" class="mode-btn" title="Clear all skipped steps">Deselect All</button>
+          <span id="workflowSkipCount">0 skipped</span>
+        </div>
+        <div id="workflowFeed" class="workflow-feed"></div>
+        <details class="workflow-json-toggle">
+          <summary>JSON</summary>
+          <textarea id="workflowJsonView" spellcheck="false" readonly></textarea>
+        </details>
+      </div>
+      <div id="advancedLlm" class="advanced-section">
+        <div class="advanced-title">LLM Settings</div>
+        <div class="advanced-row">
+          <label>Provider</label>
+          <div class="provider-options" role="radiogroup" aria-label="LLM provider">
+            <label><input type="radio" name="llmProvider" value="gemini" checked>Gemini</label>
+            <label><input type="radio" name="llmProvider" value="local">Local BU30B</label>
+          </div>
+        </div>
+        <div class="advanced-row"><label>Models</label><input id="llmModels" type="text" spellcheck="false"></div>
+        <div class="advanced-row"><label>Max steps</label><input id="llmMaxSteps" type="number" min="1" max="500"></div>
+        <button id="btnSaveLlmSettings" class="mode-btn">Save LLM Settings</button>
+      </div>
+      <div id="advancedTiming" class="advanced-section">
+        <div class="advanced-title">Timing</div>
+        <div class="advanced-row"><label>Page wait (ms)</label><input id="timingPageWait" type="number" min="1000" max="120000" step="500"></div>
+        <div class="advanced-row"><label>Browser wait (ms)</label><input id="timingBrowserWait" type="number" min="1000" max="240000" step="500"></div>
+        <div class="advanced-row"><label>Click timeout (ms)</label><input id="timingClickTimeout" type="number" min="500" max="30000" step="500"></div>
+        <button id="btnSaveTimingSettings" class="mode-btn">Save Timing</button>
+      </div>
+      <div id="advancedPrompt" class="advanced-section">
+        <div class="advanced-title">System Prompt</div>
+        <textarea id="systemPromptEditor" spellcheck="false"></textarea>
+        <button id="btnSaveSystemPrompt" class="mode-btn">Save System Prompt</button>
+      </div>
+    </div>
+    <div id="chatMessages">
+      <div class="chat-msg system">Connect a browser-use agent to port 9121. Use the buttons above to switch control.</div>
+    </div>
+    <div id="fileChips"></div>
+    <div id="chatInputRow">
+      <input id="fileInput" type="file" multiple accept="image/*,application/pdf" style="display:none">
+      <button id="btnAttach" title="Attach files (hold Ctrl/Cmd to select multiple)">📎</button>
+      <input id="chatInput" type="text" placeholder="Send instruction to agent…" autocomplete="off">
+      <button id="chatSend">Send</button>
+    </div>
+  </div>
+
+  <div id="mainSplitter" class="splitter" role="separator" aria-label="Resize chat and browser panels" aria-orientation="vertical" tabindex="0"></div>
+
+  <!-- Right: screen (top) + logs (bottom) -->
+  <div id="rightPanel">
+
+    <div id="screenSection">
+      <div id="screenHeader">
+        <input id="urlBar" type="text" placeholder="URL…" autocomplete="off" spellcheck="false">
+      </div>
+      <div id="canvasWrapper">
+        <canvas id="screen"></canvas>
+        <div id="inputOverlay" tabindex="0"></div>
+      </div>
+    </div>
+
+    <div id="rightSplitter" class="splitter" role="separator" aria-label="Resize browser and logs panels" aria-orientation="horizontal" tabindex="0"></div>
+
+    <div id="logsSection">
+      <div id="logsHeader">Relay Logs</div>
+      <div id="logMessages"></div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+"use strict";
+
+// ── Elements ──────────────────────────────────────────────────────────────────
+const canvas       = document.getElementById("screen");
+const ctx          = canvas.getContext("2d");
+const overlay      = document.getElementById("inputOverlay");
+const urlBar       = document.getElementById("urlBar");
+const statusDot    = document.getElementById("statusDot");
+const statusText   = document.getElementById("statusText");
+const wrapper      = document.getElementById("canvasWrapper");
+const logMessages  = document.getElementById("logMessages");
+const btnHuman     = document.getElementById("btnHuman");
+const btnAI        = document.getElementById("btnAI");
+const btnNewSession = document.getElementById("btnNewSession");
+const btnRecord    = document.getElementById("btnRecord");
+const btnReplay    = document.getElementById("btnReplay");
+const btnDownload  = document.getElementById("btnDownload");
+const btnUploadWf  = document.getElementById("btnUploadWf");
+const btnDeploy    = document.getElementById("btnDeploy");
+const btnLookupApp = document.getElementById("btnLookupApp");
+const btnListApps  = document.getElementById("btnListApps");
+const appIdLookup  = document.getElementById("appIdLookup");
+const appIdText    = document.getElementById("appIdText");
+const btnAdvanced  = document.getElementById("btnAdvanced");
+const workflowFile = document.getElementById("workflowFile");
+const chatMessages = document.getElementById("chatMessages");
+const chatInput    = document.getElementById("chatInput");
+const chatSend     = document.getElementById("chatSend");
+const sessionText  = document.getElementById("sessionText");
+const fileChips    = document.getElementById("fileChips");
+const fileInput    = document.getElementById("fileInput");
+const btnAttach    = document.getElementById("btnAttach");
+const btnSmartFill = document.getElementById("btnSmartFill");
+const smartFillBanner = document.getElementById("smartFillBanner");
+const smartFillStateLabel = document.getElementById("smartFillStateLabel");
+const btnSmartFillCancel = document.getElementById("btnSmartFillCancel");
+const main         = document.getElementById("main");
+const rightPanel   = document.getElementById("rightPanel");
+const mainSplitter = document.getElementById("mainSplitter");
+const rightSplitter = document.getElementById("rightSplitter");
+const advancedPanel = document.getElementById("advancedPanel");
+const btnPauseAgent = document.getElementById("btnPauseAgent");
+const btnResumeAgent = document.getElementById("btnResumeAgent");
+const btnPauseWorkflow = document.getElementById("btnPauseWorkflow");
+const btnStepWorkflow = document.getElementById("btnStepWorkflow");
+const chkHighlightSelectors = document.getElementById("chkHighlightSelectors");
+const latestTrace = document.getElementById("latestTrace");
+const llmProviderInputs = Array.from(document.querySelectorAll("input[name='llmProvider']"));
+const llmModels = document.getElementById("llmModels");
+const llmMaxSteps = document.getElementById("llmMaxSteps");
+const btnSaveLlmSettings = document.getElementById("btnSaveLlmSettings");
+const timingPageWait = document.getElementById("timingPageWait");
+const timingBrowserWait = document.getElementById("timingBrowserWait");
+const timingClickTimeout = document.getElementById("timingClickTimeout");
+const btnSaveTimingSettings = document.getElementById("btnSaveTimingSettings");
+const systemPromptEditor = document.getElementById("systemPromptEditor");
+const btnSaveSystemPrompt = document.getElementById("btnSaveSystemPrompt");
+const advancedTabs = Array.from(document.querySelectorAll(".advanced-tab"));
+const advancedSections = {
+  run: document.getElementById("advancedRun"),
+  workflow: document.getElementById("advancedWorkflow"),
+  llm: document.getElementById("advancedLlm"),
+  timing: document.getElementById("advancedTiming"),
+  prompt: document.getElementById("advancedPrompt"),
+};
+// ── Smart Fill state ──────────────────────────────────────────────────────────
+let smartFillState = "idle";  // mirrors backend _smart_fill_state
+
+function applySmartFillState(state) {
+  smartFillState = state;
+  const active = state !== "idle" && state !== "done" && state !== "failed";
+  btnSmartFill.classList.toggle("active-smart", active);
+  smartFillBanner.classList.toggle("visible", active);
+
+  const labels = {
+    exploring: "🔍 Exploring form…",
+    waiting_for_data: "💬 Waiting for your information",
+    collecting: "⚙️ Processing your input…",
+    generating: "✍️ Generating prompt…",
+    running: "🤖 Filling form…",
+    done: "✅ Done",
+    failed: "❌ Failed",
+  };
+  smartFillStateLabel.textContent = labels[state] || "Smart Fill";
+
+  // Adjust chat input placeholder
+  if (state === "waiting_for_data") {
+    chatInput.placeholder = "Provide the required values (or attach a document)…";
+  } else {
+    chatInput.placeholder = "Send instruction to agent…";
+  }
+}
+
+function handleSmartFillStatus(msg) {
+  applySmartFillState(msg.state);
+  if (msg.message) {
+    appendChat("smart_fill", msg.message);
+  }
+}
+
+btnSmartFill.addEventListener("click", () => {
+  if (smartFillState !== "idle" && smartFillState !== "done" && smartFillState !== "failed") {
+    // Already running — show banner, do nothing
+    return;
+  }
+  // Highlight the button immediately to show it is selected/pending input
+  btnSmartFill.classList.add("active-smart");
+  const hint = "Paste the URL and describe what you want to fill:\ne.g. https://eta.gov.lk — fill tourist individual ETA application\n\n📎 You can attach passport/photo images — hold Ctrl (Windows) or Cmd (Mac) to select multiple files at once.";
+  appendChat("system", hint);
+  chatInput.placeholder = "URL + task description…";
+  chatInput.focus();
+  // Mark that next send is a smart_fill_start
+  chatInput.dataset.smartFillPending = "start";
+});
+
+btnSmartFillCancel.addEventListener("click", () => {
+  send({ type: "smart_fill_cancel" });
+  applySmartFillState("idle");
+});
+
+const workflowFeed = document.getElementById("workflowFeed");
+const workflowJsonView = document.getElementById("workflowJsonView");
+const btnWorkflowSelectAll = document.getElementById("btnWorkflowSelectAll");
+const btnWorkflowDeselectAll = document.getElementById("btnWorkflowDeselectAll");
+const workflowSkipCount = document.getElementById("workflowSkipCount");
+
+// ── State ─────────────────────────────────────────────────────────────────────
+let ws               = null;
+let currentMode      = "human";
+let chromeW          = 1280;
+let chromeH          = 720;
+let frameQueued      = false;
+let pendingFrame     = null;
+let mouseButtonsHeld = 0;
+let workflowLoaded   = false;
+let workflowRecording = false;
+let replayState      = "idle";
+let latestWorkflow   = null;
+let currentWorkflowStepId = null;
+let renderedWorkflowKeys = new Set();
+let skippedWorkflowStepIds = new Set();
+const img            = new Image();
+
+// ── Resizable panes ───────────────────────────────────────────────────────────
+const MIN_LEFT_PX = 260;
+const MIN_RIGHT_PX = 320;
+const MIN_SCREEN_PX = 180;
+const MIN_LOGS_PX = 120;
+const savedLeftWidth = localStorage.getItem("autowser.leftPanelWidth");
+const savedScreenHeight = localStorage.getItem("autowser.screenSectionHeight");
+
+if (savedLeftWidth) document.documentElement.style.setProperty("--left-panel-width", savedLeftWidth);
+if (savedScreenHeight) document.documentElement.style.setProperty("--screen-section-height", savedScreenHeight);
+
+function clamp(value, min, max) {
+  return Math.min(Math.max(value, min), max);
+}
+
+function scheduleCanvasResize() {
+  requestAnimationFrame(resizeCanvas);
+}
+
+function setLeftPanelWidth(clientX) {
+  const rect = main.getBoundingClientRect();
+  const splitterWidth = mainSplitter.offsetWidth || 0;
+  const maxLeft = Math.max(MIN_LEFT_PX, rect.width - splitterWidth - MIN_RIGHT_PX);
+  const left = clamp(clientX - rect.left, MIN_LEFT_PX, maxLeft);
+  const width = left + "px";
+  document.documentElement.style.setProperty("--left-panel-width", width);
+  localStorage.setItem("autowser.leftPanelWidth", width);
+  scheduleCanvasResize();
+}
+
+function setScreenSectionHeight(clientY) {
+  const rect = rightPanel.getBoundingClientRect();
+  const splitterHeight = rightSplitter.offsetHeight || 0;
+  const maxTop = Math.max(MIN_SCREEN_PX, rect.height - splitterHeight - MIN_LOGS_PX);
+  const top = clamp(clientY - rect.top, MIN_SCREEN_PX, maxTop);
+  const height = top + "px";
+  document.documentElement.style.setProperty("--screen-section-height", height);
+  localStorage.setItem("autowser.screenSectionHeight", height);
+  scheduleCanvasResize();
+}
+
+function beginPaneResize(e, orientation) {
+  if (e.button !== undefined && e.button !== 0) return;
+  e.preventDefault();
+  const splitter = orientation === "horizontal" ? mainSplitter : rightSplitter;
+  const bodyClass = orientation === "horizontal" ? "resizing" : "resizing-vertical";
+  splitter.classList.add("dragging");
+  document.body.classList.add(bodyClass);
+  splitter.setPointerCapture?.(e.pointerId);
+
+  const move = event => {
+    if (orientation === "horizontal") setLeftPanelWidth(event.clientX);
+    else setScreenSectionHeight(event.clientY);
+  };
+  const stop = () => {
+    splitter.classList.remove("dragging");
+    document.body.classList.remove(bodyClass);
+    window.removeEventListener("pointermove", move);
+    window.removeEventListener("pointerup", stop);
+    window.removeEventListener("pointercancel", stop);
+    resizeCanvas();
+  };
+
+  move(e);
+  window.addEventListener("pointermove", move);
+  window.addEventListener("pointerup", stop);
+  window.addEventListener("pointercancel", stop);
+}
+
+function resizePaneFromKeyboard(e, orientation) {
+  const horizontal = orientation === "horizontal";
+  const negativeKey = horizontal ? "ArrowLeft" : "ArrowUp";
+  const positiveKey = horizontal ? "ArrowRight" : "ArrowDown";
+  if (e.key !== negativeKey && e.key !== positiveKey) return;
+  e.preventDefault();
+  const step = e.shiftKey ? 40 : 16;
+  if (horizontal) {
+    const current = main.getBoundingClientRect().left + document.getElementById("leftPanel").getBoundingClientRect().width;
+    setLeftPanelWidth(current + (e.key === positiveKey ? step : -step));
+  } else {
+    const current = rightPanel.getBoundingClientRect().top + document.getElementById("screenSection").getBoundingClientRect().height;
+    setScreenSectionHeight(current + (e.key === positiveKey ? step : -step));
+  }
+}
+
+mainSplitter.addEventListener("pointerdown", e => beginPaneResize(e, "horizontal"));
+rightSplitter.addEventListener("pointerdown", e => beginPaneResize(e, "vertical"));
+mainSplitter.addEventListener("keydown", e => resizePaneFromKeyboard(e, "horizontal"));
+rightSplitter.addEventListener("keydown", e => resizePaneFromKeyboard(e, "vertical"));
+
+// ── Status ────────────────────────────────────────────────────────────────────
+function setStatus(label, cls) {
+  statusText.textContent = label;
+  statusDot.className = cls;
+}
+
+// ── Mode ──────────────────────────────────────────────────────────────────────
+function applyMode(mode) {
+  currentMode = mode;
+  btnHuman.className = "mode-btn" + (mode === "human"        ? " active-human" : "");
+  btnAI.className    = "mode-btn" + (mode === "browser_use"  ? " active-ai"    : "");
+  overlay.classList.toggle("paused", mode !== "human");
+}
+
+btnHuman.addEventListener("click", () => send({ type: "mode_switch", mode: "human" }));
+btnAI.addEventListener("click",    () => send({ type: "mode_switch", mode: "browser_use" }));
+btnNewSession.addEventListener("click", () => send({ type: "new_session" }));
+
+function updateWorkflowButtons() {
+  btnRecord.disabled = replayState !== "idle";
+  btnRecord.textContent = workflowRecording ? "Stop Record" : "Record";
+  btnReplay.disabled = (!workflowLoaded && replayState === "idle") || workflowRecording;
+  btnDownload.disabled = !workflowLoaded || workflowRecording || replayState !== "idle";
+  btnDeploy.disabled = !workflowLoaded || workflowRecording || replayState !== "idle";
+  btnUploadWf.disabled = workflowRecording || replayState !== "idle";
+  btnPauseWorkflow.disabled = replayState !== "running";
+  btnStepWorkflow.disabled = replayState !== "paused" && replayState !== "waiting";
+  btnWorkflowSelectAll.disabled = !latestWorkflow || workflowRecording || replayState === "running";
+  btnWorkflowDeselectAll.disabled = !latestWorkflow || workflowRecording || replayState === "running";
+  if (replayState === "idle") btnReplay.textContent = "Replay";
+  if (replayState === "armed") btnReplay.textContent = "Confirm Replay";
+  if (replayState === "running") btnReplay.textContent = "Stop Replay";
+  if (replayState === "waiting") btnReplay.textContent = "Resume Replay";
+  if (replayState === "paused") btnReplay.textContent = "Resume Replay";
+}
+
+function resetReplayState() {
+  replayState = "idle";
+  updateWorkflowButtons();
+}
+
+btnRecord.addEventListener("click", () => {
+  if (workflowRecording) send({ type: "workflow_record_stop" });
+  else send({ type: "workflow_record_start" });
+});
+
+btnReplay.addEventListener("click", () => {
+  if (replayState === "idle") {
+    send({ type: "workflow_preview" });
+  } else if (replayState === "armed") {
+    replayState = "running";
+    updateWorkflowButtons();
+    send({ type: "workflow_replay", overrides: {}, skip_step_ids: getSkippedWorkflowStepIds() });
+  } else if (replayState === "running") {
+    send({ type: "workflow_replay_stop" });
+  } else if (replayState === "waiting") {
+    replayState = "running";
+    updateWorkflowButtons();
+    send({ type: "workflow_replay_resume", skip_step_ids: getSkippedWorkflowStepIds() });
+  } else if (replayState === "paused") {
+    replayState = "running";
+    updateWorkflowButtons();
+    send({ type: "workflow_replay_resume", skip_step_ids: getSkippedWorkflowStepIds() });
+  }
+});
+
+btnDownload.addEventListener("click", async () => {
+  try {
+    const saveResp = await fetch("/workflow/save", { method: "POST" });
+    if (!saveResp.ok) throw new Error(await saveResp.text());
+    const saved = await saveResp.json();
+    const currentResp = await fetch("/workflow/current");
+    if (!currentResp.ok) throw new Error(await currentResp.text());
+    const blob = await currentResp.blob();
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = saved.filename || "workflow.json";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(a.href);
+    appendChat("system", "Workflow saved to " + saved.filename);
+  } catch (e) {
+    appendChat("system", "Workflow download failed: " + e.message);
+  }
+});
+
+btnUploadWf.addEventListener("click", () => workflowFile.click());
+
+const deployDialog = document.getElementById("deployDialog");
+const deployForm = document.getElementById("deployForm");
+const deployCountry = document.getElementById("deployCountry");
+const deployCancel = document.getElementById("deployCancel");
+const deployExisting = document.getElementById("deployExisting");
+
+btnDeploy.addEventListener("click", async () => {
+  deployCountry.value = "";
+  deployExisting.textContent = "";
+  // Show currently-deployed templates as a hint so admin doesn't overwrite blindly
+  try {
+    const r = await fetch("/api/templates");
+    if (r.ok) {
+      const data = await r.json();
+      const tpls = data.templates || [];
+      if (tpls.length) {
+        deployExisting.textContent = "Existing: " + tpls.map(t => `${t.country} → ${t.workflow_filename}`).join(", ");
+      } else {
+        deployExisting.textContent = "No templates deployed yet.";
+      }
+    }
+  } catch (_) {}
+  if (typeof deployDialog.showModal === "function") {
+    deployDialog.showModal();
+  } else {
+    // Fallback for very old browsers (no <dialog> support)
+    deployDialog.setAttribute("open", "");
+  }
+});
+
+deployCancel.addEventListener("click", () => deployDialog.close());
+
+deployForm.addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const country = deployCountry.value.trim().toLowerCase();
+  if (!country) return;
+  deployDialog.close();
+  try {
+    const saveResp = await fetch("/workflow/save", { method: "POST" });
+    if (!saveResp.ok) throw new Error(`save failed (${saveResp.status}): ${await saveResp.text()}`);
+    const saved = await saveResp.json();
+    const deployResp = await fetch("/api/templates/deploy", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({country, workflow_filename: saved.filename}),
+    });
+    if (!deployResp.ok) throw new Error(`deploy failed (${deployResp.status}): ${await deployResp.text()}`);
+    const deployed = await deployResp.json();
+    appendChat("system", `Deployed ${saved.filename} as active template for "${country}" (${deployed.fields_schema.length} fields).`);
+  } catch (e) {
+    appendChat("system", "Deploy failed: " + e.message);
+  }
+});
+
+const appsDialog = document.getElementById("appsDialog");
+const appsListContent = document.getElementById("appsListContent");
+const appsRefresh = document.getElementById("appsRefresh");
+const appsClose = document.getElementById("appsClose");
+
+function userAppUrl(path) {
+  return `${location.protocol}//${location.hostname}:9122${path}`;
+}
+
+function statusColor(status) {
+  return ({
+    draft: "#555", uploaded: "#555",
+    extracting: "#d0b85b", review: "#5e90c8",
+    submitted: "#5e90c8", running: "#5e90c8",
+    done: "#5ec87a", failed: "#e07070",
+  })[status] || "#888";
+}
+
+async function renderApplicationsList() {
+  appsListContent.innerHTML = '<div style="color:#888;font-size:12px;padding:8px">Loading…</div>';
+  try {
+    const r = await fetch(userAppUrl("/api/applications"));
+    if (!r.ok) throw new Error(`${r.status} ${r.statusText}`);
+    const data = await r.json();
+    const apps = data.applications || [];
+    if (!apps.length) {
+      appsListContent.innerHTML = '<div style="color:#888;font-size:12px;padding:8px">No applications yet.</div>';
+      return;
+    }
+    const rows = apps.map(a => {
+      const sessLink = a.relay_session_id ? `<span style="color:#888;font-size:11px">→ ${a.relay_session_id}</span>` : "";
+      const lookupBtn = `<button data-app-id="${a.id}" class="apps-lookup mode-btn" style="font-size:11px;padding:2px 8px">Open</button>`;
+      return `
+        <tr style="border-top:1px solid #232323">
+          <td style="padding:8px 10px;font-family:monospace;font-size:12px;color:#ccc">${a.id}</td>
+          <td style="padding:8px 10px;font-size:12px">${a.country}</td>
+          <td style="padding:8px 10px"><span style="background:${statusColor(a.status)}22;color:${statusColor(a.status)};font-size:11px;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em">${a.status}</span></td>
+          <td style="padding:8px 10px;font-size:11px;color:#888">${new Date(a.created_at * 1000).toLocaleString()}</td>
+          <td style="padding:8px 10px">${sessLink}</td>
+          <td style="padding:8px 10px">${lookupBtn}</td>
+        </tr>`;
+    }).join("");
+    appsListContent.innerHTML = `
+      <table style="width:100%;border-collapse:collapse;font-size:13px">
+        <thead>
+          <tr style="text-align:left;color:#888;font-size:11px;text-transform:uppercase;letter-spacing:.06em">
+            <th style="padding:6px 10px">ID</th>
+            <th style="padding:6px 10px">Country</th>
+            <th style="padding:6px 10px">Status</th>
+            <th style="padding:6px 10px">Created</th>
+            <th style="padding:6px 10px">Session</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>${rows}</tbody>
+      </table>`;
+    appsListContent.querySelectorAll(".apps-lookup").forEach(btn => {
+      btn.addEventListener("click", () => {
+        appIdLookup.value = btn.dataset.appId;
+        appsDialog.close();
+        btnLookupApp.click();
+      });
+    });
+  } catch (e) {
+    appsListContent.innerHTML = `<div style="color:#e07070;font-size:12px;padding:8px">Could not load applications: ${e.message}<br><span style="color:#888">(Is user_app running on port 9122?)</span></div>`;
+  }
+}
+
+btnListApps.addEventListener("click", () => {
+  renderApplicationsList();
+  if (typeof appsDialog.showModal === "function") appsDialog.showModal();
+  else appsDialog.setAttribute("open", "");
+});
+appsRefresh.addEventListener("click", renderApplicationsList);
+appsClose.addEventListener("click", () => appsDialog.close());
+
+btnLookupApp.addEventListener("click", async () => {
+  const appId = (appIdLookup.value || "").trim();
+  if (!appId) return;
+  try {
+    const r = await fetch(`/api/replay/status/${encodeURIComponent(appId)}`);
+    if (r.status === 404) {
+      appendChat("system", `No replay session found for application_id ${appId}.`);
+      return;
+    }
+    if (!r.ok) throw new Error(await r.text());
+    const payload = await r.json();
+    appIdText.textContent = `App ${appId}` + (payload.is_active ? " (live)" : "");
+    appendChat("system", `Application ${appId}: ${JSON.stringify(payload, null, 2)}`);
+  } catch (e) {
+    appendChat("system", "Lookup failed: " + e.message);
+  }
+});
+
+btnAdvanced.addEventListener("click", () => {
+  const open = !advancedPanel.classList.contains("open");
+  advancedPanel.classList.toggle("open", open);
+  btnAdvanced.className = "mode-btn" + (open ? " active-advanced" : "");
+});
+
+function setAdvancedPanel(name) {
+  advancedTabs.forEach(tab => {
+    const active = tab.dataset.panel === name;
+    tab.className = "mode-btn advanced-tab" + (active ? " active-advanced" : "");
+  });
+  Object.entries(advancedSections).forEach(([key, section]) => {
+    section.classList.toggle("active", key === name);
+  });
+}
+
+advancedTabs.forEach(tab => {
+  tab.addEventListener("click", () => setAdvancedPanel(tab.dataset.panel));
+});
+
+btnPauseAgent.addEventListener("click", () => send({ type: "agent_pause" }));
+btnResumeAgent.addEventListener("click", () => send({ type: "agent_resume" }));
+btnPauseWorkflow.addEventListener("click", () => send({ type: "workflow_replay_pause" }));
+btnStepWorkflow.addEventListener("click", () => {
+  replayState = "running";
+  updateWorkflowButtons();
+  send({ type: "workflow_replay_step", skip_step_ids: getSkippedWorkflowStepIds() });
+});
+
+chkHighlightSelectors.addEventListener("change", () => {
+  send({ type: "debug_settings", highlight_selectors: chkHighlightSelectors.checked });
+});
+
+btnSaveLlmSettings.addEventListener("click", () => {
+  send({
+    type: "llm_settings_save",
+    label: "LLM settings",
+    settings: {
+      provider: getSelectedLlmProvider(),
+      models: llmModels.value,
+      max_steps: Number(llmMaxSteps.value || 0),
+    },
+  });
+});
+
+btnSaveTimingSettings.addEventListener("click", () => {
+  send({
+    type: "llm_settings_save",
+    label: "Timing settings",
+    settings: {
+      page_load_settle_timeout_ms: Number(timingPageWait.value || 0),
+      browser_session_timeout_ms: Number(timingBrowserWait.value || 0),
+      click_action_timeout_ms: Number(timingClickTimeout.value || 0),
+    },
+  });
+});
+
+btnSaveSystemPrompt.addEventListener("click", () => {
+  send({ type: "system_prompt_save", prompt: systemPromptEditor.value });
+});
+
+workflowFile.addEventListener("change", async () => {
+  const file = workflowFile.files[0];
+  workflowFile.value = "";
+  if (!file) return;
+  const fd = new FormData();
+  fd.append("file", file, file.name);
+  try {
+    const resp = await fetch("/workflow/upload", { method: "POST", body: fd });
+    if (!resp.ok) throw new Error(await resp.text());
+    resetReplayState();
+  } catch (e) {
+    appendChat("system", "Workflow upload failed: " + e.message);
+  }
+});
+updateWorkflowButtons();
+
+// ── Canvas / overlay sizing ───────────────────────────────────────────────────
+function resizeCanvas() {
+  const ww = wrapper.clientWidth;
+  const wh = wrapper.clientHeight;
+  if (!ww || !wh) return;
+  const ratio = chromeW / chromeH;
+  let cw, ch;
+  if (ww / wh > ratio) { ch = wh; cw = wh * ratio; }
+  else                  { cw = ww; ch = ww / ratio; }
+
+  canvas.width  = chromeW;
+  canvas.height = chromeH;
+  canvas.style.width  = cw + "px";
+  canvas.style.height = ch + "px";
+
+  overlay.style.width  = cw + "px";
+  overlay.style.height = ch + "px";
+  overlay.style.left   = ((ww - cw) / 2) + "px";
+  overlay.style.top    = ((wh - ch) / 2) + "px";
+}
+window.addEventListener("resize", resizeCanvas);
+if ("ResizeObserver" in window) {
+  new ResizeObserver(resizeCanvas).observe(wrapper);
+}
+resizeCanvas();
+
+// ── Coordinate mapping ────────────────────────────────────────────────────────
+function toChrome(clientX, clientY) {
+  const r = overlay.getBoundingClientRect();
+  return {
+    x: Math.round((clientX - r.left) * (chromeW / r.width)),
+    y: Math.round((clientY - r.top)  * (chromeH / r.height)),
+  };
+}
+
+function mods(e) {
+  return (e.altKey?1:0) | (e.ctrlKey?2:0) | (e.metaKey?4:0) | (e.shiftKey?8:0);
+}
+
+// ── Mouse ─────────────────────────────────────────────────────────────────────
+overlay.addEventListener("mousedown", e => {
+  e.preventDefault();
+  overlay.focus();
+  mouseButtonsHeld |= (1 << e.button);
+  const {x, y} = toChrome(e.clientX, e.clientY);
+  send({ type:"mouseEvent", eventType:"mousedown", x, y, button:e.button,
+         buttons:mouseButtonsHeld, clickCount:1, modifiers:mods(e) });
+});
+
+overlay.addEventListener("mouseup", e => {
+  e.preventDefault();
+  mouseButtonsHeld &= ~(1 << e.button);
+  const {x, y} = toChrome(e.clientX, e.clientY);
+  send({ type:"mouseEvent", eventType:"mouseup", x, y, button:e.button,
+         buttons:mouseButtonsHeld, clickCount:1, modifiers:mods(e) });
+});
+
+overlay.addEventListener("mousemove", e => {
+  const {x, y} = toChrome(e.clientX, e.clientY);
+  send({ type:"mouseEvent", eventType:"mousemove", x, y, button:e.button,
+         buttons:mouseButtonsHeld, clickCount:0, modifiers:mods(e) });
+});
+
+overlay.addEventListener("wheel", e => {
+  e.preventDefault();
+  const {x, y} = toChrome(e.clientX, e.clientY);
+  send({ type:"mouseEvent", eventType:"wheel", x, y, button:0,
+         buttons:mouseButtonsHeld, clickCount:0, modifiers:mods(e),
+         deltaX:e.deltaX, deltaY:e.deltaY });
+}, { passive: false });
+
+overlay.addEventListener("contextmenu", e => e.preventDefault());
+
+// ── Keyboard ──────────────────────────────────────────────────────────────────
+overlay.addEventListener("keydown", e => {
+  e.preventDefault();
+  send({ type:"keyEvent", eventType:"keydown", key:e.key, code:e.code,
+         keyCode:e.keyCode, modifiers:mods(e), repeat:e.repeat,
+         location:e.location,
+         isPrintable: e.key.length === 1 && !e.ctrlKey && !e.metaKey });
+});
+
+overlay.addEventListener("keyup", e => {
+  e.preventDefault();
+  send({ type:"keyEvent", eventType:"keyup", key:e.key, code:e.code,
+         keyCode:e.keyCode, modifiers:mods(e), repeat:false,
+         location:e.location,
+         isPrintable: e.key.length === 1 && !e.ctrlKey && !e.metaKey });
+});
+
+// ── URL bar ───────────────────────────────────────────────────────────────────
+urlBar.addEventListener("keydown", e => {
+  if (e.key === "Enter") { e.preventDefault(); send({ type:"navigate", url:urlBar.value.trim() }); }
+  e.stopPropagation();
+});
+urlBar.addEventListener("focus", () => urlBar.select());
+
+// ── Frame rendering ───────────────────────────────────────────────────────────
+img.onload = () => {
+  requestAnimationFrame(() => {
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    frameQueued = false;
+    renderPendingFrame();
+  });
+};
+
+img.onerror = () => {
+  frameQueued = false;
+  renderPendingFrame();
+};
+
+function renderPendingFrame() {
+  if (!pendingFrame) return;
+  const next = pendingFrame;
+  pendingFrame = null;
+  handleFrame(next.data, next.meta);
+}
+
+function handleFrame(data, meta) {
+  if (frameQueued) {
+    pendingFrame = { data, meta };
+    return;
+  }
+  frameQueued = true;
+  if (meta?.deviceWidth && meta.deviceWidth !== chromeW) {
+    chromeW = meta.deviceWidth;
+    chromeH = meta.deviceHeight;
+    resizeCanvas();
+  }
+  img.src = "data:image/jpeg;base64," + data;
+}
+
+// ── Logs ──────────────────────────────────────────────────────────────────────
+const MAX_LOG_LINES = 2000;
+
+function appendLog(level, message) {
+  const atBottom = logMessages.scrollHeight - logMessages.scrollTop - logMessages.clientHeight < 60;
+  const line = document.createElement("div");
+  line.className = "log-line " + (level || "INFO");
+  line.textContent = message;
+  logMessages.appendChild(line);
+  while (logMessages.children.length > MAX_LOG_LINES) {
+    logMessages.removeChild(logMessages.firstChild);
+  }
+  if (atBottom) logMessages.scrollTop = logMessages.scrollHeight;
+}
+
+// ── File staging ──────────────────────────────────────────────────────────────
+let stagedFiles = [];
+
+function renderChips() {
+  fileChips.innerHTML = "";
+  stagedFiles.forEach(f => {
+    const chip = document.createElement("div");
+    chip.className = "file-chip";
+    chip.title = f.path;
+    chip.innerHTML = `<span>${f.name}</span><button title="Remove">✕</button>`;
+    chip.querySelector("button").addEventListener("click", () => {
+      send({ type: "remove_file", path: f.path });
+    });
+    fileChips.appendChild(chip);
+  });
+}
+
+btnAttach.addEventListener("click", () => fileInput.click());
+
+fileInput.addEventListener("change", async () => {
+  const files = Array.from(fileInput.files);
+  fileInput.value = "";
+  for (const file of files) {
+    const fd = new FormData();
+    fd.append("file", file, file.name);
+    try {
+      await fetch("/upload", { method: "POST", body: fd });
+    } catch (e) {
+      appendChat("system", "File upload failed: " + e.message);
+    }
+  }
+});
+
+// ── Chat ──────────────────────────────────────────────────────────────────────
+function appendChat(role, text) {
+  const div = document.createElement("div");
+  div.className = "chat-msg " + role;
+  div.textContent = text;
+  chatMessages.appendChild(div);
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+}
+
+chatSend.addEventListener("click", () => {
+  const text = chatInput.value.trim();
+  if (!text) return;
+  appendChat("user", text);
+  chatInput.value = "";
+
+  // Smart Fill routing
+  if (chatInput.dataset.smartFillPending === "start") {
+    delete chatInput.dataset.smartFillPending;
+    // Parse "URL — task" or "URL task" or just use the whole text
+    const urlMatch = text.match(/^(https?:\/\/\S+)\s+[-—–]?\s*(.+)$/s);
+    if (urlMatch) {
+      send({ type: "smart_fill_start", url: urlMatch[1].trim(), task: urlMatch[2].trim() });
+    } else {
+      // Let server handle it — pass the whole text as task with empty URL guess
+      const spaceIdx = text.indexOf(" ");
+      if (spaceIdx > 0 && text.startsWith("http")) {
+        send({ type: "smart_fill_start", url: text.slice(0, spaceIdx), task: text.slice(spaceIdx + 1).trim() });
+      } else {
+        appendChat("system", "Please include the URL at the start, e.g.: https://example.com — fill the visa form");
+        chatInput.dataset.smartFillPending = "start";
+        // Keep button highlighted since we're still pending
+        btnSmartFill.classList.add("active-smart");
+      }
+    }
+  } else if (smartFillState === "waiting_for_data") {
+    send({ type: "smart_fill_data", text, files: stagedFiles.map(f => f.path) });
+  } else {
+    send({ type: "agent_task", task: text });
+  }
+});
+
+chatInput.addEventListener("keydown", e => {
+  if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); chatSend.click(); }
+});
+
+// ── Advanced workflow/debug views ─────────────────────────────────────────────
+function updateRuntimeSettings(msg) {
+  const settings = msg.settings || {};
+  setSelectedLlmProvider(settings.provider || "gemini");
+  llmModels.value = settings.models || "";
+  llmMaxSteps.value = settings.max_steps || "";
+  timingPageWait.value = settings.page_load_settle_timeout_ms || "";
+  timingBrowserWait.value = settings.browser_session_timeout_ms || "";
+  timingClickTimeout.value = settings.click_action_timeout_ms || "";
+  chkHighlightSelectors.checked = !!msg.highlight_selectors;
+}
+
+function getSelectedLlmProvider() {
+  return llmProviderInputs.find(input => input.checked)?.value || "gemini";
+}
+
+function setSelectedLlmProvider(provider) {
+  const normalized = provider === "local" ? "local" : "gemini";
+  llmProviderInputs.forEach(input => { input.checked = input.value === normalized; });
+}
+
+function appendWorkflowLine(step, cls = "") {
+  const line = document.createElement("div");
+  line.className = "workflow-line" + (cls ? " " + cls : "");
+  const stepId = step?.step_id || "";
+  line.dataset.stepId = stepId;
+  const skipCell = document.createElement("div");
+  if (stepId) {
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.title = "Skip this step during replay";
+    checkbox.checked = skippedWorkflowStepIds.has(String(stepId));
+    checkbox.addEventListener("change", () => {
+      setWorkflowStepSkipped(stepId, checkbox.checked);
+    });
+    skipCell.appendChild(checkbox);
+  }
+  const num = document.createElement("div");
+  num.className = "workflow-step-num";
+  num.textContent = step?.step_id ? "#" + step.step_id : "info";
+  const body = document.createElement("div");
+  if (step?.action) {
+    const a = step.action;
+    const label = document.createElement("div");
+    const type = a.type ? ` [${a.type}]` : "";
+    label.textContent = (step.goal || step.description || a.type || "Step") + type;
+    body.appendChild(label);
+    const parts = [];
+    if (a.text      !== undefined) parts.push(`text: ${JSON.stringify(a.text)}`);
+    if (a.url       !== undefined) parts.push(`url: ${a.url}`);
+    if (a.key       !== undefined) parts.push(`key: ${a.key}`);
+    if (a.path      !== undefined) parts.push(`path: ${a.path}`);
+    if (a.selector)                parts.push(`sel: ${a.selector}`);
+    if (a.file_selector)           parts.push(`file_sel: ${a.file_selector}`);
+    const fallbacks = (a.fallback_selectors || []).filter(Boolean);
+    if (fallbacks.length)          parts.push(`fallbacks: ${fallbacks.join(" | ")}`);
+    const v = step.validation || a.validation;
+    if (v && v.type && v.type !== "none") {
+      const vq = v.selector || (v.role ? `role=${v.role}` : "") || (v.name ? `name=${v.name}` : "");
+      parts.push(`valid: ${v.type}${vq ? " " + vq : ""}`);
+    }
+    if (parts.length) {
+      const detail = document.createElement("div");
+      detail.className = "workflow-step-detail";
+      detail.textContent = parts.join("  ");
+      body.appendChild(detail);
+    }
+  } else {
+    body.textContent = String(step || "");
+  }
+  line.appendChild(skipCell);
+  line.appendChild(num);
+  line.appendChild(body);
+  line.classList.toggle("skipped", stepId && skippedWorkflowStepIds.has(String(stepId)));
+  workflowFeed.appendChild(line);
+  while (workflowFeed.children.length > 1000) {
+    workflowFeed.removeChild(workflowFeed.firstChild);
+  }
+  workflowFeed.scrollTop = workflowFeed.scrollHeight;
+}
+
+function refreshWorkflowHighlight() {
+  workflowFeed.querySelectorAll(".workflow-line").forEach(line => {
+    line.classList.toggle("current", line.dataset.stepId && Number(line.dataset.stepId) === Number(currentWorkflowStepId));
+    line.classList.toggle("skipped", line.dataset.stepId && skippedWorkflowStepIds.has(String(line.dataset.stepId)));
+    const checkbox = line.querySelector('input[type="checkbox"]');
+    if (checkbox) checkbox.checked = skippedWorkflowStepIds.has(String(line.dataset.stepId));
+  });
+  workflowSkipCount.textContent = skippedWorkflowStepIds.size + (skippedWorkflowStepIds.size === 1 ? " skipped" : " skipped");
+}
+
+function getWorkflowStepIds() {
+  return (latestWorkflow?.steps || [])
+    .map(step => step?.step_id)
+    .filter(stepId => stepId !== undefined && stepId !== null && stepId !== "")
+    .map(stepId => String(stepId));
+}
+
+function getSkippedWorkflowStepIds() {
+  const valid = new Set(getWorkflowStepIds());
+  skippedWorkflowStepIds = new Set([...skippedWorkflowStepIds].filter(stepId => valid.has(String(stepId))));
+  return [...skippedWorkflowStepIds];
+}
+
+function setWorkflowStepSkipped(stepId, skipped) {
+  const key = String(stepId);
+  if (skipped) skippedWorkflowStepIds.add(key);
+  else skippedWorkflowStepIds.delete(key);
+  refreshWorkflowHighlight();
+  updateWorkflowButtons();
+}
+
+function setAllWorkflowStepsSkipped(skipped) {
+  skippedWorkflowStepIds = skipped ? new Set(getWorkflowStepIds()) : new Set();
+  refreshWorkflowHighlight();
+  updateWorkflowButtons();
+}
+
+function renderWorkflow(workflow, options = {}) {
+  if (workflow !== undefined) latestWorkflow = workflow;
+  getSkippedWorkflowStepIds();
+  if (options.reset) {
+    workflowFeed.innerHTML = "";
+    renderedWorkflowKeys = new Set();
+  }
+  if (!latestWorkflow) {
+    workflowFeed.innerHTML = "";
+    renderedWorkflowKeys = new Set();
+    workflowJsonView.value = "";
+    skippedWorkflowStepIds = new Set();
+    refreshWorkflowHighlight();
+    return;
+  }
+  const steps = latestWorkflow.steps || [];
+  steps.forEach(step => {
+    const key = `${step.step_id}:${step.goal || step.description || JSON.stringify(step.action || {})}`;
+    if (renderedWorkflowKeys.has(key)) return;
+    renderedWorkflowKeys.add(key);
+    appendWorkflowLine(step);
+  });
+  refreshWorkflowHighlight();
+  workflowJsonView.value = JSON.stringify(latestWorkflow, null, 2);
+  updateWorkflowButtons();
+}
+
+btnWorkflowSelectAll.addEventListener("click", () => setAllWorkflowStepsSkipped(true));
+btnWorkflowDeselectAll.addEventListener("click", () => setAllWorkflowStepsSkipped(false));
+
+function renderSelectorHighlight(msg) {
+  overlay.querySelectorAll(".selector-highlight").forEach(el => el.remove());
+  const boxes = msg.boxes || [];
+  boxes.forEach(box => {
+    const div = document.createElement("div");
+    div.className = "selector-highlight";
+    div.dataset.label = msg.label || msg.source || "matched selector";
+    div.style.left = (box.x / chromeW * 100) + "%";
+    div.style.top = (box.y / chromeH * 100) + "%";
+    div.style.width = (box.width / chromeW * 100) + "%";
+    div.style.height = (box.height / chromeH * 100) + "%";
+    overlay.appendChild(div);
+  });
+  window.setTimeout(() => {
+    overlay.querySelectorAll(".selector-highlight").forEach(el => el.remove());
+  }, 3500);
+}
+
+// ── WebSocket ─────────────────────────────────────────────────────────────────
+function send(obj) {
+  if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(obj));
+}
+
+function connect() {
+  setStatus("Connecting…", "disconnected");
+  const url = (location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws";
+  ws = new WebSocket(url);
+
+  ws.onopen = () => setStatus("Connected", "connected");
+
+  ws.onmessage = e => {
+    let msg;
+    try { msg = JSON.parse(e.data); } catch { return; }
+    if (msg.type === "frame") {
+      handleFrame(msg.data, msg.metadata);
+    } else if (msg.type === "info") {
+      if (msg.url)   urlBar.value = msg.url;
+      if (msg.title) document.title = msg.title + " — Autowser";
+      if (replayState === "armed") resetReplayState();
+    } else if (msg.type === "smart_fill_status") {
+      handleSmartFillStatus(msg);
+    } else if (msg.type === "mode") {
+      applyMode(msg.mode);
+    } else if (msg.type === "session") {
+      sessionText.textContent = msg.session_id ? ("Session " + msg.session_id) : "";
+      appIdText.textContent = msg.application_id ? ("App " + msg.application_id) : "";
+    } else if (msg.type === "log") {
+      appendLog(msg.level, msg.message);
+    } else if (msg.type === "agent_msg") {
+      appendChat(msg.role || "agent", msg.content);
+    } else if (msg.type === "staged_files") {
+      stagedFiles = msg.files || [];
+      renderChips();
+    } else if (msg.type === "runtime_settings") {
+      updateRuntimeSettings(msg);
+    } else if (msg.type === "system_prompt") {
+      systemPromptEditor.value = msg.prompt || "";
+    } else if (msg.type === "workflow_snapshot") {
+      workflowLoaded = true;
+      renderWorkflow(msg.workflow);
+      if ((msg.workflow?.steps || []).length === 0 && workflowFeed.children.length === 0) {
+        appendWorkflowLine("Recording workflow events...");
+      }
+      updateWorkflowButtons();
+    } else if (msg.type === "workflow_trace") {
+      latestTrace.textContent = msg.message || "";
+      appendLog("DEBUG", "[replay] " + (msg.message || ""));
+    } else if (msg.type === "selector_highlight") {
+      renderSelectorHighlight(msg);
+    } else if (msg.type === "workflow_preview") {
+      replayState = "armed";
+      const risky = (msg.risky_steps || []).map(s => s.step_id).join(", ");
+      const skipped = getSkippedWorkflowStepIds();
+      let text = `Workflow preview: ${msg.step_count} steps`;
+      if (skipped.length) text += `. Skipping ${skipped.length} checked step${skipped.length === 1 ? "" : "s"}`;
+      if (msg.domains?.length) text += ` across ${msg.domains.join(", ")}`;
+      if (msg.has_external_domain) text += ". External domain included";
+      if (risky) text += `. Risky steps: ${risky}`;
+      if (msg.current_url_matches === false) text += ". Start URL differs; replay will navigate first";
+      if (msg.missing_params?.length) text += `. Missing params: ${msg.missing_params.join(", ")}`;
+      appendChat("system", text);
+      fetch("/workflow/current").then(r => r.ok ? r.json() : null).then(wf => { if (wf) renderWorkflow(wf, { reset: true }); }).catch(() => {});
+      updateWorkflowButtons();
+    } else if (msg.type === "workflow_status") {
+      handleWorkflowStatus(msg);
+    }
+  };
+
+  ws.onclose = () => {
+    setStatus("Disconnected — retrying in 3s…", "disconnected");
+    setTimeout(connect, 3000);
+  };
+  ws.onerror = () => ws.close();
+}
+
+connect();
+
+function handleWorkflowStatus(msg) {
+  if (msg.state === "recording") {
+    workflowRecording = true;
+    workflowLoaded = false;
+    replayState = "idle";
+    latestWorkflow = null;
+    currentWorkflowStepId = null;
+    skippedWorkflowStepIds = new Set();
+    renderWorkflow(null, { reset: true });
+    appendWorkflowLine("Recording workflow events...", "meta");
+    appendChat("system", "Workflow recording started.");
+  } else if (msg.state === "loaded") {
+    workflowLoaded = true;
+    workflowRecording = false;
+    replayState = "idle";
+    skippedWorkflowStepIds = new Set();
+    appendChat("system", `Workflow loaded (${msg.step_count || 0} steps).`);
+    fetch("/workflow/current").then(r => r.ok ? r.json() : null).then(wf => { if (wf) renderWorkflow(wf, { reset: true }); }).catch(() => {});
+  } else if (msg.state === "replaying") {
+    replayState = "running";
+    workflowRecording = false;
+    currentWorkflowStepId = msg.step_id || currentWorkflowStepId;
+    if (msg.goal) latestTrace.textContent = "Goal: " + msg.goal;
+    refreshWorkflowHighlight();
+  } else if (msg.state === "skipped") {
+    currentWorkflowStepId = msg.step_id || currentWorkflowStepId;
+    if (msg.goal) latestTrace.textContent = "Skipped: " + msg.goal;
+    refreshWorkflowHighlight();
+  } else if (msg.state === "complete") {
+    replayState = "idle";
+    currentWorkflowStepId = null;
+    refreshWorkflowHighlight();
+    appendChat("system", "Workflow replay complete.");
+  } else if (msg.state === "stopped") {
+    replayState = "idle";
+    appendChat("system", "Workflow replay stopped.");
+  } else if (msg.state === "failed") {
+    replayState = "idle";
+    appendChat("system", "Workflow failed: " + (msg.message || "unknown error"));
+  } else if (msg.state === "waiting_for_user") {
+    workflowLoaded = true;
+    workflowRecording = false;
+    replayState = "waiting";
+    appendChat("system", "Workflow waiting for user at step " + msg.step_id + ".");
+  } else if (msg.state === "pausing") {
+    appendChat("system", msg.message || "Workflow will pause after the current step.");
+  } else if (msg.state === "paused") {
+    workflowLoaded = true;
+    workflowRecording = false;
+    replayState = "paused";
+    currentWorkflowStepId = msg.step_id || currentWorkflowStepId;
+    appendChat("system", "Workflow paused after step " + msg.step_id + ".");
+    refreshWorkflowHighlight();
+  } else if (msg.state === "recovery_agent") {
+    latestTrace.textContent = "Recovery running at step " + msg.step_id + ".";
+  } else if (msg.state === "missing_params") {
+    replayState = "idle";
+    appendChat("system", "Workflow missing parameters: " + (msg.params || []).join(", "));
+  } else if (msg.state === "blocked") {
+    appendChat("system", "Workflow command blocked: " + (msg.reason || ""));
+  }
+  updateWorkflowButtons();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "workflow_id": "wf_20260508_180145_4159",
+  "source_session_id": "b08bbfb3cfd3",
+  "created_at": "2026-05-08T18:02:06+05:30",
+  "name": "session-b08bbfb3cfd3",
+  "start_url": "chrome://newtab/",
+  "parameters": {},
+  "steps": [],
+  "metadata": {
+    "generation_warnings": [
+      {
+        "event_id": 10029,
+        "reason": "browser-use click selector missing"
+      },
+      {
+        "event_id": 10028,
+        "reason": "removed no-op navigation during workflow generation"
+      }
+    ]
+  },
+  "limited": true,
+  "limitations": [
+    "Agent actions were present but concrete action instrumentation is not yet implemented."
+  ]
+}

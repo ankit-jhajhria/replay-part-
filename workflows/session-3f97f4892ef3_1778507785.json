@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "workflow_id": "wf_20260511_192124_f8bc",
+  "source_session_id": "3f97f4892ef3",
+  "created_at": "2026-05-11T19:26:25+05:30",
+  "name": "session-3f97f4892ef3",
+  "start_url": "about:blank",
+  "parameters": {},
+  "steps": [
+    {
+      "step_id": 1,
+      "action": {
+        "type": "accept_declaration_modal",
+        "checkbox_labels": [
+          "Have you ever used any other passports to enter into Viet Nam? No Yes"
+        ],
+        "next_button_name": "Next",
+        "modal_selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "modal_text": "Have you ever used any other passports to enter into Viet Nam? No Yes Next"
+      },
+      "validation": {
+        "type": "modalGone",
+        "selector": "[role=\"dialog\"], dialog, .ant-modal, .modal, div[class*=\"modal\"]",
+        "text": "Have you ever used any other passports to enter into Viet Nam? No Yes Next",
+        "timeout_ms": 5000
+      },
+      "description": "Accept declaration modal",
+      "source": {
+        "actor": "compiled",
+        "event_ids": [
+          11827,
+          11828,
+          11829,
+          11830,
+          11831,
+          11832
+        ]
+      },
+      "metadata": {
+        "url_before": "about:blank",
+        "screencast_after_id": 1554
+      }
+    },
+    {
+      "step_id": 2,
+      "action": {
+        "type": "click",
+        "selector": "#basic_ttcnCccd",
+        "button": "left",
+        "element_name": "Apply now",
+        "element_text": "",
+        "selector_source": "id",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Identity Card\"))",
+          "role=textbox:name=Identity Card",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "role": "textbox",
+        "role_name": "Apply now",
+        "nearby_label_text": "Apply now"
+      },
+      "validation": {
+        "type": "urlMatches",
+        "pattern": "https://evisa\\.gov\\.vn/e\\-visa/foreigners.*"
+      },
+      "description": "Click Apply now",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          11833
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "selector": "#basic_ttcnCccd",
+        "selector_source": "id",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Identity Card\"))",
+          "role=textbox:name=Identity Card",
+          "input[type=\"text\"]",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        ],
+        "role": "textbox",
+        "role_name": "Apply now",
+        "nearby_label_text": "Apply now",
+        "href": "",
+        "tag": "button",
+        "url_after": "https://evisa.gov.vn/e-visa/foreigners",
+        "screencast_before_id": 1554,
+        "screencast_after_id": 1555
+      }
+    },
+    {
+      "step_id": 3,
+      "action": {
+        "type": "scrollIntoView",
+        "target_selector": "role=button:name=1 Fill out the Application form",
+        "block": "center"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "role=button:name=1 Fill out the Application form"
+      },
+      "description": "Scroll to role=button:name=1 Fill out the Application form",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          11834
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector_source": "missing",
+        "href": "",
+        "tag": "",
+        "screencast_before_id": 1555,
+        "screencast_after_id": 1556
+      }
+    },
+    {
+      "step_id": 4,
+      "action": {
+        "type": "click",
+        "selector": "role=button:name=1 Fill out the Application form",
+        "button": "left",
+        "element_name": "1 Fill out the Application form",
+        "element_text": "",
+        "selector_source": "role-name",
+        "semantic_selectors": [
+          "role=button:name=1 Fill out the Application form"
+        ],
+        "role": "button",
+        "role_name": "1 Fill out the Application form",
+        "nearby_label_text": "1 Fill out the Application form"
+      },
+      "validation": {
+        "type": "clickEffect",
+        "selector": "role=button:name=1 Fill out the Application form",
+        "timeout_ms": 5000
+      },
+      "description": "Click 1 Fill out the Application form",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          11835
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "role=button:name=1 Fill out the Application form",
+        "selector_source": "role-name",
+        "semantic_selectors": [
+          "role=button:name=1 Fill out the Application form"
+        ],
+        "role": "button",
+        "role_name": "1 Fill out the Application form",
+        "nearby_label_text": "1 Fill out the Application form",
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 1556,
+        "screencast_after_id": 1579
+      }
+    },
+    {
+      "step_id": 5,
+      "action": {
+        "type": "fill",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnHo\"]",
+        "text": "Sharma",
+        "element_name": "Surname\u00a0(Last name)",
+        "element_text": "",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))",
+          "input[id=\"basic_ttcnHo\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname\u00a0(Last name)",
+        "nearby_label_text": "Surname\u00a0(Last name)"
+      },
+      "validation": {
+        "type": "valueEquals",
+        "selector": "input[type=\"text\"][id=\"basic_ttcnHo\"]",
+        "text": "Sharma",
+        "timeout_ms": 5000
+      },
+      "description": "Fill Surname\u00a0(Last name)",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          11858
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/e-visa/foreigners",
+        "selector": "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))",
+        "selector_source": "near-label",
+        "fallback_selectors": [
+          "input[id=\"basic_ttcnHo\"]"
+        ],
+        "semantic_selectors": [
+          "input[type=\"text\"]:near(:text(\"Surname (Last name)\"))"
+        ],
+        "id": "basic_ttcnHo",
+        "role_name": "Surname\u00a0(Last name)",
+        "nearby_label_text": "Surname\u00a0(Last name)",
+        "href": "",
+        "tag": "input",
+        "screencast_before_id": 1579
+      }
+    }
+  ],
+  "metadata": {
+    "generation_warnings": [
+      {
+        "event_id": 11830,
+        "reason": "browser-use click selector missing (kept as opaque for modal detection)"
+      },
+      {
+        "event_id": 11836,
+        "reason": "browser-use action replace_file not implemented"
+      },
+      {
+        "event_id": 11848,
+        "reason": "browser-use action replace_file not implemented"
+      },
+      {
+        "event_id": 11849,
+        "reason": "browser-use action replace_file not implemented"
+      },
+      {
+        "event_id": 11854,
+        "reason": "browser-use upload selector missing"
+      },
+      {
+        "event_id": 11855,
+        "reason": "filtered failed browser-use diagnostic action"
+      },
+      {
+        "event_id": 11856,
+        "reason": "browser-use upload selector missing"
+      },
+      {
+        "event_id": 11857,
+        "reason": "browser-use action replace_file not implemented"
+      },
+      {
+        "event_id": 11858,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 11832,
+        "reason": "compiled modal declaration actions into accept_declaration_modal"
+      },
+      {
+        "event_id": 11852,
+        "reason": "compiled modal declaration actions into accept_declaration_modal"
+      },
+      {
+        "event_id": 11842,
+        "reason": "removed no-op navigation during workflow generation"
+      },
+      {
+        "event_id": 11853,
+        "reason": "removed duplicated origin re-entry flow captured after target page was already reached"
+      },
+      {
+        "event_id": 11834,
+        "reason": "converted scroll to scrollIntoView using next step selector"
+      },
+      {
+        "event_id": null,
+        "reason": "replaced internal browser start URL with first recorded page URL"
+      }
+    ]
+  }
+}

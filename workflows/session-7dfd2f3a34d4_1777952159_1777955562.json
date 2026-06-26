@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "workflow_id": "wf_20260504_183055_4af3",
+  "source_session_id": "7dfd2f3a34d4",
+  "created_at": "2026-05-04T18:31:32+05:30",
+  "name": "session-7dfd2f3a34d4_1777952159",
+  "start_url": "chrome://new-tab-page/",
+  "parameters": {},
+  "steps": [
+    {
+      "step_id": 1,
+      "action": {
+        "type": "click",
+        "selector": "ntp-app:nth-of-type(1)",
+        "button": "left",
+        "element_name": "",
+        "element_text": ""
+      },
+      "validation": {
+        "type": "urlMatches",
+        "pattern": "https://chromewebstore\\.google\\.com/.*"
+      },
+      "description": "Click ntp-app:nth-of-type(1)",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2342
+        ]
+      },
+      "metadata": {
+        "url_before": "chrome://new-tab-page/",
+        "selector_source": "css-path",
+        "fallback_selectors": [],
+        "element_name": "",
+        "element_text": "",
+        "element_role": "",
+        "tag": "ntp-app",
+        "url_after": "https://chromewebstore.google.com/?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 2,
+      "action": {
+        "type": "click",
+        "selector": "section:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+        "button": "left",
+        "element_name": "Shopping",
+        "element_text": "Shopping"
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Click Shopping",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2345
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/?hl=en-GB",
+        "selector_source": "css-path",
+        "fallback_selectors": [],
+        "element_name": "Shopping",
+        "element_text": "Shopping",
+        "element_role": "",
+        "tag": "a"
+      }
+    },
+    {
+      "step_id": 3,
+      "action": {
+        "type": "click",
+        "selector": "main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(1)",
+        "button": "left",
+        "element_name": "Honey: Automated Coupons & Rewards",
+        "element_text": ""
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Click Honey: Automated Coupons & Rewards",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2347
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/category/extensions/lifestyle/shopping?hl=en-GB",
+        "selector_source": "css-path",
+        "fallback_selectors": [],
+        "element_name": "Honey: Automated Coupons & Rewards",
+        "element_text": "",
+        "element_role": "",
+        "tag": "a"
+      }
+    },
+    {
+      "step_id": 4,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 11.40625
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 11.40625",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2353
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 5,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 14.53125
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 14.53125",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2366
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 6,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 46.875
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 46.875",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2376
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 7,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 100.3125
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 100.3125",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2386
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 8,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 12.96875
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 12.96875",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2387
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 9,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 12.96875
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 12.96875",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2388
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 10,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 14.53125
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 14.53125",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2389
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 11,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 12.96875
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 12.96875",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2390
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 12,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 17.8125
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 17.8125",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2395
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 13,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 11.25
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 11.25",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2398
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB"
+      }
+    },
+    {
+      "step_id": 14,
+      "action": {
+        "type": "click",
+        "selector": "div[aria-label=\"Preview slide 2 for Honey: Automated Coupons & Rewards\"]",
+        "button": "left",
+        "element_name": "Preview slide 2 for Honey: Automated Coupons & Rewards",
+        "element_text": ""
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Click Preview slide 2 for Honey: Automated Coupons & Rewards",
+      "source": {
+        "actor": "human",
+        "event_ids": [
+          2420
+        ]
+      },
+      "metadata": {
+        "url_before": "https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj?hl=en-GB",
+        "selector_source": "aria",
+        "fallback_selectors": [
+          "section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)"
+        ],
+        "element_name": "Preview slide 2 for Honey: Automated Coupons & Rewards",
+        "element_text": "",
+        "element_role": "button",
+        "tag": "div"
+      }
+    }
+  ],
+  "metadata": {
+    "generation_warnings": []
+  }
+}

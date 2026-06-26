@@ -1,0 +1,700 @@
+[launch] Using browser: /snap/bin/chromium
+[launch] Starting Chromium on :9222 (DISPLAY=:0) …
+[launch] Chromium ready on :9222
+[launch] Starting relay on :9121 (logs → relay.log) …
+[launch] Staging upload file: /home/user/Downloads/passport.jpg
+[launch] Staging upload file: /home/user/Downloads/photo.png
+2026-05-08 18:21:59,794 [relay] INFO CDP relay starting on :9121
+2026-05-08 18:21:59,795 [relay] INFO Log file: /home/user/autowser_2/logs/relay_2026-05-08_18-21-59.log
+2026-05-08 18:21:59,795 [relay] INFO Staged CLI upload file: /home/user/Downloads/passport.jpg
+2026-05-08 18:21:59,795 [relay] INFO Staged CLI upload file: /home/user/Downloads/photo.png
+2026-05-08 18:22:00,061 [relay] INFO Connecting to Chromium directly for screencast …
+(node:3590619) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2026-05-08 18:22:00,088 [relay] INFO Connected to Chromium.
+2026-05-08 18:22:00,129 [relay] INFO Session fac29e087039 owns tab target 8BED500A6CE0BB60B1D0D3B38B739AD4 (chrome://newtab/)
+2026-05-08 18:22:00,132 [relay] INFO Screencast started.
+2026-05-08 18:22:00,134 [relay] INFO Serving on http://localhost:9121
+[launch] Relay ready on :9121
+
+[launch] All services up.
+[launch]   Open → http://localhost:9121
+[launch]   Relay logs → /home/user/autowser_2/logs/
+
+[launch] Test mode enabled: recording browser-use for 300s, then replaying.
+[launch:test] Connecting automation controller to ws://127.0.0.1:9121/ws
+2026-05-08 18:22:00,668 [relay] INFO Frontend client connected (1 total)
+[launch:test] Starting workflow recording
+[launch:test] workflow status: recording
+2026-05-08 18:22:00,788 [relay] INFO Workflow recording started: wf_20260508_182200_ae6b
+[launch:test] Starting browser-use agent from prompt: /home/user/autowser_2/srilanka_prompt.md
+2026-05-08 18:22:00,788 [relay] INFO Agent task received: goto https://eta.gov.lk/slvisa/ and navigate to the application page.
+clicking on the apply button will open the actual form in a separate tab.
+fill the form, do not submit.
+
+# ── FOREIGNER'S IMAGES ──────────────────────────────────────────────
+PORTRAIT_PHOTO=/home/user/Downloads/photo.png
+PASSPORT_DATA_PAGE_IMAGE=/home/user/Downloads/passport.jpg
+
+# ── PERSONAL INFORMATION ────────────────────────────────────────────
+SURNAME=Sharma
+MIDDLE_AND_GIVEN_NAME=Anirudh Kumar
+DATE_OF_BIRTH_TYPE=full
+DATE_OF_BIRTH_VALUE=14/03/1993
+SEX=male
+NATIONALITY=India
+IDENTITY_CARD=XXXXXXX
+EMAIL=anirudh.sharma93@gmail.com
+RE_ENTER_EMAIL=anirudh.sharma93@gmail.com
+AGREE_TO_CREATE_ACCOUNT_BY_EMAIL=true
+RELIGION=Hindu
+PLACE_OF_BIRTH=Kolkata, West Bengal, India
+OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY=no
+MULTIPLE_NATIONALITIES=no
+VIOLATION_OF_VietnamESE_LAWS=no
+
+# ── REQUESTED INFORMATION ───────────────────────────────────────────
+VISA_ENTRY_TYPE=single_entry
+VISA_VALID_FROM=20/06/2026
+VISA_VALID_TO=04/07/2026
+
+# ── PASSPORT INFORMATION ────────────────────────────────────────────
+PASSPORT_NUMBER=N3847291
+PASSPORT_ISSUING_AUTHORITY=Passport Seva Kendra, Kolkata
+PASSPORT_TYPE=ordinary
+PASSPORT_DATE_OF_ISSUE=08/11/2019
+PASSPORT_EXPIRY_DATE=07/11/2029
+HOLDS_OTHER_VALID_PASSPORT=no
+
+# ── CONTACT INFORMATION ─────────────────────────────────────────────
+PERMANENT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+CONTACT_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+TELEPHONE_NUMBER=+919830XXXXXX
+EMERGENCY_CONTACT_FULL_NAME=Meera Sharma
+EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+EMERGENCY_CONTACT_TELEPHONE_NUMBER=+919831XXXXXX
+EMERGENCY_CONTACT_RELATIONSHIP=Mother
+
+# ── OCCUPATION ──────────────────────────────────────────────────────
+OCCUPATION=Software Engineer
+OCCUPATION_INFO=Full-time employment
+COMPANY_AGENCY_SCHOOL_NAME=Infosys Limited
+POSITION_COURSE_OF_STUDY=Senior Software Engineer
+COMPANY_AGENCY_SCHOOL_ADDRESS=Plot No. 44, Electronics City, Bengaluru, Karnataka 560100
+COMPANY_AGENCY_SCHOOL_PHONE=+918067XXXXXX
+
+# ── TRIP INFORMATION ────────────────────────────────────────────────
+PURPOSE_OF_ENTRY=tourism
+INTENDED_DATE_OF_ENTRY=20/06/2026
+INTENDED_LENGTH_OF_STAY=15
+PHONE_NUMBER_IN_Vietnam=
+RESIDENTIAL_ADDRESS_IN_Vietnam=152 Bui Vien Street, Pham Ngu Lao Ward
+PROVINCE_CITY=Ho Chi Minh City
+WARD_COMMUNE=Pham Ngu Lao
+INTENDED_BORDER_GATE_OF_ENTRY=Tan Son Nhat International Airport
+INTENDED_BORDER_GATE_OF_EXIT=Tan Son Nhat International Airport
+COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE=true
+HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam=no
+VISITED_Vietnam_LAST_YEAR=no
+HAS_RELATIVES_IN_Vietnam=no
+
+# ── ACCOMPANYING CHILDREN ───────────────────────────────────────────
+# None
+
+# ── TRIP EXPENSES & INSURANCE ───────────────────────────────────────
+INTENDED_EXPENSES_USD=1200
+DID_BUY_INSURANCE=yes
+EXPENSE_COVERED_BY=self
+
+# ── FORM FOOTER ─────────────────────────────────────────────────────
+CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS=true
+CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED=true
+
+
+## Structured Data
+
+### Foreigner's Images
+- `PORTRAIT_PHOTO`: `/home/user/Downloads/photo.png`
+- `PASSPORT_DATA_PAGE_IMAGE`: `/home/user/Downloads/passport.jpg`
+
+### Personal Information
+- `SURNAME`: `Sharma`
+- `MIDDLE_AND_GIVEN_NAME`: `Anirudh Kumar`
+- `DATE_OF_BIRTH_TYPE`: `full`
+- `DATE_OF_BIRTH_VALUE`: `14/03/1993`
+- `SEX`: `male`
+- `NATIONALITY`: `India`
+- `IDENTITY_CARD`: `XXXXXXX`
+- `EMAIL`: `anirudh.sharma93@gmail.com`
+- `RE_ENTER_EMAIL`: `anirudh.sharma93@gmail.com`
+- `AGREE_TO_CREATE_ACCOUNT_BY_EMAIL`: `true`
+- `RELIGION`: `Hindu`
+- `PLACE_OF_BIRTH`: `Kolkata, West Bengal, India`
+- `OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY`: `no`
+- `MULTIPLE_NATIONALITIES`: `no`
+- `VIOLATION_OF_VietnamESE_LAWS`: `no`
+
+### Requested Information
+- `VISA_ENTRY_TYPE`: `single_entry`
+- `VISA_VALID_FROM`: `20/06/2026`
+- `VISA_VALID_TO`: `04/07/2026`
+
+### Passport Information
+- `PASSPORT_NUMBER`: `N3847291`
+- `PASSPORT_ISSUING_AUTHORITY`: `Passport Seva Kendra, Kolkata`
+- `PASSPORT_TYPE`: `ordinary`
+- `PASSPORT_DATE_OF_ISSUE`: `08/11/2019`
+- `PASSPORT_EXPIRY_DATE`: `07/11/2029`
+- `HOLDS_OTHER_VALID_PASSPORT`: `no`
+
+### Contact Information
+- `PERMANENT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `CONTACT_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `TELEPHONE_NUMBER`: `+919830XXXXXX`
+- `EMERGENCY_CONTACT_FULL_NAME`: `Meera Sharma`
+- `EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `EMERGENCY_CONTACT_TELEPHONE_NUMBER`: `+919831XXXXXX`
+- `EMERGENCY_CONTACT_RELATIONSHIP`: `Mother`
+
+### Occupation
+- `OCCUPATION`: `Software Engineer`
+- `OCCUPATION_INFO`: `Full-time employment`
+- `COMPANY_AGENCY_SCHOOL_NAME`: `Infosys Limited`
+- `POSITION_COURSE_OF_STUDY`: `Senior Software Engineer`
+- `COMPANY_AGENCY_SCHOOL_ADDRESS`: `Plot No. 44, Electronics City, Bengaluru, Karnataka 560100`
+- `COMPANY_AGENCY_SCHOOL_PHONE`: `+918067XXXXXX`
+
+### Trip Information
+- `PURPOSE_OF_ENTRY`: `tourism`
+- `INTENDED_DATE_OF_ENTRY`: `20/06/2026`
+- `INTENDED_LENGTH_OF_STAY`: `15`
+- `PHONE_NUMBER_IN_Vietnam`: ``
+- `RESIDENTIAL_ADDRESS_IN_Vietnam`: `152 Bui Vien Street, Pham Ngu Lao Ward`
+- `PROVINCE_CITY`: `Ho Chi Minh City`
+- `WARD_COMMUNE`: `Pham Ngu Lao`
+- `INTENDED_BORDER_GATE_OF_ENTRY`: `Tan Son Nhat International Airport`
+- `INTENDED_BORDER_GATE_OF_EXIT`: `Tan Son Nhat International Airport`
+- `COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE`: `true`
+- `HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam`: `no`
+- `VISITED_Vietnam_LAST_YEAR`: `no`
+- `HAS_RELATIVES_IN_Vietnam`: `no`
+
+### Accompanying Children
+- None
+
+### Trip Expenses & Insurance
+- `INTENDED_EXPENSES_USD`: `1200`
+- `DID_BUY_INSURANCE`: `yes`
+- `EXPENSE_COVERED_BY`: `self`
+
+### Form Footer
+- `CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS`: `true`
+- `CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED`: `true`
+2026-05-08 18:22:00,793 [relay] INFO Mode switched to: browser_use
+[launch:test] agent system: Starting agent for: Autowser session id: fac29e087039. Stay in this session's active tab only. goto https://eta.gov.lk/slvisa/ and navigate to the application page. clicking on the apply button will open the actual form in a separate tab...
+2026-05-08 18:22:02,074 [browser_use.telemetry.service] INFO Using anonymized telemetry, see https://docs.browser-use.com/development/monitoring/telemetry.
+2026-05-08 18:22:02,090 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 --] INFO 🔗 Found URL in task: https://eta.gov.lk/slvisa/, adding as initial action...
+2026-05-08 18:22:02,206 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 --] INFO [34m🎯 Task: Autowser session id: fac29e087039. Stay in this session's active tab only.
+
+goto https://eta.gov.lk/slvisa/ and navigate to the application page.
+clicking on the apply button will open the actual form in a separate tab.
+fill the form, do not submit.
+
+# ── FOREIGNER'S IMAGES ──────────────────────────────────────────────
+PORTRAIT_PHOTO=/home/user/Downloads/photo.png
+PASSPORT_DATA_PAGE_IMAGE=/home/user/Downloads/passport.jpg
+
+# ── PERSONAL INFORMATION ────────────────────────────────────────────
+SURNAME=Sharma
+MIDDLE_AND_GIVEN_NAME=Anirudh Kumar
+DATE_OF_BIRTH_TYPE=full
+DATE_OF_BIRTH_VALUE=14/03/1993
+SEX=male
+NATIONALITY=India
+IDENTITY_CARD=XXXXXXX
+EMAIL=anirudh.sharma93@gmail.com
+RE_ENTER_EMAIL=anirudh.sharma93@gmail.com
+AGREE_TO_CREATE_ACCOUNT_BY_EMAIL=true
+RELIGION=Hindu
+PLACE_OF_BIRTH=Kolkata, West Bengal, India
+OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY=no
+MULTIPLE_NATIONALITIES=no
+VIOLATION_OF_VietnamESE_LAWS=no
+
+# ── REQUESTED INFORMATION ───────────────────────────────────────────
+VISA_ENTRY_TYPE=single_entry
+VISA_VALID_FROM=20/06/2026
+VISA_VALID_TO=04/07/2026
+
+# ── PASSPORT INFORMATION ────────────────────────────────────────────
+PASSPORT_NUMBER=N3847291
+PASSPORT_ISSUING_AUTHORITY=Passport Seva Kendra, Kolkata
+PASSPORT_TYPE=ordinary
+PASSPORT_DATE_OF_ISSUE=08/11/2019
+PASSPORT_EXPIRY_DATE=07/11/2029
+HOLDS_OTHER_VALID_PASSPORT=no
+
+# ── CONTACT INFORMATION ─────────────────────────────────────────────
+PERMANENT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+CONTACT_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+TELEPHONE_NUMBER=+919830XXXXXX
+EMERGENCY_CONTACT_FULL_NAME=Meera Sharma
+EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS=12B Ballygunge Place, Kolkata, West Bengal 700019
+EMERGENCY_CONTACT_TELEPHONE_NUMBER=+919831XXXXXX
+EMERGENCY_CONTACT_RELATIONSHIP=Mother
+
+# ── OCCUPATION ──────────────────────────────────────────────────────
+OCCUPATION=Software Engineer
+OCCUPATION_INFO=Full-time employment
+COMPANY_AGENCY_SCHOOL_NAME=Infosys Limited
+POSITION_COURSE_OF_STUDY=Senior Software Engineer
+COMPANY_AGENCY_SCHOOL_ADDRESS=Plot No. 44, Electronics City, Bengaluru, Karnataka 560100
+COMPANY_AGENCY_SCHOOL_PHONE=+918067XXXXXX
+
+# ── TRIP INFORMATION ────────────────────────────────────────────────
+PURPOSE_OF_ENTRY=tourism
+INTENDED_DATE_OF_ENTRY=20/06/2026
+INTENDED_LENGTH_OF_STAY=15
+PHONE_NUMBER_IN_Vietnam=
+RESIDENTIAL_ADDRESS_IN_Vietnam=152 Bui Vien Street, Pham Ngu Lao Ward
+PROVINCE_CITY=Ho Chi Minh City
+WARD_COMMUNE=Pham Ngu Lao
+INTENDED_BORDER_GATE_OF_ENTRY=Tan Son Nhat International Airport
+INTENDED_BORDER_GATE_OF_EXIT=Tan Son Nhat International Airport
+COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE=true
+HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam=no
+VISITED_Vietnam_LAST_YEAR=no
+HAS_RELATIVES_IN_Vietnam=no
+
+# ── ACCOMPANYING CHILDREN ───────────────────────────────────────────
+# None
+
+# ── TRIP EXPENSES & INSURANCE ───────────────────────────────────────
+INTENDED_EXPENSES_USD=1200
+DID_BUY_INSURANCE=yes
+EXPENSE_COVERED_BY=self
+
+# ── FORM FOOTER ─────────────────────────────────────────────────────
+CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS=true
+CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED=true
+
+
+## Structured Data
+
+### Foreigner's Images
+- `PORTRAIT_PHOTO`: `/home/user/Downloads/photo.png`
+- `PASSPORT_DATA_PAGE_IMAGE`: `/home/user/Downloads/passport.jpg`
+
+### Personal Information
+- `SURNAME`: `Sharma`
+- `MIDDLE_AND_GIVEN_NAME`: `Anirudh Kumar`
+- `DATE_OF_BIRTH_TYPE`: `full`
+- `DATE_OF_BIRTH_VALUE`: `14/03/1993`
+- `SEX`: `male`
+- `NATIONALITY`: `India`
+- `IDENTITY_CARD`: `XXXXXXX`
+- `EMAIL`: `anirudh.sharma93@gmail.com`
+- `RE_ENTER_EMAIL`: `anirudh.sharma93@gmail.com`
+- `AGREE_TO_CREATE_ACCOUNT_BY_EMAIL`: `true`
+- `RELIGION`: `Hindu`
+- `PLACE_OF_BIRTH`: `Kolkata, West Bengal, India`
+- `OTHER_PASSPORT_USED_FOR_Vietnam_ENTRY`: `no`
+- `MULTIPLE_NATIONALITIES`: `no`
+- `VIOLATION_OF_VietnamESE_LAWS`: `no`
+
+### Requested Information
+- `VISA_ENTRY_TYPE`: `single_entry`
+- `VISA_VALID_FROM`: `20/06/2026`
+- `VISA_VALID_TO`: `04/07/2026`
+
+### Passport Information
+- `PASSPORT_NUMBER`: `N3847291`
+- `PASSPORT_ISSUING_AUTHORITY`: `Passport Seva Kendra, Kolkata`
+- `PASSPORT_TYPE`: `ordinary`
+- `PASSPORT_DATE_OF_ISSUE`: `08/11/2019`
+- `PASSPORT_EXPIRY_DATE`: `07/11/2029`
+- `HOLDS_OTHER_VALID_PASSPORT`: `no`
+
+### Contact Information
+- `PERMANENT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `CONTACT_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `TELEPHONE_NUMBER`: `+919830XXXXXX`
+- `EMERGENCY_CONTACT_FULL_NAME`: `Meera Sharma`
+- `EMERGENCY_CONTACT_RESIDENTIAL_ADDRESS`: `12B Ballygunge Place, Kolkata, West Bengal 700019`
+- `EMERGENCY_CONTACT_TELEPHONE_NUMBER`: `+919831XXXXXX`
+- `EMERGENCY_CONTACT_RELATIONSHIP`: `Mother`
+
+### Occupation
+- `OCCUPATION`: `Software Engineer`
+- `OCCUPATION_INFO`: `Full-time employment`
+- `COMPANY_AGENCY_SCHOOL_NAME`: `Infosys Limited`
+- `POSITION_COURSE_OF_STUDY`: `Senior Software Engineer`
+- `COMPANY_AGENCY_SCHOOL_ADDRESS`: `Plot No. 44, Electronics City, Bengaluru, Karnataka 560100`
+- `COMPANY_AGENCY_SCHOOL_PHONE`: `+918067XXXXXX`
+
+### Trip Information
+- `PURPOSE_OF_ENTRY`: `tourism`
+- `INTENDED_DATE_OF_ENTRY`: `20/06/2026`
+- `INTENDED_LENGTH_OF_STAY`: `15`
+- `PHONE_NUMBER_IN_Vietnam`: ``
+- `RESIDENTIAL_ADDRESS_IN_Vietnam`: `152 Bui Vien Street, Pham Ngu Lao Ward`
+- `PROVINCE_CITY`: `Ho Chi Minh City`
+- `WARD_COMMUNE`: `Pham Ngu Lao`
+- `INTENDED_BORDER_GATE_OF_ENTRY`: `Tan Son Nhat International Airport`
+- `INTENDED_BORDER_GATE_OF_EXIT`: `Tan Son Nhat International Airport`
+- `COMMITTED_TO_DECLARE_TEMPORARY_RESIDENCE`: `true`
+- `HAS_AGENCY_ORGANIZATION_CONTACT_IN_Vietnam`: `no`
+- `VISITED_Vietnam_LAST_YEAR`: `no`
+- `HAS_RELATIVES_IN_Vietnam`: `no`
+
+### Accompanying Children
+- None
+
+### Trip Expenses & Insurance
+- `INTENDED_EXPENSES_USD`: `1200`
+- `DID_BUY_INSURANCE`: `yes`
+- `EXPENSE_COVERED_BY`: `self`
+
+### Form Footer
+- `CONFIRM_COMPLIANCE_WITH_VietnamESE_LAWS`: `true`
+- `CONFIRM_INSTRUCTIONS_READ_AND_COMPLETED`: `true`
+
+Files available for upload (use the exact path when uploading):
+  - passport.jpg  →  /home/user/Downloads/passport.jpg
+  - photo.png  →  /home/user/Downloads/photo.png
+
+Document upload hints:
+- For a Photo document, select the in-page Photo document row/tab/card only if needed to reveal its file input; do not click a native file-picker button. Then upload /home/user/Downloads/photo.png to the revealed file input.
+- For a Passport document, select the in-page Passport document row/tab/card only if needed to reveal its file input; do not click a native file-picker button. Then upload /home/user/Downloads/passport.jpg to the revealed file input. If front and back are requested and separate inputs appear, use this same file for each requested side.
+
+Human handoff since/around the interruption:
+No human actions were recorded during the pause.
+
+Current active page: chrome://newtab/[0m
+2026-05-08 18:22:02,323 [httpx] INFO HTTP Request: GET https://pypi.org/pypi/browser-use/json "HTTP/1.1 200 OK"
+2026-05-08 18:22:02,347 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 --] INFO Starting a browser-use agent with version 0.12.6, with provider=google and model=gemini-2.5-flash
+2026-05-08 18:22:02,402 [aiohttp.access] INFO 127.0.0.1 [08/May/2026:18:22:02 +0530] "GET /json/version HTTP/1.1" 200 551 "-" "browser-use/0.12.6"
+2026-05-08 18:22:02,403 [httpx] INFO HTTP Request: GET http://localhost:9121/json/version "HTTP/1.1 200 OK"
+2026-05-08 18:22:02,418 [cdp_use.client] INFO Connecting to ws://localhost:9121/devtools/browser/62d308a1-6909-44c8-8a62-a55cba0c59f2 (max frame size: 200MB)
+2026-05-08 18:22:02,421 [relay] INFO Relaying /devtools/browser/62d308a1-6909-44c8-8a62-a55cba0c59f2 → ws://localhost:9222/devtools/browser/62d308a1-6909-44c8-8a62-a55cba0c59f2
+2026-05-08 18:22:02,628 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   ▶️   [34mnavigate[0m: [35murl[0m: https://eta.gov.lk/slvisa/, [35mnew_tab[0m: False
+2026-05-08 18:22:11,753 [browser_use.BrowserSession🅑 9121 🅣 D4] WARNING ⚠️ Page readiness timeout (8.0s, 9124ms) for https://eta.gov.lk/slvisa/
+2026-05-08 18:22:11,822 [browser_use.tools.service] INFO 🔗 Navigated to https://eta.gov.lk/slvisa/
+2026-05-08 18:22:11,909 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 
+
+2026-05-08 18:22:11,910 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 📍 Step 1:
+2026-05-08 18:22:12,023 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:22:15,894 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [32m👍 Eval: Successfully navigated to the initial URL. Verdict: Success[0m
+2026-05-08 18:22:15,894 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   🧠 Memory: Successfully navigated to the initial URL. Now I need to dismiss the emergency alert.
+2026-05-08 18:22:15,894 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [34m🎯 Next goal: Dismiss the 'Emergency Alert' modal by clicking the 'OK' button.[0m
+2026-05-08 18:22:15,930 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   ▶️   [34mclick[0m: [35mindex[0m: 163
+2026-05-08 18:22:16,720 [browser_use.tools.service] INFO 🖱️ Clicked button "OK"
+2026-05-08 18:22:16,721 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 📋 Plan updated with 3 steps
+2026-05-08 18:22:16,911 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 
+
+2026-05-08 18:22:16,911 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 📍 Step 2:
+2026-05-08 18:22:16,931 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:22:21,321 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [32m👍 Eval: Successfully dismissed the 'Emergency Alert' modal. Verdict: Success[0m
+2026-05-08 18:22:21,321 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   🧠 Memory: Emergency alert dismissed. Currently on the language selection page. Next, I need to select English.
+2026-05-08 18:22:21,321 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [34m🎯 Next goal: Select 'English' as the language to proceed to the main page.[0m
+2026-05-08 18:22:21,347 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   ▶️   [34mclick[0m: [35mindex[0m: 210
+2026-05-08 18:22:22,699 [browser_use.tools.service] INFO 🖱️ Clicked a "English"
+2026-05-08 18:22:22,699 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 📋 Plan updated with 3 steps
+2026-05-08 18:22:22,799 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 
+
+2026-05-08 18:22:22,799 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 📍 Step 3:
+2026-05-08 18:22:22,819 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:22:29,467 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [32m👍 Eval: Successfully selected 'English' as the language. Verdict: Success[0m
+2026-05-08 18:22:29,467 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   🧠 Memory: Emergency alert dismissed and language set to English. Ready to navigate to the application page.
+2026-05-08 18:22:29,467 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [34m🎯 Next goal: Click the 'Apply' link to go to the application page.[0m
+2026-05-08 18:22:29,474 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   ▶️   [34mclick[0m: [35mindex[0m: 352
+2026-05-08 18:22:30,374 [relay] INFO Session fac29e087039 owns tab target DFFD170AE8719F2EE37A604D99F50E72 (https://eta.gov.lk/etaslvisa/etaNavServ?payType=1)
+2026-05-08 18:22:30,612 [browser_use.tools.service] INFO 🖱️ Clicked a "Apply". Automatically switched to new tab (tab_id: 0E72).
+2026-05-08 18:22:30,613 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📋 Plan updated with 3 steps
+2026-05-08 18:22:30,683 [relay] INFO Session fac29e087039 owns tab target DFFD170AE8719F2EE37A604D99F50E72 (https://eta.gov.lk/etaslvisa/etaNavServ?payType=1)
+2026-05-08 18:22:30,691 [relay] INFO Frontend focus followed agent target DFFD170AE8719F2EE37A604D99F50E72 (https://eta.gov.lk/etaslvisa/etaNavServ?payType=1)
+2026-05-08 18:22:30,778 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:22:30,778 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 4:
+2026-05-08 18:22:30,801 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:22:37,640 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully navigated to the application page, which opened in a new tab. Verdict: Success[0m
+2026-05-08 18:22:37,640 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Navigated to the application page. Currently on the terms and conditions page in a new tab. Need to agree to terms and then switch to the application form tab.
+2026-05-08 18:22:37,641 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Agree to the terms and conditions by clicking 'I Agree' on the current tab.[0m
+2026-05-08 18:22:37,671 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 4
+2026-05-08 18:22:38,769 [browser_use.tools.service] INFO 🖱️ Clicked input type=radio name=terms
+2026-05-08 18:22:38,770 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📋 Plan updated with 5 steps
+2026-05-08 18:22:38,869 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:22:38,869 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 5:
+2026-05-08 18:22:38,887 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:22:46,329 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [31m⚠️ Eval: The previous action to click 'I Agree' did not lead to the expected application form, and the current tab is showing an intermediate page. Verdict: Failure[0m
+2026-05-08 18:22:46,329 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Successfully dismissed emergency alert and selected English. Navigated to the application page, which opened in a new tab. The last action to agree to terms and conditions seems to have been interrupted or did not lead to the expected page. I need to switch to the correct tab to continue with the terms and conditions or the application form.
+2026-05-08 18:22:46,329 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Switch to tab `9AD4` to verify the terms and conditions and continue with the application form.[0m
+2026-05-08 18:22:46,357 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mswitch[0m: [35mtab_id[0m: 9AD4
+2026-05-08 18:22:46,390 [browser_use.tools.service] INFO 🔄  Switched to tab #9AD4
+2026-05-08 18:22:46,391 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 📋 Plan updated with 5 steps
+2026-05-08 18:22:46,442 [relay] INFO Session fac29e087039 owns tab target 8BED500A6CE0BB60B1D0D3B38B739AD4 (https://eta.gov.lk/slvisa/visainfo/apply.jsp)
+2026-05-08 18:22:46,450 [relay] INFO Frontend focus followed agent target 8BED500A6CE0BB60B1D0D3B38B739AD4 (https://eta.gov.lk/slvisa/visainfo/apply.jsp)
+2026-05-08 18:22:46,570 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 
+
+2026-05-08 18:22:46,570 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 📍 Step 6:
+2026-05-08 18:22:46,667 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:22:54,318 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [32m👍 Eval: Successfully switched to tab 9AD4, but this is not the correct tab to continue with the terms and conditions. Verdict: Failure[0m
+2026-05-08 18:22:54,318 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   🧠 Memory: Emergency alert dismissed and language set to English. Navigated to the application page, which opened in a new tab (0E72). The last action to agree to terms and conditions seems to have been interrupted or did not lead to the expected page. I need to switch back to tab 0E72 to continue with the terms and conditions.
+2026-05-08 18:22:54,318 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [34m🎯 Next goal: Switch back to tab `0E72` to agree to the terms and conditions and continue with the application form.[0m
+2026-05-08 18:22:54,348 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   ▶️   [34mswitch[0m: [35mtab_id[0m: 0E72
+2026-05-08 18:22:54,373 [browser_use.tools.service] INFO 🔄  Switched to tab #0E72
+2026-05-08 18:22:54,373 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📋 Plan updated with 5 steps
+2026-05-08 18:22:54,463 [relay] INFO Session fac29e087039 owns tab target DFFD170AE8719F2EE37A604D99F50E72 (https://eta.gov.lk/etaslvisa/etaNavServ)
+2026-05-08 18:22:54,468 [relay] INFO Frontend focus followed agent target DFFD170AE8719F2EE37A604D99F50E72 (https://eta.gov.lk/etaslvisa/etaNavServ)
+2026-05-08 18:22:54,485 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:22:54,485 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 7:
+2026-05-08 18:22:54,503 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:22:59,560 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully switched back to tab 0E72. Verdict: Success[0m
+2026-05-08 18:22:59,560 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed and language set to English. Navigated to the ETA application navigation page. Now I need to select 'Apply for an Individual' under 'Tourist ETA'.
+2026-05-08 18:22:59,560 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Click 'Apply for an Individual' under 'Tourist ETA' to proceed to the terms and conditions page.[0m
+2026-05-08 18:22:59,587 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 273
+2026-05-08 18:23:00,698 [browser_use.tools.service] INFO 🖱️ Clicked a "Apply
+                        ..." id=1
+2026-05-08 18:23:00,699 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📋 Plan updated with 5 steps
+2026-05-08 18:23:00,792 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:23:00,792 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 8:
+2026-05-08 18:23:00,811 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:23:07,401 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [31m⚠️ Eval: The previous action to click 'Apply for an Individual' resulted in an empty page, indicating a failure to load the expected content. Verdict: Failure[0m
+2026-05-08 18:23:07,401 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed and language set to English. Navigated to the ETA application navigation page. The last attempt to proceed to the application form resulted in an empty page. I need to switch to the correct tab to find the application form.
+2026-05-08 18:23:07,401 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Switch to tab `9AD4` to access the application form and agree to the terms and conditions.[0m
+2026-05-08 18:23:07,426 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mswitch[0m: [35mtab_id[0m: 9AD4
+2026-05-08 18:23:07,442 [browser_use.tools.service] INFO 🔄  Switched to tab #9AD4
+2026-05-08 18:23:07,442 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 📋 Plan updated with 4 steps
+2026-05-08 18:23:07,487 [relay] INFO Session fac29e087039 owns tab target 8BED500A6CE0BB60B1D0D3B38B739AD4 (https://eta.gov.lk/slvisa/visainfo/apply.jsp)
+2026-05-08 18:23:07,494 [relay] INFO Frontend focus followed agent target 8BED500A6CE0BB60B1D0D3B38B739AD4 (https://eta.gov.lk/slvisa/visainfo/apply.jsp)
+2026-05-08 18:23:07,625 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 
+
+2026-05-08 18:23:07,626 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO 📍 Step 9:
+2026-05-08 18:23:07,646 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:23:14,810 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [32m👍 Eval: Successfully switched to tab 9AD4, but this is an informational page, not the application form. Verdict: Failure[0m
+2026-05-08 18:23:14,810 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   🧠 Memory: Emergency alert dismissed and language set to English. Navigated to the ETA application navigation page. I am currently trying to find the correct 'Apply' link to reach the terms and conditions page, which should then lead to the application form. I need to switch back to tab 0E72 to re-attempt finding the correct link.
+2026-05-08 18:23:14,811 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   [34m🎯 Next goal: Switch back to tab `0E72` to re-examine the page and find the correct 'Apply' link to proceed to the terms and conditions and then the application form.[0m
+2026-05-08 18:23:14,834 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 D4] INFO   ▶️   [34mswitch[0m: [35mtab_id[0m: 0E72
+2026-05-08 18:23:14,865 [browser_use.tools.service] INFO 🔄  Switched to tab #0E72
+2026-05-08 18:23:14,865 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📋 Plan updated with 4 steps
+2026-05-08 18:23:15,081 [relay] INFO Session fac29e087039 owns tab target DFFD170AE8719F2EE37A604D99F50E72 (https://eta.gov.lk/etaslvisa/etaNavServ)
+2026-05-08 18:23:15,106 [relay] INFO Frontend focus followed agent target DFFD170AE8719F2EE37A604D99F50E72 (https://eta.gov.lk/etaslvisa/etaNavServ)
+2026-05-08 18:23:15,311 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:23:15,311 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 10:
+2026-05-08 18:23:15,334 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:23:21,887 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully switched back to tab 0E72, and upon re-evaluation, I realized the application form is on this page, not a separate tab. Verdict: Success[0m
+2026-05-08 18:23:21,887 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. I am now on the application form page (tab 0E72) and will start filling the personal information section. I have identified the correct form to fill out.
+2026-05-08 18:23:21,888 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Fill the 'Surname/Family Name' field with 'Sharma'.[0m
+2026-05-08 18:23:21,920 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34minput[0m: [35mindex[0m: 1036, [35mtext[0m: Sharma, [35mclear[0m: True
+2026-05-08 18:23:22,130 [browser_use.BrowserSession🅑 9121 🅣 72] INFO ⌨️ Typed "Sharma" into element with index 1036
+2026-05-08 18:23:22,131 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📋 Plan updated with 4 steps
+2026-05-08 18:23:22,545 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:23:22,545 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 11:
+2026-05-08 18:23:22,568 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:23:27,763 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully filled the 'Surname/Family Name' field. Verdict: Success[0m
+2026-05-08 18:23:27,763 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. Currently filling the personal information section of the application form. 'Surname/Family Name' is filled. Next, fill 'Other/Given Names'.
+2026-05-08 18:23:27,763 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Fill the 'Other/Given Names' field with 'Anirudh Kumar'.[0m
+2026-05-08 18:23:27,791 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34minput[0m: [35mindex[0m: 1050, [35mtext[0m: Anirudh Kumar, [35mclear[0m: True
+2026-05-08 18:23:28,106 [browser_use.BrowserSession🅑 9121 🅣 72] INFO ⌨️ Typed "Anirudh Kumar" into element with index 1050
+2026-05-08 18:23:28,107 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📋 Plan updated with 4 steps
+2026-05-08 18:23:28,406 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:23:28,406 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 12:
+2026-05-08 18:23:28,429 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:23:32,398 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully filled the 'Other/Given Names' field. Verdict: Success[0m
+2026-05-08 18:23:32,398 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. Currently filling the personal information section of the application form. 'Surname/Family Name' and 'Other/Given Names' are filled. Next, I will fill the 'Title' field.
+2026-05-08 18:23:32,398 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Select the appropriate title from the 'Title' dropdown.[0m
+2026-05-08 18:23:32,435 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mselect_dropdown[0m: [35mindex[0m: 1074, [35mtext[0m: MR
+2026-05-08 18:23:32,794 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:23:32,794 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 13:
+2026-05-08 18:23:32,817 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:23:37,678 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully selected 'MR' as the title. Verdict: Success[0m
+2026-05-08 18:23:37,678 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English, and I am filling the personal information section. 'Surname/Family Name', 'Other/Given Names', and 'Title' are filled. Next is 'Date of Birth'.
+2026-05-08 18:23:37,678 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Fill the 'Date of Birth' field with '14/03/1993'.[0m
+2026-05-08 18:23:37,693 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34minput[0m: [35mindex[0m: 1120, [35mtext[0m: 14/03/1993, [35mclear[0m: True
+2026-05-08 18:23:37,987 [browser_use.BrowserSession🅑 9121 🅣 72] INFO ⌨️ Typed "14/03/1993" into element with index 1120
+2026-05-08 18:23:38,487 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:23:38,487 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 14:
+2026-05-08 18:23:38,511 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:23:44,376 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [31m⚠️ Eval: Failed to input the date of birth directly into the text field, as the field remained empty. Verdict: Failure[0m
+2026-05-08 18:23:44,376 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. Currently filling the personal information section of the application form. 'Surname/Family Name', 'Other/Given Names', and 'Title' are filled. Date of birth input failed. Now attempting to select the year from the calendar widget.
+2026-05-08 18:23:44,376 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Select the year '1993' from the 'scwYears' dropdown (index 656) in the calendar widget to set the date of birth.[0m
+2026-05-08 18:23:44,392 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mselect_dropdown[0m: [35mindex[0m: 656, [35mtext[0m: 1993
+2026-05-08 18:23:44,949 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:23:44,949 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 15:
+2026-05-08 18:23:44,974 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:23:50,198 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully selected the year '1993' from the calendar widget. Verdict: Success[0m
+2026-05-08 18:23:50,198 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. Currently filling the personal information section of the application form. 'Surname/Family Name', 'Other/Given Names', and 'Title' are filled. Date of birth year is set to 1993. Next, I need to select the month and day.
+2026-05-08 18:23:50,198 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Click the left arrow button twice to navigate from 'May' to 'March' in the calendar widget.[0m
+2026-05-08 18:23:50,227 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 654
+2026-05-08 18:23:51,007 [browser_use.tools.service] INFO 🖱️ Clicked input type=button id=scwHeadLeft
+2026-05-08 18:23:51,359 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:23:51,359 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 16:
+2026-05-08 18:23:51,387 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:23:56,257 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully clicked the left arrow button to navigate the calendar. Verdict: Success[0m
+2026-05-08 18:23:56,257 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. Currently filling the personal information section of the application form. 'Surname/Family Name', 'Other/Given Names', and 'Title' are filled. Date of birth year is set to 1993. The calendar is currently showing April, and I need to get to March.
+2026-05-08 18:23:56,257 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Click the left arrow button once more to navigate from 'April' to 'March' in the calendar widget, then select day '14'.[0m
+2026-05-08 18:23:56,281 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 654
+2026-05-08 18:23:57,064 [browser_use.tools.service] INFO 🖱️ Clicked input type=button id=scwHeadLeft
+2026-05-08 18:23:57,637 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:23:57,637 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 17:
+2026-05-08 18:23:57,662 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:04,453 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully clicked the left arrow button to navigate the calendar. Verdict: Success[0m
+2026-05-08 18:24:04,453 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', and 'Title' are filled. Date of birth year is set to 1993, and the calendar is showing March. Next, I need to select the day '14'.
+2026-05-08 18:24:04,453 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Select the day '14' from the calendar widget to set the date of birth.[0m
+2026-05-08 18:24:04,476 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 732
+2026-05-08 18:24:05,245 [browser_use.tools.service] INFO 🖱️ Clicked td "14" id=scwCell_13
+2026-05-08 18:24:05,863 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:05,863 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 18:
+2026-05-08 18:24:05,886 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:10,865 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully selected the day '14' from the calendar widget, completing the date of birth input. Verdict: Success[0m
+2026-05-08 18:24:10,865 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', and 'Date of Birth' are filled. Next, I need to fill the 'Gender' field.
+2026-05-08 18:24:10,865 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Select 'Male' from the 'Gender' dropdown.[0m
+2026-05-08 18:24:10,899 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mselect_dropdown[0m: [35mindex[0m: 1152, [35mtext[0m: Male
+2026-05-08 18:24:11,324 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:11,324 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 19:
+2026-05-08 18:24:11,347 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:15,933 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully selected 'Male' as the gender. Verdict: Success[0m
+2026-05-08 18:24:15,933 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', and 'Gender' are filled. Next is 'Nationality'.
+2026-05-08 18:24:15,934 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Select 'India' from the 'Nationality' dropdown.[0m
+2026-05-08 18:24:15,969 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mselect_dropdown[0m: [35mindex[0m: 1179, [35mtext[0m: INDIA (IND)
+2026-05-08 18:24:15,982 [browser_use.BrowserSession🅑 9121 🅣 72] ERROR ❌ Option with text or value 'INDIA (IND)' not found in select element
+2026-05-08 18:24:16,558 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:16,558 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 20:
+2026-05-08 18:24:16,583 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:21,665 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [31m⚠️ Eval: Failed to select 'India' from the 'Nationality' dropdown because the exact text was not found. Verdict: Failure[0m
+2026-05-08 18:24:21,665 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', and 'Gender' are filled. Nationality selection failed. I need to select 'INDIA' from the dropdown.
+2026-05-08 18:24:21,665 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Select 'INDIA' from the 'Nationality' dropdown to continue filling the application form.[0m
+2026-05-08 18:24:21,677 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mselect_dropdown[0m: [35mindex[0m: 1179, [35mtext[0m: INDIA
+2026-05-08 18:24:22,036 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:22,036 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 21:
+2026-05-08 18:24:22,065 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:27,466 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully selected 'INDIA' as the nationality. Verdict: Success[0m
+2026-05-08 18:24:27,466 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', and 'Nationality' are filled. Next, I need to fill 'Country or Region of Birth'.
+2026-05-08 18:24:27,466 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Select 'INDIA (IND)' from the 'Country or Region of Birth' dropdown to continue filling the application form.[0m
+2026-05-08 18:24:27,497 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mselect_dropdown[0m: [35mindex[0m: 1969, [35mtext[0m: INDIA (IND)
+2026-05-08 18:24:27,510 [browser_use.BrowserSession🅑 9121 🅣 72] ERROR ❌ Option with text or value 'INDIA (IND)' not found in select element
+2026-05-08 18:24:28,130 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:28,130 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 22:
+2026-05-08 18:24:28,155 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:33,026 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [31m⚠️ Eval: Failed to select 'INDIA (IND)' from the 'Country or Region of Birth' dropdown because the exact text was not found. Verdict: Failure[0m
+2026-05-08 18:24:33,026 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', and 'Nationality' are filled. 'Country or Region of Birth' selection failed. I will now select 'INDIA' from the dropdown.
+2026-05-08 18:24:33,026 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Select 'INDIA' from the 'Country or Region of Birth' dropdown to continue filling the application form.[0m
+2026-05-08 18:24:33,049 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mselect_dropdown[0m: [35mindex[0m: 1969, [35mtext[0m: INDIA
+2026-05-08 18:24:33,392 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:33,392 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 23:
+2026-05-08 18:24:33,405 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 🔁 Loop detection nudge injected (repetition=2, stagnation=5)
+2026-05-08 18:24:33,416 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:39,069 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully selected 'INDIA' as the country of birth. Verdict: Success[0m
+2026-05-08 18:24:39,069 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', and 'Country or Region of Birth' are filled. Next, I need to fill 'Occupation'.
+2026-05-08 18:24:39,069 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Fill the 'Occupation' field with 'Software Engineer'.[0m
+2026-05-08 18:24:39,103 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34minput[0m: [35mindex[0m: 2751, [35mtext[0m: Software Engineer, [35mclear[0m: True
+2026-05-08 18:24:39,534 [browser_use.BrowserSession🅑 9121 🅣 72] INFO ⌨️ Typed "Software Engineer" into element with index 2751
+2026-05-08 18:24:39,536 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📋 Plan updated with 4 steps
+2026-05-08 18:24:40,212 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:40,212 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 24:
+2026-05-08 18:24:40,226 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 🔁 Loop detection nudge injected (repetition=1, stagnation=6)
+2026-05-08 18:24:40,240 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:45,349 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully filled the 'Occupation' field. Verdict: Success[0m
+2026-05-08 18:24:45,349 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', and 'Occupation' are filled. Next, I need to fill 'Passport Number'.
+2026-05-08 18:24:45,349 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Fill the 'Passport Number' field with 'N3847291'.[0m
+2026-05-08 18:24:45,383 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34minput[0m: [35mindex[0m: 2763, [35mtext[0m: N3847291, [35mclear[0m: True
+2026-05-08 18:24:45,657 [browser_use.BrowserSession🅑 9121 🅣 72] INFO ⌨️ Typed "N3847291" into element with index 2763
+2026-05-08 18:24:46,022 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:46,022 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 25:
+2026-05-08 18:24:46,047 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:51,821 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully filled the 'Passport Number' field. Verdict: Success[0m
+2026-05-08 18:24:51,821 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', 'Occupation', and 'Passport Number' are filled. Next, I need to fill 'Re Enter Passport Number'.
+2026-05-08 18:24:51,821 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Fill the 'Re Enter Passport Number' field with 'N3847291'.[0m
+2026-05-08 18:24:51,853 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34minput[0m: [35mindex[0m: 2778, [35mtext[0m: N3847291, [35mclear[0m: True
+2026-05-08 18:24:52,110 [browser_use.BrowserSession🅑 9121 🅣 72] INFO ⌨️ Typed "N3847291" into element with index 2778
+2026-05-08 18:24:52,947 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:52,947 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 26:
+2026-05-08 18:24:52,976 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:24:58,683 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully filled the 'Re Enter Passport Number' field. Verdict: Success[0m
+2026-05-08 18:24:58,683 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', 'Occupation', 'Passport Number', and 'Re Enter Passport Number' are filled. Next, I need to fill 'Passport Issued Date'.
+2026-05-08 18:24:58,683 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Fill the 'Passport Issued Date' field with '08/11/2019'.[0m
+2026-05-08 18:24:58,694 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34minput[0m: [35mindex[0m: 2793, [35mtext[0m: 08/11/2019, [35mclear[0m: True
+2026-05-08 18:24:58,971 [browser_use.BrowserSession🅑 9121 🅣 72] INFO ⌨️ Typed "08/11/2019" into element with index 2793
+2026-05-08 18:24:59,357 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:24:59,357 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 27:
+2026-05-08 18:24:59,382 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:25:05,041 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [31m⚠️ Eval: Failed to input the passport issued date directly into the text field, as the field remained empty. Verdict: Failure[0m
+2026-05-08 18:25:05,041 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', 'Occupation', 'Passport Number', and 'Re Enter Passport Number' are filled. Passport Issued Date input failed. Now attempting to select the year from the calendar widget.
+2026-05-08 18:25:05,041 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Select the year '2019' from the 'scwYears' dropdown (index 656) in the calendar widget to set the passport issued date.[0m
+2026-05-08 18:25:05,078 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mselect_dropdown[0m: [35mindex[0m: 656, [35mtext[0m: 2019
+2026-05-08 18:25:05,982 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:25:05,982 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 28:
+2026-05-08 18:25:06,008 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:25:11,517 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully selected the year '2019' from the calendar widget. Verdict: Success[0m
+2026-05-08 18:25:11,517 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', 'Occupation', 'Passport Number', and 'Re Enter Passport Number' are filled. Passport Issued Date year is set to 2019. Now I need to select the month and day.
+2026-05-08 18:25:11,517 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Click the right arrow button six times to navigate from 'May' to 'November' in the calendar widget to set the passport issued date.[0m
+2026-05-08 18:25:11,539 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 657
+2026-05-08 18:25:12,337 [browser_use.tools.service] INFO 🖱️ Clicked input type=button id=scwHeadRight
+2026-05-08 18:25:12,723 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:25:12,723 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 29:
+2026-05-08 18:25:12,752 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:25:18,528 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully clicked the right arrow button to navigate the calendar. Verdict: Success[0m
+2026-05-08 18:25:18,528 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', 'Occupation', 'Passport Number', and 'Re Enter Passport Number' are filled. Passport Issued Date year is set to 2019. The calendar is currently showing June, and I need to reach November. I have clicked the right arrow once, so I need to click it four more times.
+2026-05-08 18:25:18,529 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Click the right arrow button four more times to navigate from 'June' to 'November' in the calendar widget to set the passport issued date.[0m
+2026-05-08 18:25:18,545 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 657
+2026-05-08 18:25:19,327 [browser_use.tools.service] INFO 🖱️ Clicked input type=button id=scwHeadRight
+2026-05-08 18:25:20,130 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:25:20,130 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 30:
+2026-05-08 18:25:20,157 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:25:25,500 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully clicked the right arrow button to navigate the calendar. Verdict: Success[0m
+2026-05-08 18:25:25,500 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', 'Occupation', 'Passport Number', and 'Re Enter Passport Number' are filled. Passport Issued Date year is set to 2019. The calendar is currently showing July, and I need to reach November. I have clicked the right arrow twice so far.
+2026-05-08 18:25:25,500 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Click the right arrow button three more times to navigate from 'July' to 'November' in the calendar widget to set the passport issued date.[0m
+2026-05-08 18:25:25,538 [relay] WARNING Agent loop detected (3/3): 'click:657' — injecting redirect
+2026-05-08 18:25:25,538 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 657
+2026-05-08 18:25:26,314 [browser_use.tools.service] INFO 🖱️ Clicked input type=button id=scwHeadRight
+2026-05-08 18:25:26,711 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:25:26,711 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 31:
+2026-05-08 18:25:26,741 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:25:33,457 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully clicked the right arrow button to navigate the calendar. Verdict: Success[0m
+2026-05-08 18:25:33,458 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', 'Occupation', 'Passport Number', and 'Re Enter Passport Number' are filled. Passport Issued Date year is set to 2019. The calendar is currently showing August, and I need to reach November. I have clicked the right arrow three times so far.
+2026-05-08 18:25:33,458 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Click the right arrow button two more times to navigate from 'August' to 'November' in the calendar widget to set the passport issued date.[0m
+2026-05-08 18:25:33,496 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 657
+2026-05-08 18:25:34,296 [browser_use.tools.service] INFO 🖱️ Clicked input type=button id=scwHeadRight
+2026-05-08 18:25:35,070 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:25:35,070 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 32:
+2026-05-08 18:25:35,096 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:25:45,796 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully clicked the right arrow button to navigate the calendar. Verdict: Success[0m
+2026-05-08 18:25:45,796 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', 'Occupation', 'Passport Number', and 'Re Enter Passport Number' are filled. Passport Issued Date year is set to 2019. The calendar is currently showing September, and I need to reach November. I have clicked the right arrow three times so far, so I need to click it two more times.
+2026-05-08 18:25:45,797 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Click the right arrow button two more times to navigate from 'September' to 'November' in the calendar widget to set the passport issued date, then select day '08'.[0m
+2026-05-08 18:25:45,827 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   ▶️   [34mclick[0m: [35mindex[0m: 657
+2026-05-08 18:25:46,615 [browser_use.tools.service] INFO 🖱️ Clicked input type=button id=scwHeadRight
+2026-05-08 18:25:47,013 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 
+
+2026-05-08 18:25:47,013 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 📍 Step 33:
+2026-05-08 18:25:47,028 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO 🔁 Loop detection nudge injected (repetition=5, stagnation=0)
+2026-05-08 18:25:47,040 [google_genai.models] INFO AFC is enabled with max remote calls: 10.
+2026-05-08 18:25:53,440 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [32m👍 Eval: Successfully clicked the right arrow button to navigate the calendar. Verdict: Success[0m
+2026-05-08 18:25:53,440 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   🧠 Memory: Emergency alert dismissed, language set to English. 'Surname/Family Name', 'Other/Given Names', 'Title', 'Date of Birth', 'Gender', 'Nationality', 'Country or Region of Birth', 'Occupation', 'Passport Number', and 'Re Enter Passport Number' are filled. Passport Issued Date year is set to 2019. The calendar is currently showing October, and I need to reach November. I have clicked the right arrow four times so far. I need to click it one more time.
+2026-05-08 18:25:53,440 [browser_use.Agent🅰 55c3 ⇢ 🅑 7bda 🅣 72] INFO   [34m🎯 Next goal: Click the right arrow button one more time to navigate from 'October' to 'November' in the calendar widget to set the passport issued date, then select day '08'.[0m
+2026-05-08 18:25:53,465 [relay] WARNING Agent loop: 2 blocks reached for 'click:657', cancelling agent

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "workflow_id": "wf_20260511_170340_b7a8",
+  "source_session_id": "b8f651bc4d54",
+  "created_at": "2026-05-11T17:09:11+05:30",
+  "name": "session-b8f651bc4d54",
+  "start_url": "chrome://newtab/",
+  "parameters": {},
+  "steps": [],
+  "failed": true,
+  "metadata": {
+    "generation_warnings": [
+      {
+        "event_id": 11364,
+        "reason": "browser-use click selector missing (kept as opaque for modal detection)"
+      },
+      {
+        "event_id": 11365,
+        "reason": "browser-use click selector missing (kept as opaque for modal detection)"
+      },
+      {
+        "event_id": 11366,
+        "reason": "synthesized text selector for named click missing element selector"
+      },
+      {
+        "event_id": 11367,
+        "reason": "browser-use action replace_file not implemented"
+      },
+      {
+        "event_id": 11372,
+        "reason": "browser-use action search_page not implemented"
+      },
+      {
+        "event_id": 11376,
+        "reason": "filtered failed browser-use diagnostic action"
+      },
+      {
+        "event_id": 11378,
+        "reason": "browser-use click selector missing (kept as opaque for modal detection)"
+      },
+      {
+        "event_id": 11379,
+        "reason": "browser-use click selector missing (kept as opaque for modal detection)"
+      },
+      {
+        "event_id": 11380,
+        "reason": "synthesized text selector for named click missing element selector"
+      },
+      {
+        "event_id": 11381,
+        "reason": "synthesized text selector for named click missing element selector"
+      },
+      {
+        "event_id": 11382,
+        "reason": "browser-use action replace_file not implemented"
+      },
+      {
+        "event_id": 11383,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 11384,
+        "reason": "browser-use upload selector missing"
+      },
+      {
+        "event_id": 11385,
+        "reason": "filtered failed browser-use diagnostic action"
+      },
+      {
+        "event_id": 11386,
+        "reason": "browser-use action find_elements not implemented"
+      },
+      {
+        "event_id": 11387,
+        "reason": "browser-use upload selector missing"
+      },
+      {
+        "event_id": 11388,
+        "reason": "browser-use action replace_file not implemented"
+      },
+      {
+        "event_id": 11389,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 11390,
+        "reason": "promoted generated field selector to stable id/name selector"
+      },
+      {
+        "event_id": 11391,
+        "reason": "converted date-like input recording into date-picker opener click"
+      },
+      {
+        "event_id": 11392,
+        "reason": "browser-use click selector missing (kept as opaque for modal detection)"
+      },
+      {
+        "event_id": 11374,
+        "reason": "removed repeated navigation diagnostic"
+      },
+      {
+        "event_id": 11366,
+        "reason": "compiled modal declaration actions into accept_declaration_modal"
+      },
+      {
+        "event_id": 11380,
+        "reason": "compiled modal declaration actions into accept_declaration_modal"
+      },
+      {
+        "event_id": 11392,
+        "reason": "unrecoverable opaque click"
+      }
+    ],
+    "generation_error": "opaque click event 11392 has no recoverable selector"
+  }
+}

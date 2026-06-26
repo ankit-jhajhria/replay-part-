@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Visa application</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#/">
+      <span class="brand-mark">VA</span>
+      <span class="brand-text">Visa application</span>
+    </a>
+    <nav>
+      <a href="#/" class="navlink">Dashboard</a>
+      <a href="#/new" class="navlink primary">New application</a>
+    </nav>
+  </header>
+
+  <main id="view"></main>
+
+  <template id="tpl-dashboard">
+    <section class="hero">
+      <h1>Your applications</h1>
+      <p class="subtle">Each application is one visa request. Open one to review or check status.</p>
+    </section>
+    <div id="app-list" class="card-grid"></div>
+    <p id="empty-state" class="empty" style="display:none">
+      No applications yet — <a href="#/new">start a new one</a>.
+    </p>
+  </template>
+
+  <template id="tpl-new">
+    <section class="hero">
+      <h1>Start a new application</h1>
+      <p class="subtle">Pick a destination, then drop your passport. Extraction starts automatically.</p>
+    </section>
+    <div class="card upload-card">
+      <label class="field">
+        <span class="field-label">Destination country</span>
+        <select id="country" required></select>
+      </label>
+
+      <div class="drop-grid">
+        <div class="drop" data-kind="passport" data-required="true">
+          <input type="file" id="passport" accept="image/*,application/pdf" hidden>
+          <div class="drop-inner">
+            <div class="drop-thumb" id="passport-thumb"></div>
+            <div class="drop-label">
+              <strong>Passport data page</strong>
+              <span class="hint">Required · drop or click</span>
+            </div>
+          </div>
+          <div class="drop-status" id="passport-status"></div>
+        </div>
+        <div class="drop" data-kind="photo">
+          <input type="file" id="photo" accept="image/*" hidden>
+          <div class="drop-inner">
+            <div class="drop-thumb" id="photo-thumb"></div>
+            <div class="drop-label">
+              <strong>Portrait photo</strong>
+              <span class="hint">Optional · drop or click</span>
+            </div>
+          </div>
+          <div class="drop-status" id="photo-status"></div>
+        </div>
+      </div>
+
+      <p id="new-error" class="error"></p>
+      <p id="new-info" class="info"></p>
+    </div>
+  </template>
+
+  <template id="tpl-review">
+    <section class="hero">
+      <h1>Review &amp; submit</h1>
+      <p class="subtle">Gemini filled what your passport showed. Review every section, then submit.</p>
+    </section>
+    <div class="review-layout">
+      <aside class="preview-pane">
+        <div class="preview-card">
+          <h3>Your uploads</h3>
+          <div class="preview-imgs" id="preview-imgs"></div>
+        </div>
+        <div class="preview-card stats">
+          <h3>Coverage</h3>
+          <div class="stat-row"><span>Filled by Gemini</span><strong id="stat-extracted">—</strong></div>
+          <div class="stat-row"><span>Needs your input</span><strong id="stat-todo">—</strong></div>
+          <div class="stat-row"><span>Total</span><strong id="stat-total">—</strong></div>
+        </div>
+      </aside>
+      <form id="review-form" class="review-form"></form>
+    </div>
+    <p id="review-error" class="error"></p>
+    <button id="btn-submit" type="button" class="fab">
+      <span class="fab-text">Submit application</span>
+      <span class="fab-arrow">→</span>
+    </button>
+  </template>
+
+  <template id="tpl-status">
+    <section class="hero">
+      <h1>Application status</h1>
+      <p class="subtle">Live progress of the automation filling your form.</p>
+    </section>
+    <div class="card status-card">
+      <dl id="status-summary" class="status-dl"></dl>
+    </div>
+    <div class="card">
+      <h3>Live progress</h3>
+      <pre id="status-live"></pre>
+    </div>
+    <div class="card">
+      <h3>Submitted values</h3>
+      <pre id="status-fields"></pre>
+    </div>
+  </template>
+
+  <script src="/app.js"></script>
+</body>
+</html>

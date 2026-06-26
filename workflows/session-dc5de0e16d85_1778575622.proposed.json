@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "workflow_id": "wf_20260512_141501_4145",
+  "source_session_id": "dc5de0e16d85",
+  "created_at": "2026-05-12T14:15:51+05:30",
+  "name": "session-dc5de0e16d85_1778575622",
+  "start_url": "https://evisa.gov.vn/e-visa/foreigners",
+  "parameters": {},
+  "steps": [
+    {
+      "step_id": 1,
+      "action": {
+        "type": "navigate",
+        "url": "https://evisa.gov.vn/e-visa/foreigners"
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "body",
+        "timeout_ms": 5000
+      },
+      "description": "Navigate to https://evisa.gov.vn/e-visa/foreigners",
+      "goal": "Navigate to https://evisa.gov.vn/e-visa/foreigners",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          13068
+        ]
+      },
+      "metadata": {
+        "url_before": "about:blank",
+        "selector_source": "missing",
+        "href": "",
+        "tag": "",
+        "screencast_after_id": 1785
+      }
+    },
+    {
+      "step_id": 2,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 700
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 700",
+      "goal": "Scroll 0, 700",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          13070
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "selector_source": "missing",
+        "href": "",
+        "tag": "",
+        "screencast_before_id": 1785,
+        "screencast_after_id": 1786
+      }
+    },
+    {
+      "step_id": 3,
+      "action": {
+        "type": "scroll",
+        "dx": 0,
+        "dy": 700
+      },
+      "validation": {
+        "type": "none"
+      },
+      "description": "Scroll 0, 700",
+      "goal": "Scroll 0, 700",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          13072
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "selector_source": "missing",
+        "x": 957.5,
+        "y": 470.5,
+        "href": "",
+        "tag": "div",
+        "screencast_before_id": 1786,
+        "screencast_after_id": 1787
+      }
+    },
+    {
+      "step_id": 4,
+      "action": {
+        "type": "click",
+        "selector": "",
+        "button": "left",
+        "element_name": "",
+        "element_text": "",
+        "selector_source": "missing",
+        "x": 585.5,
+        "y": 1536.296875,
+        "fallback_selectors": [
+          "text=\"Language\""
+        ]
+      },
+      "validation": {
+        "type": "ifExists",
+        "selector": "body",
+        "timeout_ms": 5000
+      },
+      "description": "Click ",
+      "goal": "Click",
+      "source": {
+        "actor": "agent",
+        "event_ids": [
+          13074
+        ]
+      },
+      "metadata": {
+        "url_before": "https://evisa.gov.vn/",
+        "selector_source": "missing",
+        "x": 585.5,
+        "y": 1536.296875,
+        "href": "",
+        "tag": "span",
+        "screencast_before_id": 1787
+      }
+    }
+  ],
+  "metadata": {
+    "generation_warnings": [
+      {
+        "event_id": 13074,
+        "reason": "browser-use click selector missing (kept as opaque for modal detection)"
+      },
+      {
+        "event_id": null,
+        "reason": "workflow normalization disabled; keeping raw agent microsteps"
+      }
+    ],
+    "workflow_normalization_enabled": false,
+    "workflow_generation_mode": "raw_microsteps"
+  }
+}
